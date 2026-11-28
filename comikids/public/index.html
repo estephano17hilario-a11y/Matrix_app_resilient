@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Comikids · Ropa divertida para niñas y niños</title>
+<meta name="description" content="Catálogo de ropa para niñas y niños. Mira cada prenda en 3D y pídela por WhatsApp.">
+<meta name="theme-color" content="#1e9bf0">
+<meta property="og:title" content="Comikids · Ropa divertida para niñas y niños">
+<meta property="og:description" content="Mira cada prenda en 3D y pídela por WhatsApp.">
+<meta property="og:image" content="/img/logo.png">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/img/logo.webp" as="image" type="image/webp">
+<link rel="stylesheet" href="/css/app.css">
+<!--CATALOG-->
+</head>
+<body>
+
+<div class="announce" aria-hidden="true"><div class="announce-track" id="announce"></div></div>
+
+<header class="hero" id="top">
+  <i class="deco d1"></i><i class="deco d2"></i><i class="deco d3"></i><i class="deco d4"></i>
+  <svg class="star s1" viewBox="0 0 64 64"><use href="#star"/></svg>
+  <svg class="star s2" viewBox="0 0 64 64"><use href="#star"/></svg>
+  <svg class="star s3" viewBox="0 0 64 64"><use href="#star"/></svg>
+  <h1 class="sr">Comikids</h1>
+  <img class="logo" src="/img/logo.webp" alt="Comikids" width="900" height="595" fetchpriority="high">
+  <p class="tagline" id="tagline"></p>
+  <div class="hero-cta">
+    <button class="big girl" data-aud="girl"><span>Niñas</span><em>💖</em></button>
+    <button class="big boy" data-aud="boy"><span>Niños</span><em>💙</em></button>
+  </div>
+</header>
+<div class="scallop"></div>
+
+<nav class="bar" id="bar" aria-label="Filtros">
+  <div class="bar-row">
+    <div class="seg" id="seg" role="tablist">
+      <button data-aud="all" class="on">Todo ✨</button>
+      <button data-aud="girl">Niñas 💖</button>
+      <button data-aud="boy">Niños 💙</button>
+    </div>
+    <button class="icon-btn" id="searchBtn" aria-label="Buscar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5"/></svg></button>
+  </div>
+  <div class="search" id="search" hidden><input id="q" type="search" placeholder="Busca vestidos, polos, shorts…" autocomplete="off" enterkeyhint="search"></div>
+  <div class="chips" id="models"></div>
+  <div class="chips subs" id="subs" hidden></div>
+</nav>
+
+<main>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden><div class="empty-face">🙈</div><p>No encontramos prendas con esos filtros</p><button class="pill" id="clear">Ver todo</button></div>
+</main>
+
+<footer>
+  <img src="/img/logo-sm.webp" alt="Comikids" width="256" height="169" loading="lazy">
+  <p>Pedidos por WhatsApp 💬 · Ropa con mucha onda para peques</p>
+</footer>
+
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 32 32" width="30" height="30"><use href="#wa"/></svg>
+</a>
+
+<!-- Ficha de producto -->
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Detalle de prenda">
+  <div class="backdrop" data-close></div>
+  <div class="card-big">
+    <button class="x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <div class="stage" id="stage">
+      <canvas id="gl"></canvas>
+      <img id="fallback" alt="" hidden draggable="false">
+      <div class="stage-tags" id="stageTags"></div>
+      <div class="hint" id="hint"><span class="hand">👆</span> Arrastra para girar</div>
+      <div class="stage-btns">
+        <button class="pill sm" id="bFlip">🔄 Espalda</button>
+        <button class="pill sm" id="bSpin">🌀 360°</button>
+      </div>
+    </div>
+    <div class="info" id="info"></div>
+    <div class="cta"><a class="wa-btn" id="wa" href="#" target="_blank" rel="noopener"></a></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 64 64"><path d="M32 6l7.4 16 17.4 2.2-12.8 12 3.4 17.2L32 44.6 16.6 53.4 20 36.2 7.2 24.2 24.6 22z" fill="currentColor" stroke="#1b1b1f" stroke-width="4" stroke-linejoin="round"/></symbol>
+  <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16.02 3C9.4 3 4.03 8.37 4.03 15c0 2.11.55 4.17 1.6 5.99L4 28l7.2-1.89A11.95 11.95 0 0 0 16.02 27C22.64 27 28 21.63 28 15S22.64 3 16.02 3zm0 21.9c-1.8 0-3.56-.49-5.1-1.4l-.37-.22-4.27 1.12 1.14-4.16-.24-.38A9.88 9.88 0 0 1 6.1 15c0-5.46 4.45-9.9 9.92-9.9S25.9 9.54 25.9 15s-4.44 9.9-9.88 9.9zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.62.71.23 1.36.2 1.88.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></symbol>
+</svg>
+
+<script src="/js/viewer3d.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

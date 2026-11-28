@@ -1,0 +1,247 @@
+- generic [ref=e1]:
+  - generic [ref=e19]:
+    - banner [ref=e22]:
+      - generic [ref=e26] [cursor=pointer]:
+        - generic [ref=e27]:
+          - 'generic "Daily Score: 30%" [ref=e28]': 30%
+          - generic [ref=e29]:
+            - img "Avatar" [ref=e32]
+            - button "Bronce III" [ref=e33]:
+              - img "Bronce III" [ref=e34]
+            - 'generic "ELO de hoy: -1"': "-1"
+          - generic [ref=e135]: "7"
+        - generic [ref=e137]:
+          - generic [ref=e138]:
+            - generic [ref=e139]:
+              - button "Explorador" [ref=e140]
+              - button "Racha de 0 días" [ref=e141]:
+                - img "Racha Ceniza" [ref=e147]
+                - generic [ref=e152]: "0"
+            - generic [ref=e153]: "1280"
+          - generic [ref=e161]:
+            - generic [ref=e162]:
+              - generic [ref=e169]:
+                - generic [ref=e170]: health
+                - generic [ref=e171]: 100/100
+              - generic [ref=e180]:
+                - generic [ref=e181]: xp
+                - generic [ref=e182]: 0/336
+            - generic [ref=e184]:
+              - button [ref=e186]
+              - button [ref=e191]
+    - main [ref=e200]:
+      - generic [ref=e203]:
+        - generic [ref=e206]:
+          - generic [ref=e208]:
+            - generic [ref=e209]:
+              - generic [ref=e210]:
+                - button "Hoy" [ref=e212] [cursor=pointer]
+                - button "SEMANA" [ref=e219] [cursor=pointer]
+                - button "8 SEMANAs" [ref=e223] [cursor=pointer]
+              - button [ref=e228] [cursor=pointer]
+            - generic [ref=e230]:
+              - button "Abrir El Monitor" [ref=e231] [cursor=pointer]
+              - button [ref=e234] [cursor=pointer]
+              - button "Ver Proyectos Archivados" [ref=e236] [cursor=pointer]
+              - button "Reorganizar Proyectos" [ref=e240] [cursor=pointer]
+              - button "Minimizar Gráfico" [ref=e244] [cursor=pointer]
+          - generic [ref=e248]:
+            - generic [ref=e249]:
+              - generic [ref=e250]: Goal
+              - generic [ref=e251]:
+                - generic [ref=e252]: 1h 15m
+                - generic [ref=e253]: / 2h 53m
+                - generic [ref=e254]: 43%
+            - generic [ref=e259]: JUEVES 26 NOV
+          - generic [ref=e262]:
+            - generic:
+              - generic: 0h
+              - generic: 15m
+              - generic: 30m
+              - generic: 45m
+              - generic: 1h
+            - generic [ref=e263]:
+              - generic [ref=e264] [cursor=pointer]: 00h
+              - generic [ref=e269] [cursor=pointer]
+              - generic [ref=e272] [cursor=pointer]
+              - generic [ref=e275] [cursor=pointer]
+              - generic [ref=e278] [cursor=pointer]: 04h
+              - generic [ref=e283] [cursor=pointer]
+              - generic [ref=e286] [cursor=pointer]
+              - generic [ref=e289] [cursor=pointer]
+              - generic [ref=e292] [cursor=pointer]: 08h
+              - generic [ref=e297] [cursor=pointer]
+              - generic [ref=e302] [cursor=pointer]
+              - generic [ref=e305] [cursor=pointer]
+              - generic [ref=e308] [cursor=pointer]: 12h
+              - generic [ref=e315] [cursor=pointer]
+              - generic [ref=e318] [cursor=pointer]
+              - generic [ref=e321] [cursor=pointer]
+              - generic [ref=e324] [cursor=pointer]: 16h
+              - generic [ref=e329] [cursor=pointer]
+              - generic [ref=e332] [cursor=pointer]
+              - generic [ref=e335] [cursor=pointer]
+              - generic [ref=e338] [cursor=pointer]: 20h
+              - generic [ref=e343] [cursor=pointer]
+              - generic [ref=e346] [cursor=pointer]
+              - generic [ref=e349] [cursor=pointer]
+        - generic [ref=e352]:
+          - generic [ref=e355] [cursor=pointer]:
+            - button [ref=e356]
+            - generic [ref=e360]:
+              - heading "Tesis de maestría" [level=3] [ref=e362]
+              - generic [ref=e366]:
+                - generic [ref=e367]: 0h 50m
+                - generic [ref=e368]: / 1h 53m
+              - generic [ref=e369]: 44%
+          - generic [ref=e375] [cursor=pointer]:
+            - button [ref=e376]
+            - generic [ref=e380]:
+              - heading "App personal" [level=3] [ref=e382]
+              - generic [ref=e386]:
+                - generic [ref=e387]: 0h 25m
+                - generic [ref=e388]: / 1h 00m
+              - generic [ref=e389]: 42%
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - button "Configurar secciones"
+          - generic:
+            - button "Nueva Misión Tarea Única":
+              - generic:
+                - generic:
+                  - generic: Nueva Misión
+                  - generic: Tarea Única
+            - button "Hábito"
+            - button "Proyecto"
+            - button "Nota"
+            - button "LEGACY"
+            - button "! Feed":
+              - generic: "!"
+              - generic: Feed
+            - button "RUTINA"
+            - button "Config"
+            - button "RANGOS"
+            - button "AMIGOS"
+            - button "! Duelos":
+              - generic: "!"
+              - generic: Duelos
+          - generic [ref=e404]:
+            - generic [ref=e405]:
+              - button "1/2" [ref=e406] [cursor=pointer]
+              - button "1/2" [ref=e411] [cursor=pointer]
+            - button [ref=e416] [cursor=pointer]
+            - generic [ref=e418]:
+              - button "1/2" [ref=e419] [cursor=pointer]
+              - button "1/2" [ref=e424] [cursor=pointer]
+  - dialog "Progresión" [ref=e434]:
+    - banner [ref=e435]:
+      - generic [ref=e436]:
+        - button "Volver" [ref=e437] [cursor=pointer]
+        - heading "Progresión" [level=1] [ref=e440]
+        - button "Bronce III" [ref=e442] [cursor=pointer]:
+          - img "Bronce" [ref=e443]
+          - generic [ref=e544]: "76"
+          - generic [ref=e545]: ELO
+    - main [ref=e546]:
+      - generic [ref=e548]:
+        - generic [ref=e550]:
+          - heading "Rangos" [level=2] [ref=e551]
+          - paragraph [ref=e552]: Desliza para explorar el camino de Bronce a Leyenda.
+        - generic [ref=e553]:
+          - generic [ref=e554]:
+            - generic [ref=e555]: Bronce III
+            - generic [ref=e559]: 76 ELO
+            - generic [ref=e560]: 24 para Plata I
+          - region "La ruta de los rangos" [ref=e561]:
+            - generic [ref=e562]:
+              - button "Bronce" [ref=e565] [cursor=pointer]:
+                - img "Bronce" [ref=e566]
+              - button "Plata" [ref=e586] [cursor=pointer]:
+                - img "Plata" [ref=e587]
+              - button "Oro" [active] [ref=e604] [cursor=pointer]:
+                - img "Oro" [ref=e605]
+              - button "Platino" [ref=e625] [cursor=pointer]:
+                - img "Platino" [ref=e626]
+              - button "Diamante" [ref=e659] [cursor=pointer]:
+                - img "Diamante" [ref=e660]
+              - button "Campeón" [ref=e679] [cursor=pointer]:
+                - img "Campeón" [ref=e680]
+              - button "Gran Campeón" [ref=e765] [cursor=pointer]:
+                - img "Gran Campeón" [ref=e766]
+              - button "Leyenda" [ref=e903] [cursor=pointer]:
+                - img "Leyenda" [ref=e904]
+          - region "Rangos" [ref=e1288]:
+            - generic [ref=e1289]:
+              - 'group "1 / 8: Bronce" [ref=e1291]':
+                - img "Bronce" [ref=e1295]
+                - heading "Bronce" [level=3] [ref=e1396]
+                - paragraph [ref=e1397]: 0 – 99 ELO
+                - generic [ref=e1398]: Tú estás aquí
+              - 'group "2 / 8: Plata" [ref=e1403]':
+                - img "Plata" [ref=e1406]
+                - heading "Plata" [level=3] [ref=e1509]
+                - paragraph [ref=e1510]: 100 – 229 ELO
+                - generic [ref=e1511]: Faltan 24 ELO
+              - 'group "3 / 8: Oro" [ref=e1516]':
+                - img "Oro" [ref=e1519]
+                - heading "Oro" [level=3] [ref=e1625]
+                - paragraph [ref=e1626]: 230 – 399 ELO
+                - generic [ref=e1627]: Faltan 154 ELO
+              - 'group "4 / 8: Platino" [ref=e1632]':
+                - img "Platino" [ref=e1635]
+                - heading "Platino" [level=3] [ref=e1756]
+                - paragraph [ref=e1757]: 400 – 619 ELO
+                - generic [ref=e1758]: Faltan 324 ELO
+              - 'group "5 / 8: Diamante" [ref=e1763]':
+                - img "Diamante" [ref=e1766]
+                - heading "Diamante" [level=3] [ref=e1881]
+                - paragraph [ref=e1882]: 620 – 899 ELO
+                - generic [ref=e1883]: Faltan 544 ELO
+              - 'group "6 / 8: Campeón" [ref=e1888]':
+                - img "Campeón" [ref=e1891]
+                - heading "Campeón" [level=3] [ref=e2064]
+                - paragraph [ref=e2065]: 900 – 1299 ELO
+                - generic [ref=e2066]: Faltan 824 ELO
+              - 'group "7 / 8: Gran Campeón" [ref=e2071]':
+                - img "Gran Campeón" [ref=e2074]
+                - heading "Gran Campeón" [level=3] [ref=e2309]
+                - paragraph [ref=e2310]: 1300 – 1799 ELO
+                - generic [ref=e2311]: Faltan 1224 ELO
+              - 'group "8 / 8: Leyenda" [ref=e2316]':
+                - img "Leyenda" [ref=e2319]
+                - heading "Leyenda" [level=3] [ref=e2707]
+                - paragraph [ref=e2708]: 1800+ ELO
+                - generic [ref=e2709]: Faltan 1724 ELO
+          - generic [ref=e2715]:
+            - generic [ref=e2716]:
+              - generic [ref=e2717]:
+                - paragraph [ref=e2718]: Subrangos
+                - heading "Oro III" [level=3] [ref=e2719]
+              - generic [ref=e2720]: Por conquistar
+            - radiogroup "Subrangos" [ref=e2724]:
+              - radio "Oro I 230–286" [ref=e2725] [cursor=pointer]:
+                - img "Oro" [ref=e2727]
+                - generic [ref=e2747]: I
+                - generic [ref=e2748]: 230–286
+              - radio "Oro II 287–343" [ref=e2750] [cursor=pointer]:
+                - img "Oro" [ref=e2752]
+                - generic [ref=e2787]: II
+                - generic [ref=e2788]: 287–343
+              - radio "Oro III 344–399" [checked] [ref=e2790] [cursor=pointer]:
+                - img "Oro" [ref=e2792]
+                - generic [ref=e2894]: III
+                - generic [ref=e2895]: 344–399
+            - generic [ref=e2902]:
+              - paragraph [ref=e2903]: Te faltan 268 ELO
+              - paragraph [ref=e2904]: "Insignia: Alas y corona · desde 344 ELO"
+            - paragraph [ref=e2905]: "Al llegar a Oro ganas su marco de perfil. La insignia evoluciona: I escudo, II aletas, III alas y corona."
+            - button "Volver a mi rango" [ref=e2906] [cursor=pointer]
+    - navigation "Progresión":
+      - tablist [ref=e2912]:
+        - tab "Rango" [ref=e2913] [cursor=pointer]
+        - tab "Rangos" [selected] [ref=e2918] [cursor=pointer]
+        - tab "Top" [ref=e2924] [cursor=pointer]
+        - tab "Semana" [ref=e2933] [cursor=pointer]
+        - tab "Ajustes" [ref=e2938] [cursor=pointer]

@@ -1,0 +1,27 @@
+[     252ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[    1195ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[    1529ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794195713:208
+[    1578ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794195713:182
+[    1758ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[    1870ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[    1871ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[    2092ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[    4083ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[    4097ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[    4102ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[    4110ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[    8454ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[    8457ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[    8512ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[    8514ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[    8533ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[    8554ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[    9577ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   10841ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   10850ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   10945ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   11057ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   11063ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   11095ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   11119ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   17453ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642

@@ -1,0 +1,68 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e15]:
+    - generic:
+      - generic:
+        - generic:
+          - banner [ref=e16]:
+            - generic [ref=e20] [cursor=pointer]:
+              - generic [ref=e21]:
+                - 'generic "Daily Score: 30%" [ref=e22]': 30%
+                - generic [ref=e23]:
+                  - img "Avatar" [ref=e26]
+                  - button "Bronce III" [ref=e27]:
+                    - img "Bronce III" [ref=e28]
+                - generic [ref=e129]: "7"
+              - generic [ref=e131]:
+                - generic [ref=e132]:
+                  - generic [ref=e133]:
+                    - button "Explorador" [ref=e134]
+                    - button "Racha de 0 días" [ref=e135]:
+                      - img "Racha Ceniza" [ref=e141]
+                      - generic [ref=e146]: "0"
+                  - generic [ref=e147]: "0"
+                - generic [ref=e155]:
+                  - generic [ref=e156]:
+                    - generic [ref=e163]:
+                      - generic [ref=e164]: health
+                      - generic [ref=e165]: 100/100
+                    - generic [ref=e174]:
+                      - generic [ref=e175]: xp
+                      - generic [ref=e176]: 0/336
+                  - generic [ref=e178]:
+                    - button [ref=e180]
+                    - button [ref=e185]
+          - main
+    - heading "LUX" [level=1] [ref=e195]
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - button "Configurar secciones"
+          - generic:
+            - button "Nueva Misión Tarea Única":
+              - generic:
+                - generic:
+                  - generic: Nueva Misión
+                  - generic: Tarea Única
+            - button "Hábito"
+            - button "Proyecto"
+            - button "Nota"
+            - button "LEGACY"
+            - button "! Feed":
+              - generic: "!"
+              - generic: Feed
+            - button "RUTINA"
+            - button "Config"
+            - button "RANGOS"
+            - button "AMIGOS"
+            - button "! Duelos":
+              - generic: "!"
+              - generic: Duelos
+          - generic [ref=e196]:
+            - generic [ref=e197]:
+              - button "1/2" [ref=e198] [cursor=pointer]
+              - button "1/2" [ref=e203] [cursor=pointer]
+            - button [ref=e208] [cursor=pointer]
+            - generic [ref=e210]:
+              - button "1/2" [ref=e211] [cursor=pointer]
+              - button "1/2" [ref=e216] [cursor=pointer]

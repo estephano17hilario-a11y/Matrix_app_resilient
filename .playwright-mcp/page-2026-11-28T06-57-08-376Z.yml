@@ -1,0 +1,308 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e18]:
+    - main [ref=e186]
+    - dialog "Progreso de rasgos" [ref=e257]:
+      - generic [ref=e258]:
+        - generic [ref=e259]:
+          - paragraph [ref=e260]: Estadísticas
+          - heading "Tu progreso" [level=1] [ref=e261]
+        - button "Cerrar" [ref=e262] [cursor=pointer]
+      - generic [ref=e266]:
+        - tablist "Rasgos" [ref=e267]:
+          - tab "Disciplina Nv 8" [selected] [ref=e268] [cursor=pointer]:
+            - generic [ref=e274]:
+              - generic [ref=e275]: Disciplina
+              - generic [ref=e276]: Nv 8
+          - tab "Resiliencia Nv 5" [ref=e277] [cursor=pointer]:
+            - generic [ref=e281]:
+              - generic [ref=e282]: Resiliencia
+              - generic [ref=e283]: Nv 5
+          - tab "Físico Nv 7" [ref=e284] [cursor=pointer]:
+            - generic [ref=e292]:
+              - generic [ref=e293]: Físico
+              - generic [ref=e294]: Nv 7
+          - tab "Mental Nv 5" [ref=e295] [cursor=pointer]:
+            - generic [ref=e305]:
+              - generic [ref=e306]: Mental
+              - generic [ref=e307]: Nv 5
+          - tab "Social Nv 3" [ref=e308] [cursor=pointer]:
+            - generic [ref=e315]:
+              - generic [ref=e316]: Social
+              - generic [ref=e317]: Nv 3
+        - generic [ref=e318]:
+          - generic [ref=e323]:
+            - generic [ref=e324]: Nivel
+            - generic [ref=e325]: "8"
+          - generic [ref=e326]:
+            - heading "Disciplina" [level=2] [ref=e333]
+            - generic [ref=e334]:
+              - generic [ref=e335]:
+                - text: "67"
+                - generic [ref=e336]: / 206 XP
+              - generic [ref=e337]: 33%
+            - generic [ref=e340]:
+              - generic [ref=e341]: 139 XP para subir
+              - generic [ref=e344]: ≈ 12 días
+              - generic [ref=e348]: 8 d seguidos
+        - paragraph [ref=e351]: "XP total acumulada: 1,005"
+        - generic [ref=e352]:
+          - tablist "Rango" [ref=e353]:
+            - tab "7 días" [ref=e354] [cursor=pointer]
+            - tab "30 días" [selected] [ref=e355] [cursor=pointer]
+            - tab "90 días" [ref=e356] [cursor=pointer]
+            - tab "Todo" [ref=e357] [cursor=pointer]
+          - generic [ref=e358]:
+            - button "Periodo anterior" [ref=e359] [cursor=pointer]
+            - paragraph [ref=e363]: 30 oct – 28 nov
+            - button "Periodo siguiente" [disabled] [ref=e364]
+        - generic [ref=e367]:
+          - generic [ref=e368]:
+            - generic [ref=e369]: XP ganada
+            - generic [ref=e374]: "350"
+            - generic [ref=e375]: 29%
+          - generic [ref=e380]:
+            - generic [ref=e381]: Media diaria
+            - generic [ref=e387]: "11.7"
+            - generic [ref=e388]: 14 por día activo
+          - generic [ref=e389]:
+            - generic [ref=e390]: Mejor día
+            - generic [ref=e399]: "+25"
+            - generic [ref=e400]: 31 oct
+          - generic [ref=e401]:
+            - generic [ref=e402]: Días activos
+            - generic [ref=e408]: "25"
+            - generic [ref=e409]: de 30 · 83%
+          - generic [ref=e410]:
+            - generic [ref=e411]: Mejor racha
+            - generic [ref=e416]: "8"
+            - generic [ref=e417]: días seguidos
+          - generic [ref=e418]:
+            - generic [ref=e419]: Niveles
+            - generic [ref=e426]: "+2"
+            - generic [ref=e427]: en el periodo
+        - generic [ref=e428]:
+          - generic [ref=e429]:
+            - tablist "Métrica" [ref=e430]:
+              - tab "Diario" [selected] [ref=e431] [cursor=pointer]
+              - tab "Acumulado" [ref=e432] [cursor=pointer]
+              - tab "Nivel" [ref=e433] [cursor=pointer]
+            - generic [ref=e434]:
+              - button "Área" [pressed] [ref=e435] [cursor=pointer]
+              - button "Barras" [ref=e439] [cursor=pointer]
+              - button "Línea" [ref=e442] [cursor=pointer]
+          - generic [ref=e446]:
+            - generic [ref=e447]:
+              - paragraph [ref=e448]: Hoy
+              - paragraph [ref=e449]: +7 XP
+            - generic [ref=e450]:
+              - paragraph [ref=e451]: Nivel 8
+              - paragraph [ref=e452]: 1,005 XP en total
+          - img "chart" [ref=e454]:
+            - generic [ref=e455]: "0"
+            - generic [ref=e457]: "9"
+            - generic [ref=e459]: "18"
+            - generic [ref=e461]: "27"
+            - generic [ref=e465]: ⌀ 11.7
+            - generic [ref=e467]: 30 oct
+            - generic [ref=e468]: 13 nov
+            - generic [ref=e469]: 28 nov
+          - generic [ref=e470]:
+            - button "Media" [ref=e471] [cursor=pointer]
+            - generic [ref=e473]: Desliza sobre la gráfica
+        - generic [ref=e474]:
+          - generic [ref=e475]:
+            - generic [ref=e482]:
+              - paragraph [ref=e483]: Meta diaria de XP
+              - paragraph [ref=e484]: Ponte un objetivo para este rasgo
+            - generic [ref=e485]:
+              - button "Bajar meta" [disabled] [ref=e486]
+              - generic [ref=e488]: –
+              - button "Subir meta" [ref=e489] [cursor=pointer]
+          - 'button "Usar la sugerida: 15 XP al día" [ref=e491] [cursor=pointer]'
+        - generic [ref=e492]:
+          - generic [ref=e493]:
+            - paragraph [ref=e494]: Últimas 13 semanas
+            - generic [ref=e495]: 62 días activos
+          - generic [ref=e496]:
+            - generic [aria-hidden] [ref=e497]:
+              - generic [ref=e498]: L
+              - generic [ref=e500]: M
+              - generic [ref=e502]: V
+              - generic [ref=e504]: D
+            - generic [ref=e505]:
+              - generic "31 ago · 0 XP" [ref=e506]
+              - generic "1 sept · 0 XP" [ref=e507]
+              - generic "2 sept · 0 XP" [ref=e508]
+              - generic "3 sept · 0 XP" [ref=e509]
+              - generic "4 sept · 0 XP" [ref=e510]
+              - generic "5 sept · 0 XP" [ref=e511]
+              - generic "6 sept · 0 XP" [ref=e512]
+              - generic "7 sept · 0 XP" [ref=e513]
+              - generic "8 sept · 0 XP" [ref=e514]
+              - generic "9 sept · 0 XP" [ref=e515]
+              - generic "10 sept · 0 XP" [ref=e516]
+              - generic "11 sept · 0 XP" [ref=e517]
+              - generic "12 sept · 0 XP" [ref=e518]
+              - generic "13 sept · 0 XP" [ref=e519]
+              - generic "14 sept · 0 XP" [ref=e520]
+              - generic "15 sept · 0 XP" [ref=e521]
+              - generic "16 sept · 0 XP" [ref=e522]
+              - generic "17 sept · 0 XP" [ref=e523]
+              - generic "18 sept · 0 XP" [ref=e524]
+              - generic "19 sept · 0 XP" [ref=e525]
+              - generic "20 sept · 12 XP" [ref=e526]
+              - generic "21 sept · 22 XP" [ref=e527]
+              - generic "22 sept · 13 XP" [ref=e528]
+              - generic "23 sept · 22 XP" [ref=e529]
+              - generic "24 sept · 21 XP" [ref=e530]
+              - generic "25 sept · 23 XP" [ref=e531]
+              - generic "26 sept · 14 XP" [ref=e532]
+              - generic "27 sept · 21 XP" [ref=e533]
+              - generic "28 sept · 0 XP" [ref=e534]
+              - generic "29 sept · 16 XP" [ref=e535]
+              - generic "30 sept · 23 XP" [ref=e536]
+              - generic "1 oct · 0 XP" [ref=e537]
+              - generic "2 oct · 26 XP" [ref=e538]
+              - generic "3 oct · 20 XP" [ref=e539]
+              - generic "4 oct · 25 XP" [ref=e540]
+              - generic "5 oct · 14 XP" [ref=e541]
+              - generic "6 oct · 24 XP" [ref=e542]
+              - generic "7 oct · 10 XP" [ref=e543]
+              - generic "8 oct · 15 XP" [ref=e544]
+              - generic "9 oct · 26 XP" [ref=e545]
+              - generic "10 oct · 22 XP" [ref=e546]
+              - generic "11 oct · 8 XP" [ref=e547]
+              - generic "12 oct · 18 XP" [ref=e548]
+              - generic "13 oct · 15 XP" [ref=e549]
+              - generic "14 oct · 25 XP" [ref=e550]
+              - generic "15 oct · 0 XP" [ref=e551]
+              - generic "16 oct · 14 XP" [ref=e552]
+              - generic "17 oct · 26 XP" [ref=e553]
+              - generic "18 oct · 10 XP" [ref=e554]
+              - generic "19 oct · 12 XP" [ref=e555]
+              - generic "20 oct · 15 XP" [ref=e556]
+              - generic "21 oct · 17 XP" [ref=e557]
+              - generic "22 oct · 11 XP" [ref=e558]
+              - generic "23 oct · 16 XP" [ref=e559]
+              - generic "24 oct · 20 XP" [ref=e560]
+              - generic "25 oct · 17 XP" [ref=e561]
+              - generic "26 oct · 21 XP" [ref=e562]
+              - generic "27 oct · 15 XP" [ref=e563]
+              - generic "28 oct · 12 XP" [ref=e564]
+              - generic "29 oct · 14 XP" [ref=e565]
+              - generic "30 oct · 15 XP" [ref=e566]
+              - generic "31 oct · 25 XP" [ref=e567]
+              - generic "1 nov · 0 XP" [ref=e568]
+              - generic "2 nov · 8 XP" [ref=e569]
+              - generic "3 nov · 10 XP" [ref=e570]
+              - generic "4 nov · 0 XP" [ref=e571]
+              - generic "5 nov · 11 XP" [ref=e572]
+              - generic "6 nov · 9 XP" [ref=e573]
+              - generic "7 nov · 19 XP" [ref=e574]
+              - generic "8 nov · 0 XP" [ref=e575]
+              - generic "9 nov · 25 XP" [ref=e576]
+              - generic "10 nov · 25 XP" [ref=e577]
+              - generic "11 nov · 22 XP" [ref=e578]
+              - generic "12 nov · 7 XP" [ref=e579]
+              - generic "13 nov · 8 XP" [ref=e580]
+              - generic "14 nov · 0 XP" [ref=e581]
+              - generic "15 nov · 11 XP" [ref=e582]
+              - generic "16 nov · 17 XP" [ref=e583]
+              - generic "17 nov · 11 XP" [ref=e584]
+              - generic "18 nov · 11 XP" [ref=e585]
+              - generic "19 nov · 25 XP" [ref=e586]
+              - generic "20 nov · 0 XP" [ref=e587]
+              - generic "21 nov · 6 XP" [ref=e588]
+              - generic "22 nov · 20 XP" [ref=e589]
+              - generic "23 nov · 7 XP" [ref=e590]
+              - generic "24 nov · 10 XP" [ref=e591]
+              - generic "25 nov · 18 XP" [ref=e592]
+              - generic "26 nov · 12 XP" [ref=e593]
+              - generic "27 nov · 11 XP" [ref=e594]
+              - generic "28 nov · 7 XP" [ref=e595]
+          - generic [ref=e597]: MenosMás
+        - generic [ref=e603]:
+          - paragraph [ref=e604]: Tus días fuertes
+          - paragraph [ref=e605]: Ganas más los lunes.
+          - generic [ref=e606]:
+            - generic [ref=e607]: L
+            - generic [ref=e610]: M
+            - generic [ref=e613]: M
+            - generic [ref=e616]: J
+            - generic [ref=e619]: V
+            - generic [ref=e622]: S
+            - generic [ref=e625]: D
+        - generic [ref=e628]:
+          - generic [ref=e629]:
+            - paragraph [ref=e630]: Comparar rasgos
+            - generic [ref=e631]: 30 oct – 28 nov
+          - generic [ref=e632]:
+            - button "1 Disciplina 350 XP 29%" [ref=e633] [cursor=pointer]:
+              - generic [ref=e634]: "1"
+              - generic [ref=e641]:
+                - generic [ref=e642]: Disciplina
+                - generic [ref=e643]:
+                  - text: 350 XP
+                  - generic [ref=e644]: 29%
+            - button "2 Físico 309 XP 23%" [ref=e650] [cursor=pointer]:
+              - generic [ref=e651]: "2"
+              - generic [ref=e660]:
+                - generic [ref=e661]: Físico
+                - generic [ref=e662]:
+                  - text: 309 XP
+                  - generic [ref=e663]: 23%
+            - button "3 Mental 278 XP 23%" [ref=e669] [cursor=pointer]:
+              - generic [ref=e670]: "3"
+              - generic [ref=e681]:
+                - generic [ref=e682]: Mental
+                - generic [ref=e683]:
+                  - text: 278 XP
+                  - generic [ref=e684]: 23%
+            - button "4 Resiliencia 140 XP 41%" [ref=e690] [cursor=pointer]:
+              - generic [ref=e691]: "4"
+              - generic [ref=e696]:
+                - generic [ref=e697]: Resiliencia
+                - generic [ref=e698]:
+                  - text: 140 XP
+                  - generic [ref=e699]: 41%
+            - button "5 Social 103 XP 91%" [ref=e705] [cursor=pointer]:
+              - generic [ref=e706]: "5"
+              - generic [ref=e714]:
+                - generic [ref=e715]: Social
+                - generic [ref=e716]:
+                  - text: 103 XP
+                  - generic [ref=e717]: 91%
+        - button "Cerrar" [ref=e724] [cursor=pointer]
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - button "Configurar secciones"
+          - generic:
+            - button "Nueva Misión Tarea Única":
+              - generic:
+                - generic:
+                  - generic: Nueva Misión
+                  - generic: Tarea Única
+            - button "Hábito"
+            - button "Proyecto"
+            - button "Nota"
+            - button "LEGACY"
+            - button "! Feed":
+              - generic: "!"
+              - generic: Feed
+            - button "RUTINA"
+            - button "Config"
+            - button "RANGOS"
+            - button "AMIGOS"
+            - button "! Duelos":
+              - generic: "!"
+              - generic: Duelos
+          - generic [ref=e227]:
+            - generic [ref=e228]:
+              - button "1/2" [ref=e229] [cursor=pointer]
+              - button "1/2" [ref=e234] [cursor=pointer]
+            - button [ref=e239] [cursor=pointer]
+            - generic [ref=e241]:
+              - button "1/2" [ref=e242] [cursor=pointer]
+              - button "1/2" [ref=e247] [cursor=pointer]

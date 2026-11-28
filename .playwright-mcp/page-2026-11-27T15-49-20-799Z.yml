@@ -1,0 +1,78 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e18]:
+    - main [ref=f10e199]
+    - generic [ref=f10e604]:
+      - generic [ref=f10e606]:
+        - button "Ajustes" [ref=f10e607] [cursor=pointer]
+        - generic [ref=f10e610]: Filtros de tareas
+        - button "Cerrar" [ref=f10e612] [cursor=pointer]
+      - generic [ref=f10e620]:
+        - generic [ref=f10e626]:
+          - generic [ref=f10e627]: Filtros por Defecto de Tareas
+          - generic [ref=f10e628]: Estado inicial de los filtros de tareas
+        - generic [ref=f10e629]:
+          - generic [ref=f10e630]:
+            - generic [ref=f10e631]: Timeline
+            - generic [ref=f10e634]:
+              - button "ALL" [ref=f10e635] [cursor=pointer]
+              - button "DAY" [ref=f10e636] [cursor=pointer]
+              - button "WEEK" [ref=f10e637] [cursor=pointer]
+              - button "MONTH" [ref=f10e638] [cursor=pointer]
+              - button "3 MONTHS" [ref=f10e639] [cursor=pointer]
+          - generic [ref=f10e640]:
+            - generic [ref=f10e641]: Attribute
+            - generic [ref=f10e644]:
+              - button "All" [ref=f10e645] [cursor=pointer]
+              - button "Disciplina" [ref=f10e646] [cursor=pointer]
+              - button "Resiliencia" [ref=f10e648] [cursor=pointer]
+          - generic [ref=f10e650]:
+            - generic [ref=f10e651]:
+              - generic [ref=f10e652]: Dificultad
+              - generic [ref=f10e662]:
+                - button "All" [ref=f10e663] [cursor=pointer]
+                - button "S" [ref=f10e664] [cursor=pointer]
+                - button "A" [ref=f10e665] [cursor=pointer]
+                - button "B" [ref=f10e666] [cursor=pointer]
+                - button "C" [ref=f10e667] [cursor=pointer]
+            - generic [ref=f10e668]:
+              - generic [ref=f10e669]: Type
+              - generic [ref=f10e678]:
+                - button "All" [ref=f10e679] [cursor=pointer]
+                - button "Normal" [ref=f10e680] [cursor=pointer]
+                - button "Smart" [ref=f10e681] [cursor=pointer]
+            - generic [ref=f10e682]:
+              - generic [ref=f10e683]: Hide Completed
+              - button "Hide Completed" [ref=f10e687] [cursor=pointer]
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - button "Configurar secciones"
+          - generic:
+            - button "Nueva Misión Tarea Única":
+              - generic:
+                - generic:
+                  - generic: Nueva Misión
+                  - generic: Tarea Única
+            - button "Hábito"
+            - button "Proyecto"
+            - button "Nota"
+            - button "LEGACY"
+            - button "! Feed":
+              - generic: "!"
+              - generic: Feed
+            - button "RUTINA"
+            - button "Config"
+            - button "RANGOS"
+            - button "AMIGOS"
+            - button "! Duelos":
+              - generic: "!"
+              - generic: Duelos
+          - generic [ref=f10e403]:
+            - generic [ref=f10e404]:
+              - button "1/2" [ref=f10e405] [cursor=pointer]
+              - button "1/2" [ref=f10e410] [cursor=pointer]
+            - button [ref=f10e415] [cursor=pointer]
+            - generic [ref=f10e417]:
+              - button "1/2" [ref=f10e418] [cursor=pointer]
+              - button "1/2" [ref=f10e423] [cursor=pointer]

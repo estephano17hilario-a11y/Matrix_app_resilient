@@ -1,0 +1,1315 @@
+[     359ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/favicon.ico:1
+[     906ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[    1581ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5182/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[    3851ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/favicon.ico:1
+[    4875ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1071
+[    4888ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1070
+[    4893ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[    4900ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[    4914ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[    4920ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[    4958ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4960ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4960ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4960ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4961ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4961ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4961ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4971ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4971ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4971ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4972ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4972ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4972ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[    4972ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  174467ms] ReferenceError: DOCK_SKIN_CSS is not defined
+    at http://localhost:5182/src/modules/dashboard/components/Dock.tsx?t=1795734431278:964:59
+    at renderWithHooks (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+    at workLoopSync (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19137:13)
+[  174485ms] ReferenceError: DOCK_SKIN_CSS is not defined
+    at http://localhost:5182/src/modules/dashboard/components/Dock.tsx?t=1795734431278:964:59
+    at renderWithHooks (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+    at workLoopSync (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19137:13)
+[  174493ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  174512ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  174513ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  174520ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  174597ms] [ERROR] The above error occurred in one of your React components:
+
+    at http://localhost:5182/src/modules/dashboard/components/Dock.tsx?t=1795734431278:26:46
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795734171798:222:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734171798:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734171798:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  174607ms] [ERROR] CapacitorException: "FocusSession" plugin is not implemented on web
+    at createPluginMethod (http://localhost:5182/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:82:15)
+    at http://localhost:5182/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:89:22 @ :1
+[  174612ms] ReferenceError: DOCK_SKIN_CSS is not defined
+    at http://localhost:5182/src/modules/dashboard/components/Dock.tsx?t=1795734431278:964:59
+    at renderWithHooks (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at beginWork$1 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19753:22)
+    at performUnitOfWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+    at workLoopSync (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19137:13)
+    at renderRootSync (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19116:15)
+    at recoverFromConcurrentError (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:18736:28)
+    at performSyncWorkOnRoot (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:18879:28)
+[  219051ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1071
+[  219058ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1070
+[  219087ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  219096ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  219111ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  219119ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  219183ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219196ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219196ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219197ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219197ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219198ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219198ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219198ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219198ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219199ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219228ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219228ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219229ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219229ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219229ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219229ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219229ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219230ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219230ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219230ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219302ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219303ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219303ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219304ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219304ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219305ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219305ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219305ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219306ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219306ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219311ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219311ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219311ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219312ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219312ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219312ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219313ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219313ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219313ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219313ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219373ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219373ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219374ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219374ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219375ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219375ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219375ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219375ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219375ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219379ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219379ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219379ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219380ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219380ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219381ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219381ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219381ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219381ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219806ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219807ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219808ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219809ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219809ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219809ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219810ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219810ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219811ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219820ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219821ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219821ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219821ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219821ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219822ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219822ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219822ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  219822ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220306ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220307ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220308ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220308ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220309ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220309ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220309ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220309ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220310ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220318ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220319ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220319ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220319ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220321ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220322ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220322ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220323ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  220323ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  314545ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  315169ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5182/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  315689ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  315802ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  315805ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  316641ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/favicon.ico:1
+[  317606ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1071
+[  317612ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1070
+[  317617ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  317622ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  317626ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  317632ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  317656ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317658ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317660ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317660ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317661ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317662ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317662ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317671ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317671ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317671ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317671ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317672ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317672ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  317672ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  369506ms] ReferenceError: StreakHudPill is not defined
+    at http://localhost:5182/src/modules/dashboard/components/AvatarWidget.tsx?t=1795734626210:435:15
+    at renderWithHooks (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at beginWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15980:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+[  369526ms] ReferenceError: StreakHudPill is not defined
+    at http://localhost:5182/src/modules/dashboard/components/AvatarWidget.tsx?t=1795734626210:435:15
+    at renderWithHooks (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at beginWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15980:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+[  369668ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  370210ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5182/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  370405ms] ReferenceError: StreakHudPill is not defined
+    at http://localhost:5182/src/modules/dashboard/components/AvatarWidget.tsx?t=1795734626210:435:15
+    at renderWithHooks (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at updateMemoComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14366:22)
+    at beginWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15977:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+[  370456ms] ReferenceError: StreakHudPill is not defined
+    at http://localhost:5182/src/modules/dashboard/components/AvatarWidget.tsx?t=1795734626210:435:15
+    at renderWithHooks (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at updateMemoComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14366:22)
+    at beginWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15977:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+[  370475ms] [ERROR] The above error occurred in one of your React components:
+
+    at http://localhost:5182/src/modules/dashboard/components/AvatarWidget.tsx?t=1795734626210:120:55
+    at div
+    at div
+    at div
+    at header
+    at _c (http://localhost:5182/src/modules/dashboard/components/StatsHeader.tsx?t=1795734626210:21:3)
+    at div
+    at div
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795734626210:222:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734626210:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734626210:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  370477ms] ReferenceError: StreakHudPill is not defined
+    at http://localhost:5182/src/modules/dashboard/components/AvatarWidget.tsx?t=1795734626210:435:15
+    at renderWithHooks (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at updateMemoComponent (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14366:22)
+    at beginWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15977:22)
+    at beginWork$1 (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19753:22)
+    at performUnitOfWork (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+    at workLoopSync (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19137:13)
+    at renderRootSync (http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19116:15)
+[  383003ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1071
+[  383010ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1070
+[  383046ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  383053ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  383057ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  383063ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  383133ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383142ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383143ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383144ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383144ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383145ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383145ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383145ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383145ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383146ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383197ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383198ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383198ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383198ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383199ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383199ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383199ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383199ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383199ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383199ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383298ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  383334ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383334ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383335ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383335ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383335ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383336ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383336ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383336ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383336ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383336ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383340ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383341ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383341ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383341ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383341ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383341ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383341ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383342ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383342ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383342ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383388ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  383392ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  383545ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383546ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383548ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383548ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383549ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383549ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383549ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383549ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383550ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383554ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383554ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383554ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383555ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383555ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383555ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383555ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383556ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383556ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383768ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383768ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383769ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383769ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383769ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383769ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383770ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383770ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383770ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383784ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383784ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383785ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383785ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383786ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383787ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383787ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383787ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  383787ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384034ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/favicon.ico:1
+[  384254ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384254ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384255ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384255ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384256ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384256ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384257ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384257ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384258ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384269ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384271ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384272ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384273ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384275ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384275ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384276ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384276ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  384277ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  397411ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  398096ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5182/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  398496ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  398610ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  398611ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  398746ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/favicon.ico:1
+[  400459ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1071
+[  400466ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1070
+[  400469ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  400477ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  400480ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  400484ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  400512ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400513ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400513ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400513ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400513ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400513ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400514ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400520ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400520ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400521ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400521ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400522ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400522ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  400523ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  523854ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  523866ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  523867ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  523875ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  523928ms] [ERROR] CapacitorException: "FocusSession" plugin is not implemented on web
+    at createPluginMethod (http://localhost:5182/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:82:15)
+    at http://localhost:5182/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:89:22 @ :1
+[  523962ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  523963ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  525805ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1071
+[  525813ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1070
+[  525815ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  525822ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  525825ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  525830ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  525860ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525861ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525861ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525862ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525862ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525862ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525863ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525869ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525869ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525870ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525871ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525872ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525872ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  525872ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  535325ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  538016ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5182/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  538652ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  538766ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  538770ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  539012ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/favicon.ico:1
+[  540780ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1071
+[  540785ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1070
+[  540789ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  540797ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  540800ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  540805ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  540830ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540831ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540831ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540831ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540832ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540832ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540832ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540838ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540839ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540839ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540839ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540839ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540839ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  540840ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  717329ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/src/modules/store/components/StreakRecoveryModal.tsx?t=1795734975605:1
+[  717330ms] [ERROR] [hmr] Failed to reload /src/modules/store/components/StreakRecoveryModal.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5182/@vite/client:176
+[  780166ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  780176ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  780178ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  780190ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  780242ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  780248ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/src/modules/store/components/StreakRecoveryModal.tsx?t=1795734975605:1
+[  780298ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  780339ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  780340ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  780349ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  780358ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  780364ms] [ERROR] The above error occurred in the <Component> component:
+
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735035882:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  780367ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  780375ms] [ERROR] CapacitorException: "FocusSession" plugin is not implemented on web
+    at createPluginMethod (http://localhost:5182/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:82:15)
+    at http://localhost:5182/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:89:22 @ :1
+[  787817ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/src/modules/store/components/StreakRecoveryModal.tsx?t=1795734975605:1
+[  788029ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1071
+[  788035ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795733593289:1070
+[  788059ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  788066ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  788072ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  788078ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  788145ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788157ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788157ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788159ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788159ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788159ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788159ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788160ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788160ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788174ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788175ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788175ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788176ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788176ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788176ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788176ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788177ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788177ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788183ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  788185ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  788191ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  788239ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788240ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788240ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788241ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788241ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788241ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788242ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788242ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788242ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788246ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788246ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788247ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788247ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788247ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788247ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788247ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788248ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788248ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788274ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  788297ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  788298ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  788314ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788321ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788322ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  788336ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  788340ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  788348ms] [ERROR] CapacitorException: "FocusSession" plugin is not implemented on web
+    at createPluginMethod (http://localhost:5182/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:82:15)
+    at http://localhost:5182/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:89:22 @ :1
+[  819406ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  819472ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  819495ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  819499ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  821704ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  821791ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  821815ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  821822ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  821888ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  821969ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  821989ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  821996ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822104ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822174ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822195ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  822198ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822303ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822352ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822364ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  822370ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822483ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822523ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822536ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  822541ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822599ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822646ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  822659ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  822660ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  823553ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  823589ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  823611ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  823613ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  823799ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  823834ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  823845ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  823848ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  823892ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  823930ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  823942ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  823944ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  823980ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5182/src/Dashboard.tsx?t=1795735075500:1
+[  823982ms] [ERROR] [hmr] Failed to reload /src/Dashboard.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5182/@vite/client:176
+[  823982ms] [ERROR] [hmr] Failed to reload /src/Dashboard.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5182/@vite/client:176
+[  832003ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  832065ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  832077ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  832079ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  920704ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  920782ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  920798ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  920800ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  922682ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  922763ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  922785ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  922790ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923019ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923096ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923120ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  923124ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923190ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923258ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923275ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  923285ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923383ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923446ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923465ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  923466ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923639ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923715ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923740ms] [ERROR] The above error occurred in one of your React components:
+
+    at Lazy
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5182/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5182/src/Dashboard.tsx?t=1795735045265:227:37)
+    at div
+    at NotesProvider (http://localhost:5182/src/modules/notes/context/NotesContext.tsx?t=1795733593289:24:33)
+    at EconomyProvider (http://localhost:5182/src/context/EconomyContext.tsx?t=1795733938872:272:35)
+    at LuxProvider (http://localhost:5182/src/context/LuxContext.tsx?t=1795733593289:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5182/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5182/src/App.tsx?t=1795734791587:51:56)
+    at MotionConfig (http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5182/src/context/ThemeContext.tsx?t=1795733593289:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5182/src/lab/main.tsx?t=1795734791587:272:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  923744ms] Failed to fetch dynamically imported module: http://localhost:5182/src/modules/store/StoreScreen.tsx?t=1795734975605
+[  923910ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  923915ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  923959ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  923972ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  923978ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  923981ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  923981ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[  924006ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  924007ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  924045ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  924048ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925481ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795735176091:1072
+[  925489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795735176091:1071
+[  925493ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  925499ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  925514ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925517ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925517ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925518ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925518ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925518ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925518ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925522ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925522ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925522ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925522ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925522ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925522ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  925523ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926531ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926540ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926541ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926541ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926541ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926541ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926541ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926541ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926541ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926553ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926553ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926553ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926553ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926553ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926554ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926554ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926554ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  926554ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927038ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927039ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927040ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927040ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927040ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927040ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927040ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927041ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927041ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927051ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927056ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927059ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927060ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927060ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927061ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927061ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927062ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  927062ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1064058ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html:1
+[ 1089490ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1089503ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1188648ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[ 1189235ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5182/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[ 1189672ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1189755ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1189758ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1190634ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/favicon.ico:1
+[ 1191615ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795735176091:1072
+[ 1191621ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795735176091:1071
+[ 1191625ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1191632ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1191635ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1191640ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1191662ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191664ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191665ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191665ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191665ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191666ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191666ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191673ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191673ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191673ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191674ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191674ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191674ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1191674ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1209091ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1240702ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[ 1241669ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5182/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[ 1243014ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1243151ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1243156ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1243324ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/favicon.ico:1
+[ 1245172ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795735176091:1072
+[ 1245180ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795735176091:1071
+[ 1245183ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1245190ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1245193ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1245199ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1245249ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245250ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245251ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245251ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245251ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245251ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245252ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245263ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245263ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245263ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245264ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245264ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1245265ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1304165ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[ 1304783ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5182/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[ 1306216ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1306308ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1306312ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1307301ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/favicon.ico:1
+[ 1308255ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795735176091:1072
+[ 1308262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795735176091:1071
+[ 1308266ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1308272ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1308275ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1308280ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1308303ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308304ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308305ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308305ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308305ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308305ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308305ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308312ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308313ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308313ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308313ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308313ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308313ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1308313ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1315449ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5182/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[ 1316452ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5182/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[ 1317891ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1317957ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1317958ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5182/lab.html?free:1
+[ 1318174ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5182/favicon.ico:1
+[ 1319886ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795735176091:1072
+[ 1319893ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/src/modules/notes/NotesView.tsx?t=1795735176091:1071
+[ 1319897ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1319906ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1319910ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1319917ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[ 1319942ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319943ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319943ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319943ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319944ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319944ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319945ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319953ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319954ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319954ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319954ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319954ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319954ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[ 1319954ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5182/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420

@@ -1,0 +1,142 @@
+- generic [ref=f9e1]:
+  - generic [ref=f9e2]:
+    - generic [ref=f9e18]:
+      - banner [ref=f9e21]:
+        - generic [ref=f9e25] [cursor=pointer]:
+          - generic [ref=f9e26]:
+            - 'generic "Daily Score: 30%" [ref=f9e27]': 30%
+            - generic [ref=f9e28]:
+              - img "Avatar" [ref=f9e31]
+              - button "Bronce III" [ref=f9e32]:
+                - img "Bronce III" [ref=f9e33]
+              - 'generic "ELO de hoy: +4"': "+4"
+            - generic [ref=f9e134]: "7"
+          - generic [ref=f9e136]:
+            - generic [ref=f9e137]:
+              - generic [ref=f9e138]:
+                - button "Explorador" [ref=f9e139]
+                - button "Racha de 0 días" [ref=f9e140]:
+                  - img "Racha Ceniza" [ref=f9e146]
+                  - generic [ref=f9e151]: "0"
+              - generic [ref=f9e152]: "1280"
+            - generic [ref=f9e160]:
+              - generic [ref=f9e161]:
+                - generic [ref=f9e168]:
+                  - generic [ref=f9e169]: health
+                  - generic [ref=f9e170]: 100/100
+                - generic [ref=f9e179]:
+                  - generic [ref=f9e180]: xp
+                  - generic [ref=f9e181]: 0/336
+              - generic [ref=f9e183]:
+                - button [ref=f9e185]
+                - button [ref=f9e190]
+      - main [ref=f9e199]:
+        - generic [ref=f9e202]:
+          - generic [ref=f9e205]:
+            - generic [ref=f9e207]:
+              - generic [ref=f9e208]:
+                - generic [ref=f9e209]:
+                  - button "Hoy" [ref=f9e211] [cursor=pointer]
+                  - button "SEMANA" [ref=f9e218] [cursor=pointer]
+                  - button "8 SEMANAs" [ref=f9e222] [cursor=pointer]
+                - button [ref=f9e227] [cursor=pointer]
+              - generic [ref=f9e229]:
+                - button "Abrir El Monitor" [ref=f9e230] [cursor=pointer]
+                - button [ref=f9e233] [cursor=pointer]
+                - button "Ver Proyectos Archivados" [ref=f9e235] [cursor=pointer]
+                - button "Reorganizar Proyectos" [ref=f9e239] [cursor=pointer]
+                - button "Minimizar Gráfico" [ref=f9e243] [cursor=pointer]
+            - generic [ref=f9e247]:
+              - generic [ref=f9e248]:
+                - generic [ref=f9e249]: Goal
+                - generic [ref=f9e250]:
+                  - generic [ref=f9e251]: 1h 15m
+                  - generic [ref=f9e252]: / 3h 30m
+                  - generic [ref=f9e253]: 36%
+              - generic [ref=f9e258]: VIERNES 27 NOV
+            - generic [ref=f9e261]:
+              - generic:
+                - generic: 0h
+                - generic: 15m
+                - generic: 30m
+                - generic: 45m
+                - generic: 1h
+              - generic [ref=f9e262]:
+                - generic [ref=f9e263] [cursor=pointer]: 00h
+                - generic [ref=f9e268] [cursor=pointer]
+                - generic [ref=f9e271] [cursor=pointer]
+                - generic [ref=f9e274] [cursor=pointer]
+                - generic [ref=f9e277] [cursor=pointer]: 04h
+                - generic [ref=f9e282] [cursor=pointer]
+                - generic [ref=f9e285] [cursor=pointer]
+                - generic [ref=f9e288] [cursor=pointer]
+                - generic [ref=f9e291] [cursor=pointer]: 08h
+                - generic [ref=f9e296] [cursor=pointer]
+                - generic [ref=f9e301] [cursor=pointer]
+                - generic [ref=f9e304] [cursor=pointer]
+                - generic [ref=f9e307] [cursor=pointer]: 12h
+                - generic [ref=f9e314] [cursor=pointer]
+                - generic [ref=f9e317] [cursor=pointer]
+                - generic [ref=f9e320] [cursor=pointer]
+                - generic [ref=f9e323] [cursor=pointer]: 16h
+                - generic [ref=f9e328] [cursor=pointer]
+                - generic [ref=f9e331] [cursor=pointer]
+                - generic [ref=f9e334] [cursor=pointer]
+                - generic [ref=f9e337] [cursor=pointer]: 20h
+                - generic [ref=f9e342] [cursor=pointer]
+                - generic [ref=f9e345] [cursor=pointer]
+                - generic [ref=f9e348] [cursor=pointer]
+          - generic [ref=f9e351]:
+            - generic [ref=f9e354] [cursor=pointer]:
+              - button [ref=f9e355]
+              - generic [ref=f9e359]:
+                - heading "Tesis de maestría" [level=3] [ref=f9e361]
+                - generic [ref=f9e365]:
+                  - generic [ref=f9e366]: 0h 50m
+                  - generic [ref=f9e367]: / 2h 30m
+                - generic [ref=f9e368]: 33%
+            - generic [ref=f9e374] [cursor=pointer]:
+              - button [ref=f9e375]
+              - generic [ref=f9e379]:
+                - heading "App personal" [level=3] [ref=f9e381]
+                - generic [ref=f9e385]:
+                  - generic [ref=f9e386]: 0h 25m
+                  - generic [ref=f9e387]: / 1h 00m
+                - generic [ref=f9e388]: 42%
+    - generic [ref=f9e397]:
+      - generic [ref=f9e398]: Logro Desbloqueado
+      - generic [ref=f9e399]:
+        - generic [ref=f9e400]: Impulso
+        - generic [ref=f9e401]: +250 XP
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - button "Configurar secciones" [ref=f9e434] [cursor=pointer]
+          - generic [ref=f9e438]:
+            - button "Nueva Misión Tarea Única" [ref=f9e439] [cursor=pointer]:
+              - generic [ref=f9e444]:
+                - generic [ref=f9e445]: Nueva Misión
+                - generic [ref=f9e446]: Tarea Única
+            - button "Hábito" [ref=f9e448] [cursor=pointer]
+            - button "Proyecto" [ref=f9e453] [cursor=pointer]
+            - button "Nota" [ref=f9e460] [cursor=pointer]
+            - button "LEGACY" [ref=f9e465] [cursor=pointer]
+            - button "! Feed" [ref=f9e474] [cursor=pointer]:
+              - generic [ref=f9e475]: "!"
+              - generic [ref=f9e478]: Feed
+            - button "RUTINA" [ref=f9e479] [cursor=pointer]
+            - button "Config" [ref=f9e486] [cursor=pointer]
+            - button "RANGOS" [ref=f9e492] [cursor=pointer]
+            - button "AMIGOS" [ref=f9e501] [cursor=pointer]
+            - button "! Duelos" [ref=f9e509] [cursor=pointer]:
+              - generic [ref=f9e510]: "!"
+              - generic [ref=f9e520]: Duelos
+          - generic [ref=f9e403]:
+            - generic [ref=f9e404]:
+              - button "1/2" [ref=f9e405] [cursor=pointer]
+              - button "1/2" [ref=f9e410] [cursor=pointer]
+            - button [active] [ref=f9e415] [cursor=pointer]
+            - generic [ref=f9e417]:
+              - button "1/2" [ref=f9e418] [cursor=pointer]
+              - button "1/2" [ref=f9e423] [cursor=pointer]

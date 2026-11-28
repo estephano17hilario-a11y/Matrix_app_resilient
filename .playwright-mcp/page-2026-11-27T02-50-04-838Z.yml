@@ -1,0 +1,197 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e19]:
+    - banner [ref=e22]:
+      - generic [ref=e26] [cursor=pointer]:
+        - generic [ref=e27]:
+          - 'generic "Daily Score: 30%" [ref=e28]': 30%
+          - generic [ref=e29]:
+            - img "Avatar" [ref=e32]
+            - button "Bronce III" [ref=e33]:
+              - img "Bronce III" [ref=e34]
+            - 'generic "ELO de hoy: -1"': "-1"
+          - generic [ref=e135]: "7"
+        - generic [ref=e137]:
+          - generic [ref=e138]:
+            - generic [ref=e139]:
+              - button "Explorador" [ref=e140]
+              - button "Racha de 0 días" [ref=e141]:
+                - img "Racha Ceniza" [ref=e147]
+                - generic [ref=e152]: "0"
+            - generic [ref=e153]: "1280"
+          - generic [ref=e161]:
+            - generic [ref=e162]:
+              - generic [ref=e169]:
+                - generic [ref=e170]: health
+                - generic [ref=e171]: 100/100
+              - generic [ref=e180]:
+                - generic [ref=e181]: xp
+                - generic [ref=e182]: 0/336
+            - generic [ref=e184]:
+              - button [ref=e186]
+              - button [ref=e191]
+    - main [ref=e200]:
+      - generic [ref=e203]:
+        - generic [ref=e206]:
+          - generic [ref=e208]:
+            - generic [ref=e209]:
+              - generic [ref=e210]:
+                - button "Hoy" [ref=e212] [cursor=pointer]
+                - button "SEMANA" [ref=e219] [cursor=pointer]
+                - button "8 SEMANAs" [ref=e223] [cursor=pointer]
+              - button [ref=e228] [cursor=pointer]
+            - generic [ref=e230]:
+              - button "Abrir El Monitor" [ref=e231] [cursor=pointer]
+              - button [ref=e234] [cursor=pointer]
+              - button "Ver Proyectos Archivados" [ref=e236] [cursor=pointer]
+              - button "Reorganizar Proyectos" [ref=e240] [cursor=pointer]
+              - button "Minimizar Gráfico" [ref=e244] [cursor=pointer]
+          - generic [ref=e248]:
+            - generic [ref=e249]:
+              - generic [ref=e250]: Goal
+              - generic [ref=e251]:
+                - generic [ref=e252]: 1h 15m
+                - generic [ref=e253]: / 2h 53m
+                - generic [ref=e254]: 43%
+            - generic [ref=e259]: JUEVES 26 NOV
+          - generic [ref=e262]:
+            - generic:
+              - generic: 0h
+              - generic: 15m
+              - generic: 30m
+              - generic: 45m
+              - generic: 1h
+            - generic [ref=e263]:
+              - generic [ref=e264] [cursor=pointer]: 00h
+              - generic [ref=e269] [cursor=pointer]
+              - generic [ref=e272] [cursor=pointer]
+              - generic [ref=e275] [cursor=pointer]
+              - generic [ref=e278] [cursor=pointer]: 04h
+              - generic [ref=e283] [cursor=pointer]
+              - generic [ref=e286] [cursor=pointer]
+              - generic [ref=e289] [cursor=pointer]
+              - generic [ref=e292] [cursor=pointer]: 08h
+              - generic [ref=e297] [cursor=pointer]
+              - generic [ref=e302] [cursor=pointer]
+              - generic [ref=e305] [cursor=pointer]
+              - generic [ref=e308] [cursor=pointer]: 12h
+              - generic [ref=e315] [cursor=pointer]
+              - generic [ref=e318] [cursor=pointer]
+              - generic [ref=e321] [cursor=pointer]
+              - generic [ref=e324] [cursor=pointer]: 16h
+              - generic [ref=e329] [cursor=pointer]
+              - generic [ref=e332] [cursor=pointer]
+              - generic [ref=e335] [cursor=pointer]
+              - generic [ref=e338] [cursor=pointer]: 20h
+              - generic [ref=e343] [cursor=pointer]
+              - generic [ref=e346] [cursor=pointer]
+              - generic [ref=e349] [cursor=pointer]
+        - generic [ref=e352]:
+          - generic [ref=e355] [cursor=pointer]:
+            - button [ref=e356]
+            - generic [ref=e360]:
+              - heading "Tesis de maestría" [level=3] [ref=e362]
+              - generic [ref=e366]:
+                - generic [ref=e367]: 0h 50m
+                - generic [ref=e368]: / 1h 53m
+              - generic [ref=e369]: 44%
+          - generic [ref=e375] [cursor=pointer]:
+            - button [ref=e376]
+            - generic [ref=e380]:
+              - heading "App personal" [level=3] [ref=e382]
+              - generic [ref=e386]:
+                - generic [ref=e387]: 0h 25m
+                - generic [ref=e388]: / 1h 00m
+              - generic [ref=e389]: 42%
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - button "Configurar secciones"
+          - generic:
+            - button "Nueva Misión Tarea Única":
+              - generic:
+                - generic:
+                  - generic: Nueva Misión
+                  - generic: Tarea Única
+            - button "Hábito"
+            - button "Proyecto"
+            - button "Nota"
+            - button "LEGACY"
+            - button "! Feed":
+              - generic: "!"
+              - generic: Feed
+            - button "RUTINA"
+            - button "Config"
+            - button "RANGOS"
+            - button "AMIGOS"
+            - button "! Duelos":
+              - generic: "!"
+              - generic: Duelos
+          - generic [ref=e404]:
+            - generic [ref=e405]:
+              - button "1/2" [ref=e406] [cursor=pointer]
+              - button "1/2" [ref=e411] [cursor=pointer]
+            - button [ref=e416] [cursor=pointer]
+            - generic [ref=e418]:
+              - button "1/2" [ref=e419] [cursor=pointer]
+              - button "1/2" [ref=e424] [cursor=pointer]
+  - dialog "Progresión" [ref=e434]:
+    - banner [ref=e435]:
+      - generic [ref=e436]:
+        - button "Volver" [ref=e437] [cursor=pointer]
+        - heading "Progresión" [level=1] [ref=e440]
+        - button "Bronce III" [ref=e442] [cursor=pointer]:
+          - img "Bronce" [ref=e443]
+          - generic [ref=e544]: "76"
+          - generic [ref=e545]: ELO
+    - main [ref=e546]:
+      - generic [ref=e2942]:
+        - generic [ref=e2944]:
+          - heading "Tu semana" [level=2] [ref=e2945]
+          - paragraph [ref=e2946]: Los últimos siete días, en una crónica.
+        - generic [ref=e2947]:
+          - generic [ref=e2948]:
+            - generic [aria-hidden] [ref=e2949]: “
+            - generic [ref=e2955]:
+              - paragraph [ref=e2956]: Crónica de 7 días
+              - paragraph [ref=e2957]: Tu semana
+            - paragraph [ref=e2958]:
+              - generic [ref=e2959]: Siete días de los que se recuerdan. Tu ELO subió 26 puntos. De hecho, el ranking te sitúa ahora en Bronce III. Además, entre todas tus sesiones, cuatro horas y 45 minutos de concentración. El siguiente rango te está mirando.
+              - text: Siete días de los que se recuerdan. Tu ELO subió 26 puntos. De hecho, el ranking te sitúa ahora en Bronce III. Además, entre todas tus sesiones, cuatro horas y 45 minutos de concentración. El siguiente rango te está mirando.
+          - generic [ref=e2960]:
+            - generic [ref=e2966]:
+              - paragraph [ref=e2967]: 4h 45m
+              - paragraph [ref=e2968]: Foco total
+            - generic [ref=e2973]:
+              - paragraph [ref=e2974]:
+                - generic [ref=e2975]: "+26"
+              - paragraph [ref=e2976]: ELO de la semana
+              - paragraph [ref=e2977]: Bronce II → Bronce III
+            - generic [ref=e2985]:
+              - paragraph [ref=e2986]: 3/7
+              - paragraph [ref=e2987]: Días con meta de hábitos
+            - generic [ref=e2993]:
+              - paragraph [ref=e2994]: "1"
+              - paragraph [ref=e2995]: Tareas completadas
+          - generic [ref=e2997]:
+            - heading "ELO por día" [level=3] [ref=e3000]
+            - 'img "2026-11-20: 0, 2026-11-21: 0, 2026-11-22: 0, 2026-11-23: 6, 2026-11-24: 8, 2026-11-25: 12, 2026-11-26: 0" [ref=e3006]':
+              - generic [ref=e3008]:
+                - generic [ref=e3021]: "+6"
+                - generic [ref=e3026]: "+8"
+                - generic [ref=e3031]: "+12"
+            - generic [ref=e3040]:
+              - generic [ref=e3041]: V
+              - generic [ref=e3042]: S
+              - generic [ref=e3043]: D
+              - generic [ref=e3044]: L
+              - generic [ref=e3045]: M
+              - generic [ref=e3046]: X
+              - generic [ref=e3047]: J
+    - navigation "Progresión":
+      - tablist [ref=e2912]:
+        - tab "Rango" [ref=e2913] [cursor=pointer]
+        - tab "Rangos" [ref=e2918] [cursor=pointer]
+        - tab "Top" [ref=e2924] [cursor=pointer]
+        - tab "Semana" [selected] [ref=e2933] [cursor=pointer]
+        - tab "Ajustes" [ref=e2938] [cursor=pointer]

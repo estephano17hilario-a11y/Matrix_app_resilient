@@ -1,0 +1,141 @@
+- generic [ref=f10e1]:
+  - generic [ref=f10e18]:
+    - banner [ref=f10e21]:
+      - generic [ref=f10e25] [cursor=pointer]:
+        - generic [ref=f10e26]:
+          - 'generic "Daily Score: 30%" [ref=f10e27]': 30%
+          - generic [ref=f10e28]:
+            - img "Avatar" [ref=f10e31]
+            - button "Bronce III" [ref=f10e32]:
+              - img "Bronce III" [ref=f10e33]
+            - 'generic "ELO de hoy: +4"': "+4"
+          - generic [ref=f10e134]: "7"
+        - generic [ref=f10e136]:
+          - generic [ref=f10e137]:
+            - generic [ref=f10e138]:
+              - button "Explorador" [ref=f10e139]
+              - button "Racha de 0 días" [ref=f10e140]:
+                - img "Racha Ceniza" [ref=f10e146]
+                - generic [ref=f10e151]: "0"
+            - generic [ref=f10e152]: "1280"
+          - generic [ref=f10e160]:
+            - generic [ref=f10e161]:
+              - generic [ref=f10e168]:
+                - generic [ref=f10e169]: health
+                - generic [ref=f10e170]: 100/100
+              - generic [ref=f10e179]:
+                - generic [ref=f10e180]: xp
+                - generic [ref=f10e181]: 0/336
+            - generic [ref=f10e183]:
+              - button [ref=f10e185]
+              - button [ref=f10e190]
+    - generic [ref=f10e435]:
+      - generic [ref=f10e437]:
+        - button "Ver Progreso" [ref=f10e438] [cursor=pointer]
+        - generic [ref=f10e443]:
+          - button [ref=f10e444] [cursor=pointer]
+          - button [ref=f10e447] [cursor=pointer]
+      - generic [ref=f10e451]: Métricas no disponibles
+    - main [ref=f10e199]:
+      - generic [ref=f10e453]:
+        - generic [ref=f10e455]:
+          - button "MISIONES" [active] [ref=f10e456] [cursor=pointer]
+          - button "ESTRATEGIA" [ref=f10e457] [cursor=pointer]
+        - generic [ref=f10e458]:
+          - generic [ref=f10e459]:
+            - generic [ref=f10e461]:
+              - generic [ref=f10e462]: Límites Diarios
+              - button [ref=f10e467] [cursor=pointer]
+            - generic [ref=f10e471]:
+              - heading "Misiones Activas" [level=2] [ref=f10e472]
+              - generic [ref=f10e473]:
+                - button [ref=f10e474] [cursor=pointer]
+                - generic [ref=f10e477]: "4"
+                - button "Abrir El Monitor" [ref=f10e483] [cursor=pointer]
+                - button [ref=f10e486] [cursor=pointer]
+          - generic [ref=f10e489]:
+            - generic [ref=f10e493] [cursor=pointer]:
+              - button [ref=f10e494]
+              - generic [ref=f10e497]:
+                - generic [ref=f10e498]:
+                  - heading "Preparar presentación del cliente" [level=3] [ref=f10e499]
+                  - generic [ref=f10e500]: S
+                - generic [ref=f10e502]: Hoy
+              - generic [ref=f10e506]:
+                - generic:
+                  - button
+                  - button
+            - generic [ref=f10e512] [cursor=pointer]:
+              - button [ref=f10e513]
+              - generic [ref=f10e516]:
+                - generic [ref=f10e517]:
+                  - heading "Entregar informe trimestral" [level=3] [ref=f10e518]
+                  - generic [ref=f10e519]: A
+                - generic [ref=f10e522]:
+                  - text: Hoy
+                  - generic [ref=f10e525]: · 10:00 AM
+              - generic [ref=f10e526]:
+                - generic:
+                  - button
+                  - button
+            - generic [ref=f10e532] [cursor=pointer]:
+              - button [ref=f10e533]
+              - generic [ref=f10e539]:
+                - generic [ref=f10e540]:
+                  - heading "Comprar víveres" [level=3] [ref=f10e541]
+                  - generic [ref=f10e542]: B
+                - generic [ref=f10e544]:
+                  - generic [ref=f10e545]: Disciplina
+                  - generic [ref=f10e547]: Hoy
+              - generic [ref=f10e550]:
+                - generic:
+                  - button
+                  - button
+            - generic [ref=f10e556] [cursor=pointer]:
+              - button [ref=f10e557]
+              - generic [ref=f10e563]:
+                - generic [ref=f10e564]:
+                  - heading "Llamar al dentista" [level=3] [ref=f10e565]
+                  - generic [ref=f10e566]: C
+                - generic [ref=f10e568]:
+                  - generic [ref=f10e569]: Disciplina
+                  - generic [ref=f10e571]:
+                    - text: Hoy
+                    - generic [ref=f10e574]: · 4:30 PM
+              - generic [ref=f10e575]:
+                - generic:
+                  - button
+                  - button
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - button "Configurar secciones"
+          - generic:
+            - button "Nueva Misión Tarea Única":
+              - generic:
+                - generic:
+                  - generic: Nueva Misión
+                  - generic: Tarea Única
+            - button "Hábito"
+            - button "Proyecto"
+            - button "Nota"
+            - button "LEGACY"
+            - button "! Feed":
+              - generic: "!"
+              - generic: Feed
+            - button "RUTINA"
+            - button "Config"
+            - button "RANGOS"
+            - button "AMIGOS"
+            - button "! Duelos":
+              - generic: "!"
+              - generic: Duelos
+          - generic [ref=f10e403]:
+            - generic [ref=f10e404]:
+              - button "1/2" [ref=f10e405] [cursor=pointer]
+              - button "1/2" [ref=f10e410] [cursor=pointer]
+            - button [ref=f10e415] [cursor=pointer]
+            - generic [ref=f10e417]:
+              - button "1/2" [ref=f10e418] [cursor=pointer]
+              - button "1/2" [ref=f10e423] [cursor=pointer]

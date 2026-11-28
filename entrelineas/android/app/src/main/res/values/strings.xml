@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Entrelíneas</string>
+    <string name="title_activity_main">Entrelíneas</string>
+    <string name="package_name">com.entrelineas.app</string>
+    <string name="custom_url_scheme">com.entrelineas.app</string>
+    <string name="widget_streak_desc">Tu racha de lectura y la semana en puntitos</string>
+    <string name="widget_room_desc">Tu sala de lectura en pareja</string>
+    <string name="widget_reading_desc">Tu libro actual y el recordatorio del día</string>
+</resources>

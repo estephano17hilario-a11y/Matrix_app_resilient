@@ -1,0 +1,416 @@
+[      88ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[     134ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=5fd4d5fe:21551
+[     339ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:1781
+[     340ms] [LOG] i18next: languageChanged es @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     341ms] [LOG] i18next: initialized {debug: true, initAsync: true, ns: Array(1), defaultNS: Array(1), fallbackLng: Array(1)} @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     418ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     419ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     590ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html:1
+[     667ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html:1
+[     668ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html:1
+[     787ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     805ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     816ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     829ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[     836ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     855ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     867ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     882ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     902ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     917ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     933ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     949ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     962ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[     978ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1051
+[     982ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1050
+[     985ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:8085
+[     988ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:8085
+[     995ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:8085
+[     997ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:8085
+[    1013ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1014ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1014ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1014ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1014ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1014ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1014ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1018ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1018ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1018ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1018ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1018ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1018ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1018ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1617ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[    1621ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[    1621ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[    1622ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1629ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1629ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1630ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1630ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1630ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1630ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1630ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1630ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1640ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1640ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1640ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1640ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1640ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1640ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1640ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1640ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    1640ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2116ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[    2121ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2121ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2121ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2121ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2121ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2121ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2121ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2121ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2121ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2123ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2124ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2124ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2124ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2124ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2124ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2124ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2124ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[    2124ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[   11461ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11461ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11461ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11462ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11463ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11463ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11463ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11463ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11463ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11463ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11463ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11464ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11464ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11464ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11464ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11464ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11464ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11464ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11465ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11465ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11465ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11465ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11465ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11465ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11465ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11465ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11465ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11466ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11466ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11466ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11466ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11468ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11468ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11468ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11485ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11485ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11486ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11486ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11486ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11486ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11486ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11490ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11490ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11490ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11490ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11490ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11490ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11490ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11491ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11491ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11491ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11491ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11492ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11492ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11492ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11492ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11492ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11493ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[   11493ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :1
+[  103042ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  103043ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  104895ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  104905ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  104907ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  104913ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  104914ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  104976ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  106787ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  106788ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  108680ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  108681ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  108699ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  108717ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  108718ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  108719ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  108719ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  108720ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  108720ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  109235ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  109254ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  109266ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  109268ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  109269ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  110621ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  110622ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  111154ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111169ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111170ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111170ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111171ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111171ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111171ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111174ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111174ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111174ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111174ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111174ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111174ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  111175ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  203412ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  203413ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  203425ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:196
+[  205302ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  205307ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  205309ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  205320ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  205322ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  205398ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  207171ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  207172ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  209041ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  209042ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  209056ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  209070ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  209071ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  209071ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  209071ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  209071ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  209072ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  209587ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  209596ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  209612ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  209615ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  209616ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  210960ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  210960ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  211472ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211485ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211485ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211486ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211487ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  211488ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218431ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=5fd4d5fe:21551
+[  218569ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:1781
+[  218570ms] [LOG] i18next: languageChanged es @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  218570ms] [LOG] i18next: initialized {debug: true, initAsync: true, ns: Array(1), defaultNS: Array(1), fallbackLng: Array(1)} @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  218622ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  218622ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  218632ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:196
+[  218643ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:170
+[  218680ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:7
+[  218681ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:124
+[  218681ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:124
+[  218681ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:124
+[  218681ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:124
+[  218681ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:148
+[  218681ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:148
+[  218681ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:148
+[  218681ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:148
+[  218681ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:148
+[  218681ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ http://localhost:5174/src/utils/soundEffects.ts:148
+[  218684ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html:1
+[  218718ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html:1
+[  218718ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html:1
+[  218797ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  218814ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  218829ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  218846ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  218861ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  218882ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218885ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218885ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218885ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218885ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218885ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218885ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218886ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:8085
+[  218888ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:8085
+[  218890ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:8085
+[  218894ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218894ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218895ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218895ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218895ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218895ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218895ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  218936ms] [ERROR] Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216. @ http://localhost:5174/src/components/AchievementToast.tsx:29
+[  219761ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  219766ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  219766ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  219767ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219770ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219771ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219771ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219771ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219771ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219771ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219771ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219771ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219777ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219777ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219777ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219777ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219777ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219777ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219777ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219777ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219777ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  219779ms] [ERROR] Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216. @ http://localhost:5174/src/components/AchievementToast.tsx:29
+[  220256ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  220262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220262ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220264ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220265ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220265ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220265ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220265ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220265ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220265ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220265ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220265ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  220267ms] [ERROR] Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216. @ http://localhost:5174/src/components/AchievementToast.tsx:29
+[  221163ms] [ERROR] Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216. @ http://localhost:5174/src/components/AchievementToast.tsx:29
+[  222163ms] [ERROR] Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216. @ http://localhost:5174/src/components/AchievementToast.tsx:29
+[  223436ms] [ERROR] Blocked call to navigator.vibrate because user hasn't tapped on the frame or any embedded frame yet: https://www.chromestatus.com/feature/5644273861001216. @ http://localhost:5174/src/components/AchievementToast.tsx:29
+[  226479ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  226480ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  228748ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  228758ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  228759ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  228768ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  228769ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  228847ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  231059ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  231060ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  231068ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  231069ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  231071ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  231074ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  231075ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  231075ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  231076ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  231565ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  231581ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  231596ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  231597ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  231597ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233353ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  233354ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  233850ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233862ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233863ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233863ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233863ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233864ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233864ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233865ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233865ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233865ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233865ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233865ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233865ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  233865ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  235605ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  235607ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  237883ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  237884ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  240123ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  240125ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  240126ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  240127ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  240128ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  240182ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  242402ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  242403ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  242414ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  242416ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  242417ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  242417ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  242418ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  242419ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  242419ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  242917ms] [LOG] i18next::translator: missingKey es translation common.minimize Minimizar @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  242954ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  242966ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  242967ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  242968ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=5fd4d5fe:5420
+[  244698ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206
+[  244699ms] [LOG] i18next::translator: missingKey es translation dock.configureSections Configurar secciones @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=5fd4d5fe:206

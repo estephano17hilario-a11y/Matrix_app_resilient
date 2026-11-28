@@ -1,0 +1,473 @@
+[    6860ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[    6894ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[   27149ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[   31874ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:208
+[   31985ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:182
+[   32164ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[   32224ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   32227ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   32227ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   32228ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   32229ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   32229ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   32329ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[   32330ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[   35614ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[   35997ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[   36023ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[   36168ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[   36174ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[   49337ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   49376ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   49380ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   49510ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:208
+[   49548ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:182
+[   49583ms] [ERROR] CapacitorException: "FocusSession" plugin is not implemented on web
+    at createPluginMethod (http://localhost:5174/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:82:15)
+    at http://localhost:5174/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:89:22 @ :1
+[   49656ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[   49657ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[   51568ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[   51579ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[   51582ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[   51589ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[   54659ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   54665ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   54667ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   54697ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:208
+[   54720ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:182
+[   54768ms] [ERROR] CapacitorException: "FocusSession" plugin is not implemented on web
+    at createPluginMethod (http://localhost:5174/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:82:15)
+    at http://localhost:5174/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:89:22 @ :1
+[   54825ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[   54826ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[   55270ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[   55280ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[   55352ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[   55358ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[   61322ms] Error: useEconomy must be used within an EconomyProvider
+    at useEconomy (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793707286:456:11)
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795793707286:243:25)
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+[   61336ms] Error: useEconomy must be used within an EconomyProvider
+    at useEconomy (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793707286:456:11)
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795793707286:243:25)
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+[   61355ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   61366ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   61369ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   61392ms] [ERROR] The above error occurred in the <Dashboard> component:
+
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795793707286:227:37)
+    at div
+    at NotesProvider (http://localhost:5174/src/modules/notes/context/NotesContext.tsx:24:33)
+    at EconomyProvider (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793709137:272:35)
+    at LuxProvider (http://localhost:5174/src/context/LuxContext.tsx:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5174/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5174/src/App.tsx?t=1795793698725:51:56)
+    at MotionConfig (http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5174/src/context/ThemeContext.tsx:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5174/src/lab/main.tsx:305:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[   61403ms] [ERROR] CapacitorException: "FocusSession" plugin is not implemented on web
+    at createPluginMethod (http://localhost:5174/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:82:15)
+    at http://localhost:5174/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:89:22 @ :1
+[   61405ms] Error: useEconomy must be used within an EconomyProvider
+    at useEconomy (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793707286:456:11)
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795793707286:243:25)
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19753:22)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+    at workLoopSync (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19137:13)
+    at renderRootSync (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19116:15)
+    at recoverFromConcurrentError (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:18736:28)
+[   61902ms] Error: useEconomy must be used within an EconomyProvider
+    at useEconomy (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793707286:456:11)
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795793707286:243:25)
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+[   61904ms] Error: useEconomy must be used within an EconomyProvider
+    at useEconomy (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793707286:456:11)
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795793707286:243:25)
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+[   61905ms] [ERROR] The above error occurred in the <Dashboard> component:
+
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795793707286:227:37)
+    at div
+    at NotesProvider (http://localhost:5174/src/modules/notes/context/NotesContext.tsx:24:33)
+    at EconomyProvider (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793709137:272:35)
+    at LuxProvider (http://localhost:5174/src/context/LuxContext.tsx:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5174/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5174/src/App.tsx?t=1795793698725:51:56)
+    at MotionConfig (http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5174/src/context/ThemeContext.tsx:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5174/src/lab/main.tsx:305:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[   61906ms] Error: useEconomy must be used within an EconomyProvider
+    at useEconomy (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793707286:456:11)
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795793707286:243:25)
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19753:22)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+    at workLoopSync (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19137:13)
+    at renderRootSync (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19116:15)
+    at recoverFromConcurrentError (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:18736:28)
+[   62063ms] Error: useEconomy must be used within an EconomyProvider
+    at useEconomy (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793707286:456:11)
+    at StoreContent (http://localhost:5174/src/modules/store/StoreScreen.tsx?t=1795793707286:541:78)
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+[   62130ms] Error: useEconomy must be used within an EconomyProvider
+    at useEconomy (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793707286:456:11)
+    at StoreContent (http://localhost:5174/src/modules/store/StoreScreen.tsx?t=1795793707286:541:78)
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+[   62149ms] [ERROR] The above error occurred in the <StoreContent> component:
+
+    at StoreContent (http://localhost:5174/src/modules/store/StoreScreen.tsx?t=1795793707286:536:25)
+    at StoreScreenComponent
+    at Component
+    at Suspense
+    at div
+    at http://localhost:5174/src/modules/dashboard/components/ViewContainer.tsx:58:55
+    at div
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795793709137:227:37)
+    at div
+    at NotesProvider (http://localhost:5174/src/modules/notes/context/NotesContext.tsx:24:33)
+    at EconomyProvider (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793709137:272:35)
+    at LuxProvider (http://localhost:5174/src/context/LuxContext.tsx:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5174/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5174/src/App.tsx?t=1795793709137:51:56)
+    at MotionConfig (http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5174/src/context/ThemeContext.tsx:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5174/src/lab/main.tsx:305:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[   62153ms] Error: useEconomy must be used within an EconomyProvider
+    at useEconomy (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793707286:456:11)
+    at StoreContent (http://localhost:5174/src/modules/store/StoreScreen.tsx?t=1795793707286:541:78)
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at mountIndeterminateComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14926:21)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15914:22)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19753:22)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+    at workLoopSync (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19137:13)
+    at renderRootSync (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19116:15)
+    at recoverFromConcurrentError (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:18736:28)
+[   69150ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:208
+[   69180ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:182
+[   69241ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[   69243ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[   69243ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[   70042ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[   70047ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[   70076ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[   70080ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[   72258ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   72260ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   72272ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   72273ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   72765ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   72767ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   72775ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[   72777ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  200435ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  201855ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  202349ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:208
+[  202382ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:182
+[  202487ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  202551ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  202555ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  203120ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  204150ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  204326ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:208
+[  204346ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:182
+[  204446ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  204573ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  204574ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  204661ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[  205151ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[  205166ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[  205170ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  205175ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  205406ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  205421ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  205452ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  205453ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  205910ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  205911ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  205921ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  205922ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  210900ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  212009ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  212543ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:208
+[  212582ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:182
+[  212675ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  212740ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  212745ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  212828ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[  214403ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[  214419ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[  214424ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  214430ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  404725ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  406198ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  406622ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:208
+[  406693ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx:182
+[  406957ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  407216ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  407217ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  407578ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[  409129ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[  409148ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[  409154ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  409162ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  445421ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  446572ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  447076ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794093831:208
+[  447129ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794093831:182
+[  447337ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  447439ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  447442ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  447505ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[  447918ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  447976ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  448728ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  448751ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  449101ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  449112ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  449540ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[  449551ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[  449555ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  449564ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  497445ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  498727ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  499055ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794093831:208
+[  499112ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794093831:182
+[  499318ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  499582ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  499584ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  499866ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[  501527ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[  501538ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[  501543ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  501551ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  517892ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  517907ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  517912ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  517971ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  520930ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  520945ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  520950ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  521013ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  523449ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794171005:208
+[  523456ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794171005:182
+[  533184ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794180871:208
+[  533188ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794180871:182
+[  547335ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[  548062ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[  548738ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794195713:208
+[  548795ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794195713:182
+[  549005ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  549096ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  549100ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[  549282ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[  549554ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[  549571ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[  549620ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  549628ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  550286ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  550300ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  550336ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  550337ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  550744ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  550745ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  550756ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  550758ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  674038ms] ReferenceError: showPieces is not defined
+    at http://localhost:5174/src/modules/dashboard/components/Dock.tsx?t=1795794321473:992:145
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15980:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+[  674072ms] ReferenceError: showPieces is not defined
+    at http://localhost:5174/src/modules/dashboard/components/Dock.tsx?t=1795794321473:992:145
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15980:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+[  674115ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  674154ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  674168ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[  674203ms] [ERROR] The above error occurred in one of your React components:
+
+    at http://localhost:5174/src/modules/dashboard/components/Dock.tsx?t=1795794321473:51:46
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795794195713:227:37)
+    at div
+    at NotesProvider (http://localhost:5174/src/modules/notes/context/NotesContext.tsx:24:33)
+    at EconomyProvider (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793716085:272:35)
+    at LuxProvider (http://localhost:5174/src/context/LuxContext.tsx:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5174/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5174/src/App.tsx?t=1795794195713:51:56)
+    at MotionConfig (http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5174/src/context/ThemeContext.tsx:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5174/src/lab/main.tsx?t=1795794195713:305:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  674223ms] [ERROR] CapacitorException: "FocusSession" plugin is not implemented on web
+    at createPluginMethod (http://localhost:5174/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:82:15)
+    at http://localhost:5174/node_modules/.vite/deps/chunk-H7KMIVLG.js?v=15c716ee:89:22 @ :1
+[  674228ms] ReferenceError: showPieces is not defined
+    at http://localhost:5174/src/modules/dashboard/components/Dock.tsx?t=1795794321473:992:145
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15980:22)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19753:22)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+    at workLoopSync (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19137:13)
+    at renderRootSync (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19116:15)
+    at recoverFromConcurrentError (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:18736:28)
+[  677427ms] ReferenceError: showPieces is not defined
+    at http://localhost:5174/src/modules/dashboard/components/Dock.tsx?t=1795794325172:992:145
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at updateMemoComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14366:22)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15977:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+[  677512ms] ReferenceError: showPieces is not defined
+    at http://localhost:5174/src/modules/dashboard/components/Dock.tsx?t=1795794325172:992:145
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at updateMemoComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14366:22)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15977:22)
+    at HTMLUnknownElement.callCallback2 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3674:22)
+    at Object.invokeGuardedCallbackDev (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3699:24)
+    at invokeGuardedCallback (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:3733:39)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19765:15)
+[  677519ms] [ERROR] The above error occurred in one of your React components:
+
+    at http://localhost:5174/src/modules/dashboard/components/Dock.tsx?t=1795794325172:51:46
+    at main
+    at div
+    at div
+    at Dashboard (http://localhost:5174/src/Dashboard.tsx?t=1795794195713:227:37)
+    at div
+    at NotesProvider (http://localhost:5174/src/modules/notes/context/NotesContext.tsx:24:33)
+    at EconomyProvider (http://localhost:5174/src/context/EconomyContext.tsx?t=1795793716085:272:35)
+    at LuxProvider (http://localhost:5174/src/context/LuxContext.tsx:21:31)
+    at div
+    at div
+    at div
+    at RewardProvider (http://localhost:5174/src/modules/rewards/context/RewardContext.tsx:20:34)
+    at AppRoutes (http://localhost:5174/src/App.tsx?t=1795794195713:51:56)
+    at MotionConfig (http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:679:25)
+    at ThemeProvider (http://localhost:5174/src/context/ThemeContext.tsx:27:33)
+    at AppShell
+    at LabAuth (http://localhost:5174/src/lab/main.tsx?t=1795794195713:305:22)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14032
+[  677523ms] ReferenceError: showPieces is not defined
+    at http://localhost:5174/src/modules/dashboard/components/Dock.tsx?t=1795794325172:992:145
+    at renderWithHooks (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:11548:26)
+    at updateFunctionComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14582:28)
+    at updateSimpleMemoComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14463:18)
+    at updateMemoComponent (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:14366:22)
+    at beginWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:15977:22)
+    at beginWork$1 (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19753:22)
+    at performUnitOfWork (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19198:20)
+    at workLoopSync (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19137:13)
+    at renderRootSync (http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:19116:15)
+[  684142ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794195713:208
+[  684192ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794195713:182
+[  684197ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[  684209ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[  684230ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[  684242ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085

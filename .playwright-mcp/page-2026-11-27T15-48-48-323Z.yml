@@ -1,0 +1,143 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e2]:
+    - generic [ref=f10e18]:
+      - banner [ref=f10e21]:
+        - generic [ref=f10e25] [cursor=pointer]:
+          - generic [ref=f10e26]:
+            - 'generic "Daily Score: 30%" [ref=f10e27]': 30%
+            - generic [ref=f10e28]:
+              - img "Avatar" [ref=f10e31]
+              - button "Bronce III" [ref=f10e32]:
+                - img "Bronce III" [ref=f10e33]
+              - 'generic "ELO de hoy: +4"': "+4"
+            - generic [ref=f10e134]: "7"
+          - generic [ref=f10e136]:
+            - generic [ref=f10e137]:
+              - generic [ref=f10e138]:
+                - button "Explorador" [ref=f10e139]
+                - button "Racha de 0 días" [ref=f10e140]:
+                  - img "Racha Ceniza" [ref=f10e146]
+                  - generic [ref=f10e151]: "0"
+              - generic [ref=f10e152]: "1280"
+            - generic [ref=f10e160]:
+              - generic [ref=f10e161]:
+                - generic [ref=f10e168]:
+                  - generic [ref=f10e169]: health
+                  - generic [ref=f10e170]: 100/100
+                - generic [ref=f10e179]:
+                  - generic [ref=f10e180]: xp
+                  - generic [ref=f10e181]: 0/336
+              - generic [ref=f10e183]:
+                - button [ref=f10e185]
+                - button [ref=f10e190]
+      - main [ref=f10e199]:
+        - generic [ref=f10e202]:
+          - generic [ref=f10e205]:
+            - generic [ref=f10e207]:
+              - generic [ref=f10e208]:
+                - generic [ref=f10e209]:
+                  - button "Hoy" [ref=f10e211] [cursor=pointer]
+                  - button "SEMANA" [ref=f10e218] [cursor=pointer]
+                  - button "8 SEMANAs" [ref=f10e222] [cursor=pointer]
+                - button [ref=f10e227] [cursor=pointer]
+              - generic [ref=f10e229]:
+                - button "Abrir El Monitor" [ref=f10e230] [cursor=pointer]
+                - button [ref=f10e233] [cursor=pointer]
+                - button "Ver Proyectos Archivados" [ref=f10e235] [cursor=pointer]
+                - button "Reorganizar Proyectos" [ref=f10e239] [cursor=pointer]
+                - button "Minimizar Gráfico" [ref=f10e243] [cursor=pointer]
+            - generic [ref=f10e247]:
+              - generic [ref=f10e248]:
+                - generic [ref=f10e249]: Goal
+                - generic [ref=f10e250]:
+                  - generic [ref=f10e251]: 1h 15m
+                  - generic [ref=f10e252]: / 3h 30m
+                  - generic [ref=f10e253]: 36%
+              - generic [ref=f10e258]: VIERNES 27 NOV
+            - generic [ref=f10e261]:
+              - generic:
+                - generic: 0h
+                - generic: 15m
+                - generic: 30m
+                - generic: 45m
+                - generic: 1h
+              - generic [ref=f10e262]:
+                - generic [ref=f10e263] [cursor=pointer]: 00h
+                - generic [ref=f10e268] [cursor=pointer]
+                - generic [ref=f10e271] [cursor=pointer]
+                - generic [ref=f10e274] [cursor=pointer]
+                - generic [ref=f10e277] [cursor=pointer]: 04h
+                - generic [ref=f10e282] [cursor=pointer]
+                - generic [ref=f10e285] [cursor=pointer]
+                - generic [ref=f10e288] [cursor=pointer]
+                - generic [ref=f10e291] [cursor=pointer]: 08h
+                - generic [ref=f10e296] [cursor=pointer]
+                - generic [ref=f10e301] [cursor=pointer]
+                - generic [ref=f10e304] [cursor=pointer]
+                - generic [ref=f10e307] [cursor=pointer]: 12h
+                - generic [ref=f10e314] [cursor=pointer]
+                - generic [ref=f10e317] [cursor=pointer]
+                - generic [ref=f10e320] [cursor=pointer]
+                - generic [ref=f10e323] [cursor=pointer]: 16h
+                - generic [ref=f10e328] [cursor=pointer]
+                - generic [ref=f10e331] [cursor=pointer]
+                - generic [ref=f10e334] [cursor=pointer]
+                - generic [ref=f10e337] [cursor=pointer]: 20h
+                - generic [ref=f10e342] [cursor=pointer]
+                - generic [ref=f10e345] [cursor=pointer]
+                - generic [ref=f10e348] [cursor=pointer]
+          - generic [ref=f10e351]:
+            - generic [ref=f10e354] [cursor=pointer]:
+              - button [ref=f10e355]
+              - generic [ref=f10e359]:
+                - heading "Tesis de maestría" [level=3] [ref=f10e361]
+                - generic [ref=f10e365]:
+                  - generic [ref=f10e366]: 0h 50m
+                  - generic [ref=f10e367]: / 2h 30m
+                - generic [ref=f10e368]: 33%
+            - generic [ref=f10e374] [cursor=pointer]:
+              - button [ref=f10e375]
+              - generic [ref=f10e379]:
+                - heading "App personal" [level=3] [ref=f10e381]
+                - generic [ref=f10e385]:
+                  - generic [ref=f10e386]: 0h 25m
+                  - generic [ref=f10e387]: / 1h 00m
+                - generic [ref=f10e388]: 42%
+    - generic [ref=f10e397]:
+      - generic [ref=f10e398]: Logro Desbloqueado
+      - generic [ref=f10e399]:
+        - generic [ref=f10e400]: Despertar
+        - generic [ref=f10e401]: +50 XP
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - button "Configurar secciones"
+          - generic:
+            - button "Nueva Misión Tarea Única":
+              - generic:
+                - generic:
+                  - generic: Nueva Misión
+                  - generic: Tarea Única
+            - button "Hábito"
+            - button "Proyecto"
+            - button "Nota"
+            - button "LEGACY"
+            - button "! Feed":
+              - generic: "!"
+              - generic: Feed
+            - button "RUTINA"
+            - button "Config"
+            - button "RANGOS"
+            - button "AMIGOS"
+            - button "! Duelos":
+              - generic: "!"
+              - generic: Duelos
+          - generic [ref=f10e403]:
+            - generic [ref=f10e404]:
+              - button "1/2" [ref=f10e405] [cursor=pointer]
+              - button "1/2" [ref=f10e410] [cursor=pointer]
+            - button [ref=f10e415] [cursor=pointer]
+            - generic [ref=f10e417]:
+              - button "1/2" [ref=f10e418] [cursor=pointer]
+              - button "1/2" [ref=f10e423] [cursor=pointer]

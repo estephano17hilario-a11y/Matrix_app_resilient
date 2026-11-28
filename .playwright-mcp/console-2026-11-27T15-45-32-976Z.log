@@ -1,0 +1,24 @@
+[      95ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[     118ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[     123ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[     194ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[     195ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[     195ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:5420
+[     467ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:5174/node_modules/.vite/deps/chunk-NUMECXU6.js?v=15c716ee:21551
+[    1531ms] [INFO] 🌐 i18next is maintained with support from Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙 @ http://localhost:5174/node_modules/.vite/deps/chunk-AYALHKJN.js?v=15c716ee:1781
+[    2061ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794195713:208
+[    2126ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/tasks/TaskList.tsx?t=1795794195713:182
+[    2306ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[    2666ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[    2674ms] [WARNING] Notifications permission has been blocked as the user has ignored the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ http://localhost:5174/lab.html?demo:1
+[    3019ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5174/favicon.ico:1
+[    4897ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1072
+[    4910ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/src/modules/notes/NotesView.tsx:1071
+[    4914ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[    4924ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ http://localhost:5174/node_modules/.vite/deps/framer-motion.js?v=15c716ee:8085
+[   10708ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   10714ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   10764ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   10765ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   10784ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
+[   10807ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3642
