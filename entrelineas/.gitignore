@@ -1,0 +1,10 @@
+node_modules
+dist
+data
+.testdata
+.server.log
+android/app/build
+android/.gradle
+ios/App/Pods
+.impeccable/review
+.impeccable/mocks
