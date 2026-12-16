@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T12:00:00.000Z",
+  "title": "Design System: Lux",
+  "extensions": {
+    "colorMeta": {
+      "void": { "role": "neutral", "displayName": "Vacío Nocturno", "canonical": "#020204", "tonalRamp": ["#020204", "#0b0b12", "#111827", "#1f2937", "#374151", "#9ca3af", "#d1d5db", "#ffffff"] },
+      "glass-slate": { "role": "neutral", "displayName": "Pizarra de Vidrio", "canonical": "#111827", "tonalRamp": ["#020204", "#0b0f1a", "#111827", "#1f2937", "#374151", "#6b7280", "#9ca3af", "#d1d5db"] },
+      "glass-fill": { "role": "neutral", "displayName": "Relleno de Vidrio", "canonical": "rgba(17, 24, 39, 0.7)", "tonalRamp": ["rgba(17,24,39,0.95)", "rgba(17,24,39,0.85)", "rgba(17,24,39,0.7)", "rgba(17,24,39,0.6)", "rgba(17,24,39,0.5)", "rgba(17,24,39,0.4)", "rgba(17,24,39,0.25)", "rgba(17,24,39,0.1)"] },
+      "glass-tint": { "role": "neutral", "displayName": "Tinte de Vidrio", "canonical": "rgba(255, 255, 255, 0.05)", "tonalRamp": ["rgba(255,255,255,0.03)", "rgba(255,255,255,0.05)", "rgba(255,255,255,0.08)", "rgba(255,255,255,0.1)", "rgba(255,255,255,0.15)", "rgba(255,255,255,0.2)", "rgba(255,255,255,0.3)", "rgba(255,255,255,0.4)"] },
+      "glass-tint-hover": { "role": "neutral", "displayName": "Tinte de Vidrio (hover)", "canonical": "rgba(255, 255, 255, 0.1)", "tonalRamp": ["rgba(255,255,255,0.05)", "rgba(255,255,255,0.08)", "rgba(255,255,255,0.1)", "rgba(255,255,255,0.12)", "rgba(255,255,255,0.15)", "rgba(255,255,255,0.2)", "rgba(255,255,255,0.3)", "rgba(255,255,255,0.4)"] },
+      "glass-rim": { "role": "neutral", "displayName": "Borde de Luz", "canonical": "rgba(255, 255, 255, 0.1)", "tonalRamp": ["rgba(255,255,255,0.05)", "rgba(255,255,255,0.08)", "rgba(255,255,255,0.1)", "rgba(255,255,255,0.15)", "rgba(255,255,255,0.2)", "rgba(255,255,255,0.3)", "rgba(255,255,255,0.4)", "rgba(255,255,255,0.6)"] },
+      "text-primary": { "role": "neutral", "displayName": "Blanco Texto", "canonical": "#ffffff", "tonalRamp": ["rgba(255,255,255,0.1)", "rgba(255,255,255,0.2)", "rgba(255,255,255,0.3)", "rgba(255,255,255,0.4)", "rgba(255,255,255,0.5)", "rgba(255,255,255,0.7)", "rgba(255,255,255,0.9)", "#ffffff"] },
+      "text-dim": { "role": "neutral", "displayName": "Texto Secundario", "canonical": "rgba(255, 255, 255, 0.6)", "tonalRamp": ["rgba(255,255,255,0.3)", "rgba(255,255,255,0.4)", "rgba(255,255,255,0.5)", "rgba(255,255,255,0.6)", "rgba(255,255,255,0.7)", "rgba(255,255,255,0.8)", "rgba(255,255,255,0.9)", "#ffffff"] },
+      "text-faint": { "role": "neutral", "displayName": "Texto Terciario", "canonical": "rgba(255, 255, 255, 0.3)", "tonalRamp": ["rgba(255,255,255,0.1)", "rgba(255,255,255,0.2)", "rgba(255,255,255,0.3)", "rgba(255,255,255,0.4)", "rgba(255,255,255,0.5)", "rgba(255,255,255,0.6)", "rgba(255,255,255,0.8)", "#ffffff"] },
+      "prism-indigo": { "role": "primary", "displayName": "Índigo Prisma", "canonical": "#4f46e5", "tonalRamp": ["#1e1b4b", "#312e81", "#3730a3", "#4338ca", "#4f46e5", "#818cf8", "#c7d2fe", "#e0e7ff"] },
+      "prism-pink": { "role": "primary", "displayName": "Rosa Prisma", "canonical": "#ec4899", "tonalRamp": ["#500724", "#831843", "#9d174d", "#be185d", "#ec4899", "#f472b6", "#fbcfe8", "#fce7f3"] },
+      "prism-violet": { "role": "secondary", "displayName": "Violeta Aurora", "canonical": "#8b5cf6", "tonalRamp": ["#2e1065", "#4c1d95", "#5b21b6", "#6d28d9", "#8b5cf6", "#a78bfa", "#ddd6fe", "#ede9fe"] },
+      "spectrum-cyan": { "role": "tertiary", "displayName": "Cian Espectro", "canonical": "#06b6d4", "tonalRamp": ["#083344", "#164e63", "#155e75", "#0e7490", "#06b6d4", "#22d3ee", "#a5f3fc", "#cffafe"] },
+      "spectrum-emerald": { "role": "tertiary", "displayName": "Esmeralda Espectro", "canonical": "#10b981", "tonalRamp": ["#022c22", "#064e3b", "#065f46", "#047857", "#10b981", "#34d399", "#a7f3d0", "#d1fae5"] },
+      "spectrum-amber": { "role": "tertiary", "displayName": "Ámbar Espectro", "canonical": "#f59e0b", "tonalRamp": ["#451a03", "#78350f", "#92400e", "#b45309", "#f59e0b", "#fbbf24", "#fde68a", "#fef3c7"] },
+      "spectrum-rose": { "role": "tertiary", "displayName": "Rosa Rojo Espectro", "canonical": "#f43f5e", "tonalRamp": ["#4c0519", "#881337", "#9f1239", "#be123c", "#f43f5e", "#fb7185", "#fecdd3", "#ffe4e6"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Números grandes, rangos y titulares de impacto." },
+      "headline": { "displayName": "Headline", "purpose": "Títulos de pantalla y de sección." },
+      "title": { "displayName": "Title", "purpose": "Títulos de tarjeta y de modal." },
+      "body": { "displayName": "Body", "purpose": "Texto corriente y etiquetas de botón." },
+      "label": { "displayName": "Label", "purpose": "Microetiquetas en mayúsculas del dock, chips y títulos pequeños." },
+      "readout": { "displayName": "Readout", "purpose": "Contadores e indicadores en monoespaciada." }
+    },
+    "shadows": [
+      { "name": "glass-inset", "value": "inset 0 1px 0 0 rgba(255, 255, 255, 0.15)", "purpose": "Reflejo especular del borde superior del vidrio." },
+      { "name": "glass-panel", "value": "inset 0 1px 0 0 rgba(255, 255, 255, 0.08), 0 8px 24px -8px rgba(0, 0, 0, 0.4)", "purpose": "Elevación estándar de .glass-panel." },
+      { "name": "glass-atmosphere", "value": "inset 0 1px 0 0 rgba(255, 255, 255, 0.12), 0 12px 30px -16px rgba(79, 70, 229, 0.12)", "purpose": "GlassPanel de React, con halo índigo tenue." },
+      { "name": "neon-emerald", "value": "0 0 20px -5px rgba(16, 185, 129, 0.5)", "purpose": "Glow de avance y logro." },
+      { "name": "neon-rose", "value": "0 0 20px -5px rgba(244, 63, 94, 0.5)", "purpose": "Glow de peligro o pérdida." }
+    ],
+    "motion": [
+      { "name": "ease-spring", "value": "cubic-bezier(0.175, 0.885, 0.32, 1.275)", "purpose": "Entradas con rebote ligero (Tailwind transitionTimingFunction spring)." },
+      { "name": "spring-enter", "value": "framer-motion spring, stiffness 450, damping 25, mass 0.8", "purpose": "Aparición de paneles: sube 20 px y sale con escala 0.95." },
+      { "name": "press-feedback", "value": "transform scale(0.95), opacity 0.7, 0.05s ease-out", "purpose": "Respuesta táctil instantánea en móvil." },
+      { "name": "mobile-transition", "value": "0.2s", "purpose": "Duración máxima de transiciones en pantallas de 768 px o menos." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "768px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Glass Panel",
+      "kind": "card",
+      "refersTo": "glass-panel",
+      "description": "Superficie estándar de vidrio translúcido con borde de luz y brillo interior superior.",
+      "html": "<div class=\"ds-glass-panel\"><span class=\"ds-glass-label\">RACHA</span><strong class=\"ds-glass-value\">21 días</strong></div>",
+      "css": ".ds-glass-panel { display: flex; flex-direction: column; gap: 4px; padding: 16px; border-radius: 16px; background-color: rgba(17, 24, 39, 0.7); background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.05), transparent); border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.12), 0 12px 30px -16px rgba(79, 70, 229, 0.12); color: #ffffff; font-family: Inter, -apple-system, 'Segoe UI', sans-serif; } .ds-glass-label { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; color: rgba(255, 255, 255, 0.6); } .ds-glass-value { font-size: 24px; line-height: 32px; font-weight: 700; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Botón de vidrio para acciones secundarias, como cerrar o cancelar.",
+      "html": "<button class=\"ds-btn-secondary\">Cerrar</button>",
+      "css": ".ds-btn-secondary { padding: 12px 24px; border-radius: 16px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.7); font-family: Inter, -apple-system, 'Segoe UI', sans-serif; font-size: 14px; font-weight: 700; cursor: pointer; transition: background 0.2s, color 0.2s, transform 0.05s ease-out; } .ds-btn-secondary:hover { background: rgba(255, 255, 255, 0.1); color: #ffffff; } .ds-btn-secondary:focus-visible { outline: 2px solid rgba(255, 255, 255, 0.6); outline-offset: 2px; } .ds-btn-secondary:active { transform: scale(0.95); opacity: 0.7; }"
+    },
+    {
+      "name": "Icon Button",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "Círculo de 36 px de vidrio para cerrar, volver y acciones de ícono.",
+      "html": "<button class=\"ds-icon-btn\" aria-label=\"Cerrar\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button>",
+      "css": ".ds-icon-btn { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border-radius: 9999px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.6); cursor: pointer; transition: background 0.2s, color 0.2s, transform 0.05s ease-out; } .ds-icon-btn:hover { background: rgba(255, 255, 255, 0.1); color: #ffffff; } .ds-icon-btn:focus-visible { outline: 2px solid rgba(255, 255, 255, 0.6); outline-offset: 2px; } .ds-icon-btn:active { transform: scale(0.9); }"
+    },
+    {
+      "name": "Dock Item",
+      "kind": "nav",
+      "refersTo": "dock-item",
+      "description": "Elemento de la navegación inferior: ícono, etiqueta en mayúsculas e indicador mono; el activo toma el color del módulo.",
+      "html": "<div class=\"ds-dock\"><button class=\"ds-dock-item\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9.5 12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z\"/></svg><span class=\"ds-dock-label\">INICIO</span><span class=\"ds-dock-readout\">1/2</span></button><button class=\"ds-dock-item ds-dock-item-active\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m12 7 0 5 3 2\"/></svg><span class=\"ds-dock-label\">ENFOQUE</span><span class=\"ds-dock-readout\">25:00</span></button></div>",
+      "css": ".ds-dock { display: flex; gap: 12px; padding: 8px 12px; border-radius: 24px; background: rgba(17, 24, 39, 0.7); border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.12); } .ds-dock-item { position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 40px; padding: 4px; background: none; border: 0; color: rgba(255, 255, 255, 0.3); font-family: Inter, -apple-system, 'Segoe UI', sans-serif; cursor: pointer; transition: color 0.3s; } .ds-dock-item:hover { color: rgba(255, 255, 255, 0.6); } .ds-dock-item:focus-visible { outline: 2px solid rgba(255, 255, 255, 0.6); outline-offset: 2px; border-radius: 12px; } .ds-dock-item:active svg { transform: scale(0.75); } .ds-dock-item svg { transition: transform 0.3s; } .ds-dock-label { font-size: 9px; font-weight: 700; letter-spacing: 0.1em; } .ds-dock-readout { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 8px; font-weight: 500; letter-spacing: 0.1em; } .ds-dock-item-active { color: #ffffff; } .ds-dock-item-active svg { color: #06b6d4; transform: scale(1.1); filter: drop-shadow(0 0 6px rgba(6, 182, 212, 0.6)); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El Prisma Nocturno",
+    "overview": "Lux es un cuarto oscuro con un prisma en el centro. El fondo es casi negro (#020204) y sobre él flotan paneles de vidrio translúcido; la luz entra de color: índigo y rosa como atmósfera, y un espectro (cian, esmeralda, ámbar, rosa) que da a cada módulo su propio tono, igual que el prisma del logo descompone la luz. La interfaz se lee como un instrumento: etiquetas diminutas en mayúsculas, lecturas en monoespaciada y una jerarquía que sube y baja con la opacidad del blanco.\n\nLa densidad es alta y pensada para el pulgar: todo lo tocable es suave y redondeado, responde al instante al toque (escala 0.95) y las etiquetas son compactas y firmes. La profundidad viene del vidrio, del borde de luz y del brillo de acento, que marca estado y progreso. Todo está sometido a un presupuesto de rendimiento móvil: el blur tiene tope, no hay capas de ruido ni animaciones pesadas.",
+    "keyCharacteristics": [
+      "Fondo casi negro con vidrio translúcido, borde de luz de 10-15 % y brillo interior superior.",
+      "Acento de color por módulo (cian, esmeralda, ámbar, rosa, índigo) en lugar de un único color de marca.",
+      "Tipografía Inter muy pesada (bold y black) con microetiquetas en mayúsculas y lecturas en JetBrains Mono.",
+      "Todo muy redondeado: pastillas completas, esquinas de 12-24 px.",
+      "Respuesta táctil inmediata y movimiento de resorte; solo se anima transform y opacity.",
+      "Rendimiento móvil como restricción de diseño (blur con tope, sin efectos costosos)."
+    ],
+    "rules": [
+      { "name": "The Earned Glow Rule", "body": "El glow de color es estructural y significa algo: estado, progreso, logro o peligro. Una superficie que no comunica nada no brilla.", "section": "colors" },
+      { "name": "The One Spectrum Hue Rule", "body": "Cada módulo toma un solo matiz del espectro; no se mezclan varios acentos de color saturado en una misma tarjeta.", "section": "colors" },
+      { "name": "The Opacity Hierarchy Rule", "body": "La jerarquía de texto se hace bajando la opacidad del blanco (100 / 60 / 30 %), no inventando grises.", "section": "colors" },
+      { "name": "The Heavy Weight Rule", "body": "El peso base de la interfaz es bold; los datos clave van en black. Los pesos light y normal casi no aparecen.", "section": "typography" },
+      { "name": "The Micro Label Rule", "body": "Las etiquetas auxiliares son diminutas, en mayúsculas y con tracking amplio; si necesitan leerse bien, suben de tamaño en lugar de cambiar de estilo.", "section": "typography" },
+      { "name": "The Capped Blur Rule", "body": "Ningún desenfoque supera el tope fijado (13.3 px en escritorio, 6.6 px en móvil); el rendimiento 60 fps es un requisito, no un extra.", "section": "elevation" },
+      { "name": "The Specular Edge Rule", "body": "Todo panel translúcido lleva un borde de luz y un brillo interior arriba; sin ese borde, el vidrio se vuelve una mancha gris.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do sostener cada superficie en vidrio translúcido con borde blanco de 1 px al 10-15 % y brillo interior superior.",
+      "Do dar a cada módulo un matiz del espectro y reservar el glow para estado, progreso o logro.",
+      "Do hacer jerarquía de texto con la opacidad del blanco (100 / 60 / 30 %) y pesos bold o black.",
+      "Do usar pastillas (rounded-full) y esquinas de 12-16 px, y dar respuesta táctil inmediata (scale(0.95), 50 ms).",
+      "Do animar solo transform y opacity, con resorte para entradas (cubic-bezier(0.175, 0.885, 0.32, 1.275) o rigidez 450 / amortiguación 25).",
+      "Do usar variables del tema (--color-bg-depth, --color-primary-glow, --color-secondary-glow, --color-glass-tint, --color-text-primary) para que todos los temas sigan funcionando, y revisar modern_light, que invierte el texto blanco.",
+      "Do escribir todo texto con i18n (español primero, con claves de traducción)."
+    ],
+    "donts": [
+      "Don't superar el tope de blur (13.3 px en escritorio, 6.6 px en móvil) ni reintroducir efectos costosos: el rendimiento 60 fps es una restricción del producto.",
+      "Don't aplicar transform al body; rompe los elementos position: fixed de los modales (ya se retiró por esa razón).",
+      "Don't reactivar la capa de ruido (body::after) ni apilar capas de composición extra: provocó pantallas negras en móvil.",
+      "Don't usar sombras negras pesadas ni bordes gruesos para dar profundidad.",
+      "Don't mezclar varios acentos de color saturado en una misma tarjeta ni añadir glow a superficies que no comunican estado.",
+      "Don't fijar colores sin pasar por las variables de tema ni texto sin traducir."
+    ]
+  }
+}

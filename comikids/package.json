@@ -1,0 +1,13 @@
+{
+  "name": "comikids",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Catálogo online de Comikids — ropa para niñas y niños con visor 3D",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
