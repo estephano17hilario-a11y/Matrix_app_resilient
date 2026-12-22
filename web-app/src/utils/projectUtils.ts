@@ -90,14 +90,13 @@ export const getDynamicDailyTarget = (project: Project, at: Date = new Date()): 
     const dayStart = new Date(now);
     dayStart.setHours(0, 0, 0, 0);
 
-    const periodSessions = (project.sessions || []).filter(s => {
-        const sDate = new Date(s.date);
-        if (Number.isNaN(sDate.getTime())) return false;
-        return sDate >= periodStart && sDate <= periodEnd;
-    });
-
     // Only sessions from before the evaluated day (also correct when evaluating a past day).
-    const pastPeriodSessions = periodSessions.filter(s => new Date(s.date) < dayStart);
+    const from = periodStart.getTime();
+    const until = Math.min(periodEnd.getTime() + 1, dayStart.getTime());
+    const pastPeriodSessions = (project.sessions || []).filter(s => {
+        const time = Date.parse(s.date as string);
+        return time >= from && time < until;
+    });
     
     const pastPeriodProgressSeconds = pastPeriodSessions.reduce((acc, s) => {
         const duration = Number.isFinite(s.duration) ? Math.max(0, s.duration) : 0;

@@ -16,7 +16,7 @@ import { SuperHabitButton } from '../../superHabits/SuperHabitPicker';
 import { useIsDeluxe, promptDeluxe } from '../../monetization/deluxe';
 import { DeluxeBadge } from '../../monetization/DeluxeBadge';
 import {
-    CupertinoSheet, Stack, Section, Hero, Row, InputRow, Expand, Segmented, Toggle, DayPicker, Chip, DateNumberGrid, Notice,
+    CupertinoSheet, Field, Need, Stack, Section, Hero, Row, InputRow, Expand, Segmented, Toggle, DayPicker, Chip, DateNumberGrid, Notice,
     RewardPreview, Hint, Pad, TraitGrid, OptionList, Swatches, Tiles, Tile, MiniMeter, WizardSheet, resolveTraitIcon, traitLabelOf,
     type WizardStep,
 } from '../../../components/cupertino';
@@ -737,7 +737,9 @@ export const HabitModal = React.memo(({ isOpen, onClose, attributes = [], projec
             {freq === 'WEEKLY' && (
                 <>
                     {weeklyType === 'SPECIFIC_DAYS' ? (
-                        <DayPicker days={weekDaysList} selected={weekDays} onToggle={(i) => setWeekDays(p => p.includes(i) ? p.filter(d => d !== i) : [...p, i])} />
+                        <Need when={weekDays.length === 0}>
+                            <DayPicker days={weekDaysList} selected={weekDays} onToggle={(i) => setWeekDays(p => p.includes(i) ? p.filter(d => d !== i) : [...p, i])} />
+                        </Need>
                     ) : (
                         <div className="cu-mini-field">
                             <span style={{ flex: 1 }}>{t('timesPerWeek', 'Veces por semana')}</span>
@@ -753,7 +755,7 @@ export const HabitModal = React.memo(({ isOpen, onClose, attributes = [], projec
             )}
             {freq === 'MONTHLY' && (
                 <Tiles cols={1}>
-                    <Tile icon={<Calendar size={14} />} color="#ff453a" label={t('cu.monthDays', 'Días del mes')} value={monthlySummary || t('cu.choose', 'Elegir')} onClick={() => setPanel('monthly')} />
+                    <Tile missing={!scheduleOk} icon={<Calendar size={14} />} color="#ff453a" label={t('cu.monthDays', 'Días del mes')} value={monthlySummary || t('cu.choose', 'Elegir')} onClick={() => setPanel('monthly')} />
                 </Tiles>
             )}
         </>
@@ -768,10 +770,12 @@ export const HabitModal = React.memo(({ isOpen, onClose, attributes = [], projec
             {logic === 'QUANTITY' && (
                 <>
                     <div className="cu-pair">
-                        <div className="cu-mini-field">
-                            <span>{t('modals.habit.target', 'Meta')}</span>
-                            <input className="cu-input cu-num" type="number" inputMode="numeric" placeholder="10" value={target} onChange={(e) => setTarget(e.target.value)} aria-label={t('modals.habit.target', 'Meta')} />
-                        </div>
+                        <Need when={!targetOk}>
+                            <div className="cu-mini-field">
+                                <span>{t('modals.habit.target', 'Meta')}</span>
+                                <input className="cu-input cu-num" type="number" inputMode="numeric" placeholder="10" value={target} onChange={(e) => setTarget(e.target.value)} aria-label={t('modals.habit.target', 'Meta')} />
+                            </div>
+                        </Need>
                         <div className="cu-mini-field">
                             <span>{t('modals.habit.unit', 'Unidad')}</span>
                             <input className="cu-input" placeholder={t('habits.pagesPlaceholder', 'páginas')} value={unit} onChange={(e) => setUnit(e.target.value)} aria-label={t('modals.habit.unit', 'Unidad')} />
@@ -787,6 +791,7 @@ export const HabitModal = React.memo(({ isOpen, onClose, attributes = [], projec
             {logic === 'CHECKLIST' && (
                 <Tiles cols={1}>
                     <Tile
+                        missing={!stepsOk}
                         icon={<List size={14} />}
                         color="#ffd60a"
                         label={t('cu.steps', 'Pasos')}
@@ -799,7 +804,7 @@ export const HabitModal = React.memo(({ isOpen, onClose, attributes = [], projec
     );
 
     const traitTile = (
-        <Tile icon={<TraitIcon size={14} />} color={selectedAttr?.color || '#0a84ff'} label={t('cu.trait', 'Rasgo')} value={hasTrait ? activeLabel : t('habits.selectTrait', 'Elegir')} onClick={() => setPanel('trait')} />
+        <Tile missing={!hasTrait} icon={<TraitIcon size={14} />} color={selectedAttr?.color || '#0a84ff'} label={t('cu.trait', 'Rasgo')} value={hasTrait ? activeLabel : t('habits.selectTrait', 'Elegir')} onClick={() => setPanel('trait')} />
     );
     const iconTile = (
         <Tile icon={<Palette size={14} />} color="#bf5af2" label={t('cu.icon', 'Icono')} value={customIconName || customColor ? t('cu.custom', 'Personal') : t('cu.auto', 'Automático')} onClick={() => setPanel('icon')} />
@@ -810,7 +815,7 @@ export const HabitModal = React.memo(({ isOpen, onClose, attributes = [], projec
         </Tile>
     );
     const alarmTile = (span?: 2) => (
-        <Tile span={span} icon={<Bell size={14} />} color="#ff9f0a" label={t('modals.habit.alert', 'Alarma')} active={!alarmOk && !isEditing}>
+        <Tile span={span} icon={<Bell size={14} />} color="#ff9f0a" label={t('modals.habit.alert', 'Alarma')} missing={!alarmOk && !isEditing}>
             <TimePicker value={reminder} onChange={onAlarmChange} className="cu-time" />
         </Tile>
     );
@@ -865,8 +870,7 @@ export const HabitModal = React.memo(({ isOpen, onClose, attributes = [], projec
                                 ]}
                             />
                         )}
-                        <div>
-                            <p className="cu-field-label">{t('cu.wiz.name', 'Nombre')}</p>
+                        <Field label={t('cu.wiz.name', 'Nombre')} required missing={!hasName} missingLabel={t('cu.need.write', 'Falta escribir')}>
                             <div className="cu-bigfield">
                                 <input
                                     className="cu-input"
@@ -879,7 +883,7 @@ export const HabitModal = React.memo(({ isOpen, onClose, attributes = [], projec
                                 />
                                 <span className="cu-counter">{title.length}/15</span>
                             </div>
-                        </div>
+                        </Field>
                         <div className="cu-desc">
                             <FileText size={17} />
                             <input className="cu-input" value={desc} onChange={(e) => setDesc(e.target.value)} placeholder={t('cu.wiz.note', 'Nota (opcional)')} aria-label={t('cu.wiz.note', 'Nota (opcional)')} />

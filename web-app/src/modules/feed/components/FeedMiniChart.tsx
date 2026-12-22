@@ -49,7 +49,6 @@ export const FeedMiniChart: React.FC<FeedMiniChartProps> = ({
     return (
       <motion.div
         className="w-full flex flex-col items-center"
-        style={{ willChange: 'transform, opacity' }}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay, duration: 0.5 }}
@@ -116,7 +115,7 @@ export const FeedMiniChart: React.FC<FeedMiniChartProps> = ({
   return (
     <motion.div 
       className="flex items-end justify-between w-full gap-1"
-      style={{ height, willChange: 'transform, opacity' }}
+      style={{ height }}
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ delay, duration: 0.4 }}

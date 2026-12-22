@@ -20,6 +20,7 @@ import {
 import { startOfWeek, endOfWeek, getWeekStartDay } from '../../../utils/dateUtils';
 import { es } from 'date-fns/locale';
 import { cn } from '../../../utils/cn';
+import { useModalBack } from '../../../hooks/useModalBack';
 
 export type DateSelectionMode = 'WEEK' | 'MONTH' | 'YEAR' | 'DAY';
 
@@ -47,6 +48,9 @@ export const DateSelectionModal: React.FC<DateSelectionModalProps> = ({
             setViewDate(currentDate);
         }
     }, [isOpen, currentDate]);
+
+    // Android's back button closes the calendar, not the form behind it.
+    useModalBack(isOpen, () => { onClose(); return true; });
 
     const handleSelect = (date: Date) => {
         const selection = mode === 'WEEK' ? startOfWeek(date) : date;

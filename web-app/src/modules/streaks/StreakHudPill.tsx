@@ -69,7 +69,9 @@ export const StreakHudPill = React.memo(({ streak, secured, progress, onClick }:
       <span className="text-[10px] font-mono font-black tabular-nums transition-colors" style={{ color: tone.text }}>{streak}</span>
       {meta.loss && (
         <span className="absolute -top-1 -right-1 flex h-2.5 w-2.5">
-          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-400 opacity-60" />
+          <span aria-hidden className="lux-fx-clip absolute -inset-[6px]">
+            <span className="absolute inset-[6px] animate-ping rounded-full bg-amber-400 opacity-60" />
+          </span>
           <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-amber-400 border border-black/40" />
         </span>
       )}

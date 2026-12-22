@@ -4,6 +4,7 @@
 // Colours come from rankTheme (rank + division); styles live in vision.css.
 // ─────────────────────────────────────────────────────────────────────────────
 
+import { SlidePill } from '@/components/ui/SlidePill';
 import React, { memo, useEffect, useMemo, useRef } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowLeft } from 'lucide-react';
@@ -54,7 +55,6 @@ export interface VisionTab<T extends string> { id: T; label: string; icon: React
 
 /** Floating glass tab bar (an "ornament"): the selected tab gets a sliding rank-tinted capsule. */
 export function VisionTabBar<T extends string>({ tabs, value, onChange }: { tabs: VisionTab<T>[]; value: T; onChange: (t: T) => void }) {
-  const reduce = useReducedMotion();
   return (
     <nav className="vp-tabbar" aria-label="Progresión">
       <div className="vp-tabs" role="tablist">
@@ -62,7 +62,7 @@ export function VisionTabBar<T extends string>({ tabs, value, onChange }: { tabs
           const on = value === x.id;
           return (
             <button key={x.id} type="button" role="tab" aria-selected={on} onClick={() => onChange(x.id)} className="vp-tab prog-tap">
-              {on && <motion.span layoutId="vp-tab-hl" className="vp-tab__hl" transition={reduce ? { duration: 0 } : MOTION.pop} />}
+              {on && <SlidePill group="vp-tab-hl" className="vp-tab__hl" />}
               <span className="relative" style={{ color: on ? 'rgb(var(--rank))' : undefined }}>{x.icon}</span>
               <span className="relative text-[10.5px] font-semibold leading-none">{x.label}</span>
             </button>

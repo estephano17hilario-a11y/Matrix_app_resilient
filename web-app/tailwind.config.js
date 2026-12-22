@@ -28,6 +28,11 @@ export default {
         '2xl': '16px', 
         '3xl': '16px', 
       },
+      // `transition-all` without `visibility`: it is inherited, so hiding a section made every card in it
+      // run its own transition, restyling its whole content on each frame, for something nobody sees.
+      transitionProperty: {
+        all: 'color, background-color, background-position, background-size, border-color, border-width, border-radius, outline-color, text-decoration-color, fill, stroke, stroke-dasharray, stroke-dashoffset, opacity, box-shadow, text-shadow, transform, translate, scale, rotate, filter, backdrop-filter, clip-path, width, height, min-width, min-height, max-width, max-height, padding, margin, gap, top, right, bottom, left, flex-grow, flex-basis, grid-template-rows, grid-template-columns, font-size, letter-spacing, line-height',
+      },
       transitionTimingFunction: {
         'spring': 'cubic-bezier(0.175, 0.885, 0.32, 1.275)',
       },

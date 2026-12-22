@@ -43,8 +43,10 @@ const ARRIVAL_MS = 650;
 let arrivalUntil = 0;
 const arriving = () => performance.now() < arrivalUntil;
 
-const isShown = (el: Element) =>
-  (el as any).checkVisibility ? (el as any).checkVisibility() : el.getClientRects().length > 0;
+// Never ask the browser whether something is displayed (checkVisibility, client
+// rects) on these paths: the question forces a synchronous style/layout flush of
+// the page, and it used to be asked once per card, on the tap that changes section.
+const inHiddenSection = (el: Element) => !!el.closest('[data-view-active="false"]');
 
 const showInstantly = (el: Element) => {
   io?.unobserve(el);
@@ -54,7 +56,9 @@ const showInstantly = (el: Element) => {
 
 const arm = (el: Element) => {
   if (!io || el.classList.contains('lux-reveal-armed') || el.classList.contains('lux-in')) return;
-  if (arriving() && isShown(el)) { showInstantly(el); return; }
+  // A card born inside a hidden section arrives with it, complete: pinning it now
+  // leaves nothing to restyle on the tap.
+  if (arriving() || inHiddenSection(el)) { showInstantly(el); return; }
   el.classList.add('lux-reveal-armed');
   io.observe(el);
 };
@@ -73,14 +77,15 @@ const scan = (root: ParentNode) => {
 export const revealNow = (root: ParentNode = document) => {
   arrivalUntil = performance.now() + ARRIVAL_MS;
   root.querySelectorAll('.lux-reveal:not(.lux-instant)').forEach(el => {
-    // Skip what isn't displayed. Elements inside a hidden section are ruled out with a
-    // plain ancestor lookup: checkVisibility() forces a style/layout flush, and asking it
-    // about every card of every hidden section made the tap pay for all of them.
     // Cards that already rose are pinned too: coming back from a hidden section
     // would otherwise replay their rise every time the section is shown.
-    if (el.closest('[data-view-active="false"]')) return;
-    if (isShown(el)) showInstantly(el);
+    if (!inHiddenSection(el)) showInstantly(el);
   });
+};
+
+/** Pins every card of a section that is still hidden (idle work, see ViewContainer). */
+export const pinHidden = (root: ParentNode) => {
+  root.querySelectorAll('.lux-reveal:not(.lux-instant)').forEach(showInstantly);
 };
 
 // A card rises once. When its rise ends (or is cut short because its section

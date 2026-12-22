@@ -114,7 +114,7 @@ const ImmersiveWorldComponent: React.FC<{ children: React.ReactNode }> = ({ chil
     : `${BASE_SKY}, ${hourLight(hour)}`;
 
   const floor = useMemo(
-    () => (accent ? `radial-gradient(70% 42% at 50% 118%, rgb(${accent} / 0.15), transparent 72%)` : ''),
+    () => (accent ? `radial-gradient(70% 140% at 50% 160%, rgb(${accent} / 0.15), transparent 72%)` : ''),
     [accent],
   );
 
@@ -131,7 +131,7 @@ const ImmersiveWorldComponent: React.FC<{ children: React.ReactNode }> = ({ chil
       {living && hasHoverPointer && <div ref={spotRef} className="lux-spot" />}
 
       <Crossfade bg={sky} className="lux-light" />
-      {living && <Crossfade bg={floor} className="lux-light" duration={1200} />}
+      {living && <Crossfade bg={floor} className="lux-light lux-light--floor" duration={1200} />}
       {living && reading?.breathe && <div className="lux-ember" />}
 
       <div className="lux-vignette" style={{ opacity: reading ? reading.vignette : 0.55 }} />

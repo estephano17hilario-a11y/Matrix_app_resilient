@@ -58,7 +58,7 @@ export const FeedStatCircle: React.FC<FeedStatCircleProps> = ({
   return (
     <motion.div 
       className="flex flex-col items-center gap-1.5"
-      style={{ willChange: 'transform, opacity', transform: 'translateZ(0)' }}
+      style={{ isolation: 'isolate' }}
       initial={{ opacity: 0, scale: 0.8, y: 10 }}
       animate={{ opacity: 1, scale: 1, y: 0 }}
       transition={{ delay, duration: 0.45, ease: [0.16, 1, 0.3, 1] }}

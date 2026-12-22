@@ -1,3 +1,4 @@
+import { SlidePill } from '@/components/ui/SlidePill';
 import React, { useEffect, useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { subDays, subMonths, format, isSameDay, isSameMonth, startOfMonth, endOfMonth, eachDayOfInterval, isFuture, startOfYear, addMonths, addDays, isWithinInterval, differenceInDays } from 'date-fns';
@@ -300,11 +301,9 @@ export const RelapseChart: React.FC<RelapseChartProps> = React.memo(({
                                 )}
                             >
                                 {timeframe === tf && (
-                                    <motion.div
-                                        layoutId="activeRelapseTab"
-                                        className="absolute inset-0 bg-white/10 rounded-full shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] border border-white/5"
-                                        transition={{ type: "spring", bounce: 0.2, duration: 0.2 }}
-                                    />
+                                    <SlidePill
+                                        group="activeRelapseTab"
+                                        className="absolute inset-0 bg-white/10 rounded-full shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] border border-white/5" />
                                 )}
                                 <span>{tf === 'WEEK' ? t('dashboard.week') : tf === 'MONTH' ? t('dashboard.month') : t('dashboard.year')}</span>
                                 {!isPro && (tf === 'MONTH' || tf === 'YEAR') && <Lock size={10} className="text-yellow-400/80" />}
@@ -394,33 +393,21 @@ export const RelapseChart: React.FC<RelapseChartProps> = React.memo(({
 
                         {/* The Bar */}
                         <div className="w-full px-[2px] flex-1 flex items-end relative overflow-hidden">
-                             <motion.div 
+                             <div 
                                 className="absolute inset-x-0 bottom-0 bg-white/5 rounded-t-lg origin-bottom"
-                                style={{ height: '100%' }}
-                                initial={{ scaleY: 0 }}
-                                animate={{ scaleY: hoveredIndex === i ? 1 : 0 }}
-                                transition={{ duration: 0.2 }}
+                                style={{ height: '100%', transform: `scaleY(${hoveredIndex === i ? 1 : 0})`, transition: 'transform 0.2s ease-out' }}
                             />
 
-                            <motion.div
+                            <div
                                 className="w-full rounded-t-lg origin-bottom"
-                                initial={false}
-                                animate={{ 
-                                    scaleY: maxDaily > 0 ? Math.max(data.count / maxDaily, 0.04) : 0,
-                                    opacity: data.isCurrent ? 1 : 0.6
-                                }}
-                                transition={{ 
-                                    type: "spring", 
-                                    stiffness: 450, 
-                                    damping: 25,
-                                    delay: i * 0.02
-                                }}
                                 style={{ 
+                                    transform: `scaleY(${maxDaily > 0 ? Math.max(data.count / maxDaily, 0.04) : 0})`,
+                                    opacity: data.isCurrent ? 1 : 0.6,
+                                    transition: `transform 0.32s cubic-bezier(0.34, 1.3, 0.64, 1) ${i * 0.02}s, opacity 0.2s ease-out`,
                                     height: '100%',
                                     backgroundColor: data.count > 0 ? themeColor : '#27272a',
                                     boxShadow: data.isCurrent && data.count > 0 ? `0 0 10px ${themeColor}40` : 'none',
-                                    borderTop: data.isCurrent && data.count > 0 ? '1px solid rgba(255,255,255,0.4)' : 'none',
-                                    willChange: 'transform'
+                                    borderTop: data.isCurrent && data.count > 0 ? '1px solid rgba(255,255,255,0.4)' : 'none'
                                 }}
                             />
                         </div>

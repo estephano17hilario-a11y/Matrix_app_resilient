@@ -1,3 +1,4 @@
+import { SlidePill } from '@/components/ui/SlidePill';
 import { useState, useMemo, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -257,11 +258,9 @@ export const NotesStatsModal = ({ isOpen, onClose, notes, journalEntries, initia
  className={`flex-1 relative py-2 rounded-lg text-[10px] font-bold tracking-widest uppercase transition-all duration-200 z-10 flex items-center justify-center gap-2 ${isActive ? 'text-white shadow-lg' : 'text-white/30 hover:text-white/60'}`}
  >
  {isActive && (
- <motion.div 
- layoutId="activeTabBg"
- className="absolute inset-0 bg-white/10 border border-white/10 rounded-lg shadow-md"
- transition={{ type: "spring", bounce: 0.2, duration: 0.2 }}
- />
+ <SlidePill 
+ group="activeTabBg"
+ className="absolute inset-0 bg-white/10 border border-white/10 rounded-lg shadow-md" />
  )}
  <span className="relative z-10 flex items-center gap-2">
  {tab === 'OVERVIEW' ? <BarChart2 size={12} /> : <Zap size={12} />}

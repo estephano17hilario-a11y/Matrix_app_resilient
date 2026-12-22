@@ -137,6 +137,7 @@ export const ViceCard = ({ habit, rgb, quote, gold, lastAt, onBuy, onUse, onConf
         {/* the item itself */}
         <div className="relative mx-auto mt-0.5 h-[68px] w-[68px]">
           <div className="absolute inset-[-14px] rounded-full pointer-events-none" style={{ background: `radial-gradient(circle, rgb(${rgb} / 0.35), transparent 68%)` }} />
+          <div className="absolute -inset-x-6 -top-3 -bottom-8 overflow-hidden px-6 pt-3 pb-8 pointer-events-none" style={{ contain: 'none' }}>
           <div
             className="shop-bob relative flex h-full w-full items-center justify-center rounded-[22px] border"
             style={{
@@ -148,6 +149,7 @@ export const ViceCard = ({ habit, rgb, quote, gold, lastAt, onBuy, onUse, onConf
             }}
           >
             <DynamicIcon icon={habit.iconName || 'Skull'} size={32} fallback="⛓" />
+          </div>
           </div>
           {passes > 0 && (
             <span
@@ -203,7 +205,7 @@ export const ViceCard = ({ habit, rgb, quote, gold, lastAt, onBuy, onUse, onConf
           >
             {affordable && <span className="shop-buy-shine absolute inset-0 overflow-hidden rounded-xl pointer-events-none" />}
             {affordable
-              ? <Coins size={15} fill="currentColor" className="relative shop-coin" />
+              ? <Coins size={15} fill="currentColor" className="relative" />
               : <Lock size={13} className="relative" />}
             <span className="relative">{quote.price.toLocaleString()}</span>
             {!affordable && (

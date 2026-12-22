@@ -10,7 +10,7 @@ import { usePermissions } from '../../../hooks/usePermissions';
 import { TimePicker } from '../../../components/ui/TimePicker';
 import { ColorPicker } from './ColorPicker';
 import {
-    CupertinoSheet, Stack, Section, Hero, Row, InputRow, Segmented, Toggle, Stepper, BigStepper, Chip, DayPicker,
+    CupertinoSheet, Field, Need, Stack, Section, Hero, Row, InputRow, Segmented, Toggle, Stepper, BigStepper, Chip, DayPicker,
     DateNumberGrid, Notice, RewardPreview, Hint, Pad, TraitGrid, Tiles, Tile, MiniMeter, WizardSheet, resolveTraitIcon, traitLabelOf,
     type WizardStep,
 } from '../../../components/cupertino';
@@ -523,10 +523,10 @@ export const ProjectModal = React.memo(({ isOpen, onClose, attributes = [], smar
                     onPlus={() => setGoalTarget(Math.min(goalUnit === 'HOURS' ? 24 : 720, goalTarget + (goalUnit === 'HOURS' ? 0.5 : 5)))}
                 />
             </div>
-            {goalFreq === 'WEEKLY' && <DayPicker days={DAYS} selected={workingDays} onToggle={toggleDay} />}
+            {goalFreq === 'WEEKLY' && <Need when={workingDays.length === 0}><DayPicker days={DAYS} selected={workingDays} onToggle={toggleDay} /></Need>}
             {goalFreq === 'MONTHLY' && (
                 <Tiles cols={1}>
-                    <Tile icon={<Calendar size={14} />} color="#ff453a" label={t('cu.monthDays', 'Días del mes')} value={monthlySummary || t('cu.choose', 'Elegir')} onClick={() => setPanel('monthly')} />
+                    <Tile missing={!goalOk} icon={<Calendar size={14} />} color="#ff453a" label={t('cu.monthDays', 'Días del mes')} value={monthlySummary || t('cu.choose', 'Elegir')} onClick={() => setPanel('monthly')} />
                 </Tiles>
             )}
             {goalFreq !== 'DAILY' && (
@@ -541,7 +541,7 @@ export const ProjectModal = React.memo(({ isOpen, onClose, attributes = [], smar
     );
 
     const traitTile = (
-        <Tile icon={<SelectedIcon size={14} />} color={selectedAttr?.color || '#0a84ff'} label={t('cu.trait', 'Rasgo')} value={hasTrait ? activeLabel : t('habits.selectTrait', 'Elegir')} onClick={() => setPanel('trait')} />
+        <Tile missing={!hasTrait} icon={<SelectedIcon size={14} />} color={selectedAttr?.color || '#0a84ff'} label={t('cu.trait', 'Rasgo')} value={hasTrait ? activeLabel : t('habits.selectTrait', 'Elegir')} onClick={() => setPanel('trait')} />
     );
     const colorTile = (
         <Tile icon={<Palette size={14} />} color={customColor || '#bf5af2'} label={t('cu.color', 'Color')} value={customColor ? t('cu.custom', 'Personal') : t('cu.auto', 'Automático')} onClick={() => setPanel('color')} />
@@ -561,7 +561,7 @@ export const ProjectModal = React.memo(({ isOpen, onClose, attributes = [], smar
         />
     );
     const alarmTile = (span?: 2) => (
-        <Tile span={span} icon={<Bell size={14} />} color="#bf5af2" label={t('modals.project.alert', 'Alarma')} active={!alarmOk && !isEditing}>
+        <Tile span={span} icon={<Bell size={14} />} color="#bf5af2" label={t('modals.project.alert', 'Alarma')} missing={!alarmOk && !isEditing}>
             <TimePicker
                 value={reminder}
                 className="cu-time"
@@ -604,12 +604,11 @@ export const ProjectModal = React.memo(({ isOpen, onClose, attributes = [], smar
                 missing: !hasName ? t('cu.wiz.nameFirst', 'Escribe un nombre para continuar') : t('cu.wiz.traitFirst', 'Elige un rasgo para continuar'),
                 content: (
                     <>
-                        <div>
-                            <p className="cu-field-label">{t('cu.wiz.name', 'Nombre')}</p>
+                        <Field label={t('cu.wiz.name', 'Nombre')} required missing={!hasName} missingLabel={t('cu.need.write', 'Falta escribir')}>
                             <div className="cu-bigfield">
                                 <input className="cu-input" value={title} onChange={(e) => setTitle(e.target.value)} placeholder={t('modals.project.namePlaceholder')} aria-label={t('cu.wiz.name', 'Nombre')} autoFocus />
                             </div>
-                        </div>
+                        </Field>
                         <div className="cu-desc">
                             <FileText size={17} />
                             <input className="cu-input" value={desc} onChange={(e) => setDesc(e.target.value)} placeholder={t('cu.wiz.note', 'Nota (opcional)')} aria-label={t('cu.wiz.note', 'Nota (opcional)')} />
@@ -641,7 +640,7 @@ export const ProjectModal = React.memo(({ isOpen, onClose, attributes = [], smar
                                 <Chip key={p} on={pomoDuration === p} onClick={() => setPomoDuration(p)}>{p} min</Chip>
                             ))}
                         </div>
-                        <div className="cu-mini-field">
+                        <Need when={!sessionOk}><div className="cu-mini-field">
                             <span style={{ flex: 1 }}>{t('modals.project.custom', 'Personalizado')}</span>
                             <input
                                 className="cu-input cu-num"
@@ -653,7 +652,7 @@ export const ProjectModal = React.memo(({ isOpen, onClose, attributes = [], smar
                                 aria-label="min"
                             />
                             <span>min</span>
-                        </div>
+                        </div></Need>
                         <Tiles cols={2}>{impactTile}{focusTile}</Tiles>
                     </>
                 ),

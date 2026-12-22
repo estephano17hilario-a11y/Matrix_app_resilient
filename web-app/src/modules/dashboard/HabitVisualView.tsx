@@ -1,3 +1,4 @@
+import { SlidePill } from '@/components/ui/SlidePill';
 import React, { useState, useEffect, useLayoutEffect, useMemo, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Skull, Archive, ChevronLeft, ArrowUpDown } from 'lucide-react';
@@ -610,11 +611,9 @@ export const HabitVisualView: React.FC<HabitVisualViewProps> = React.memo(({
                                                 )}
                                             >
                                                 {viewPreference === 'DEFAULT' && (
-                                                    <motion.div
-                                                        layoutId="view-toggle"
-                                                        className="absolute inset-0 bg-white/[0.03] rounded-[10px]"
-                                                        transition={{ type: "spring", stiffness: 400, damping: 25 }}
-                                                    />
+                                                    <SlidePill
+                                                        group="view-toggle"
+                                                        className="absolute inset-0 bg-white/[0.03] rounded-[10px]" />
                                                 )}
                                                 <span className="relative z-20">{t('habits.viewPriority', 'Prioridad')}</span>
                                             </button>
@@ -628,11 +627,9 @@ export const HabitVisualView: React.FC<HabitVisualViewProps> = React.memo(({
                                                 )}
                                             >
                                                 {viewPreference === 'CHRONOLOGICAL' && (
-                                                    <motion.div
-                                                        layoutId="view-toggle"
-                                                        className="absolute inset-0 bg-indigo-500/5 rounded-[10px]"
-                                                        transition={{ type: "spring", stiffness: 400, damping: 25 }}
-                                                    />
+                                                    <SlidePill
+                                                        group="view-toggle"
+                                                        className="absolute inset-0 bg-indigo-500/5 rounded-[10px]" />
                                                 )}
                                                 <span className="relative z-20">{t('habits.viewChronological', 'Cronológico')}</span>
                                             </button>

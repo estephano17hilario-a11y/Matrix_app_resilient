@@ -7,6 +7,19 @@ const config: CapacitorConfig = {
   // The WebView's own colour shows through for any frame a layer isn't drawn
   // yet; dark like the app instead of the default white (no white flashes).
   backgroundColor: '#020204',
+  // Explicit native plugin list: @capacitor/push-notifications is imported by
+  // the JS but its native side (Firebase) is not shipped.
+  includePlugins: [
+    '@capacitor/app',
+    '@capacitor/filesystem',
+    '@capacitor/local-notifications',
+    '@capacitor/preferences',
+    '@capacitor/share',
+    '@capacitor/splash-screen',
+    '@codetrix-studio/capacitor-google-auth',
+    '@revenuecat/purchases-capacitor',
+    '@revenuecat/purchases-capacitor-ui',
+  ],
   server: {
     androidScheme: 'https'
   },

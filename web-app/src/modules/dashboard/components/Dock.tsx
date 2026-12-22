@@ -262,12 +262,12 @@ export const Dock = React.memo(({ currentView, onChangeView, onOpenModal, isHidd
   {...navPress(id)}
   className="group relative z-10 flex flex-col items-center gap-0.5 min-w-[40px] w-full"
   >
-  <div className={`relative transition-all duration-300 ${isActive ? 'scale-110' : 'text-white/40 group-hover:text-white/80'}`}>
+  <div className={`relative transition-transform duration-300 ${isActive ? 'scale-110' : 'text-white/40 group-hover:text-white/80'}`}>
   {isActive && <div className={`absolute inset-0 ${item.bgColor} rounded-full blur-sm `} />}
   <span className="lux-dock-light" data-on={isActive ? 'true' : 'false'} aria-hidden="true" />
   <Icon size={22} className={isActive ? item.color : ''} strokeWidth={isActive ? 2.5 : 2} />
   </div>
-  <span className={`text-[9px] font-bold tracking-widest transition-colors ${isActive ? 'text-white' : 'text-white/30'}`}>{item.label}</span>
+  <span className={`text-[9px] font-bold tracking-widest ${isActive ? 'text-white' : 'text-white/30'}`}>{item.label}</span>
   {getIndicator(id) ? (
   <span className={`text-[8px] font-mono tracking-widest ${isActive ? 'text-white/70' : 'text-white/30'}`}>{getIndicator(id)}</span>
   ) : (
@@ -289,7 +289,7 @@ export const Dock = React.memo(({ currentView, onChangeView, onOpenModal, isHidd
   key={id}
   data-dock-id={id}
   {...navPress(id)}
-  className={`group relative flex flex-col items-center gap-0.5 transition-colors duration-300 ${isActive ? 'text-white' : 'text-white/30 hover:text-white/60'}`}
+  className={`group relative flex flex-col items-center gap-0.5 ${isActive ? 'text-white' : 'text-white/30 hover:text-white/60'}`}
   >
   {/* A light that glides between sections instead of blinking on/off */}
   <span className="lux-dock-light" data-on={isActive ? 'true' : 'false'} aria-hidden="true" />
@@ -374,7 +374,7 @@ export const Dock = React.memo(({ currentView, onChangeView, onOpenModal, isHidd
         <div className={`w-9 h-9 rounded-full ${bg} flex items-center justify-center ${color} border ${border} group-hover:scale-110 transition-transform relative`}>
           <IconComponent size={16} />
           {hasExclamation && (
-            <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-red-500 text-white font-black text-[10px] flex items-center justify-center shadow-[0_0_8px_rgba(239,68,68,0.9)] animate-pulse pointer-events-none z-30 border border-white/30">
+            <span className={`absolute -top-1 -right-1 w-4 h-4 rounded-full bg-red-500 text-white font-black text-[10px] flex items-center justify-center shadow-[0_0_8px_rgba(239,68,68,0.9)] ${isOpen ? 'animate-pulse' : ''} pointer-events-none z-30 border border-white/30`}>
               !
             </span>
           )}
@@ -445,7 +445,7 @@ export const Dock = React.memo(({ currentView, onChangeView, onOpenModal, isHidd
  <div className={`w-8 h-8 rounded-full ${bgColor} border ${borderColor} flex items-center justify-center ${color} group-hover:scale-110 transition-transform shadow-[0_0_15px_rgba(255,255,255,0.05)] relative`}>
  <Icon size={18} />
  {hasExclamation && (
-   <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-red-500 text-white font-black text-[10px] flex items-center justify-center shadow-[0_0_8px_rgba(239,68,68,0.9)] animate-pulse pointer-events-none z-30 border border-white/30">
+   <span className={`absolute -top-1 -right-1 w-4 h-4 rounded-full bg-red-500 text-white font-black text-[10px] flex items-center justify-center shadow-[0_0_8px_rgba(239,68,68,0.9)] ${isOpen ? 'animate-pulse' : ''} pointer-events-none z-30 border border-white/30`}>
      !
    </span>
  )}

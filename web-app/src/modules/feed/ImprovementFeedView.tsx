@@ -1,4 +1,5 @@
-import React, { useMemo, useState, useRef, useEffect } from 'react';
+import { useLongPress } from '../../hooks/useLongPress';
+import React, { useMemo, useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Activity, Calendar, Sparkles, CheckCircle2, Clock, Flame, ListChecks, TrendingUp, Coins, Star, Info, X, Share2 } from 'lucide-react';
@@ -35,7 +36,7 @@ interface ImprovementFeedViewProps {
   maxHealth?: number;
 }
 
-export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
+export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = React.memo(({
   userId, user, quests, habits, projects, dailyLimits, player, streak, health, maxHealth
 }) => {
   const { t, i18n } = useTranslation();
@@ -76,19 +77,7 @@ export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
     return (typeof window !== 'undefined' && localStorage.getItem('feed_number_color')) || '#ffffff';
   });
   const [isColorPickerOpen, setIsColorPickerOpen] = useState(false);
-  const longPressTimer = useRef<NodeJS.Timeout | null>(null);
-
-  const startLongPress = () => {
-    longPressTimer.current = setTimeout(() => {
-      setIsColorPickerOpen(true);
-    }, 700);
-  };
-
-  const cancelLongPress = () => {
-    if (longPressTimer.current) {
-      clearTimeout(longPressTimer.current);
-    }
-  };
+  const circleLongPress = useLongPress(() => setIsColorPickerOpen(true), { threshold: 700 });
 
   const [feedViewMode, setFeedViewMode] = useState<'daily' | 'weekly'>('daily');
   const [showFormulaModal, setShowFormulaModal] = useState(false);
@@ -462,7 +451,7 @@ export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
       {/* ═══════════════════════════════════════ */}
       <motion.div 
         className="mb-6 relative"
-        style={{ willChange: 'transform, opacity', transform: 'translateZ(0)' }}
+        style={{ isolation: 'isolate' }}
         initial={{ opacity: 0, y: -12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
@@ -529,7 +518,6 @@ export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
       {/* ═══════════════════════════════════════ */}
       <motion.div 
         className="flex justify-center mb-6"
-        style={{ willChange: 'transform, opacity' }}
         initial={{ opacity: 0, y: 5 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.05, duration: 0.4 }}
@@ -579,7 +567,7 @@ export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
             {/* ═══════════════════════════════════════ */}
             <motion.div
               className={`relative overflow-hidden rounded-2xl border border-transparent mb-6 ${liveCardStyle.bgClass}`}
-              style={{ willChange: 'transform, opacity', transform: 'translateZ(0)' }}
+              style={{ isolation: 'isolate' }}
               initial={{ opacity: 0, y: 18, scale: 0.98 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ delay: 0.1, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
@@ -593,11 +581,11 @@ export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
               {/* Ambient glows - GPU accelerated */}
               <div 
                 className="absolute top-0 right-0 w-36 h-36 rounded-full pointer-events-none" 
-                style={{ background: 'radial-gradient(circle, rgba(99,102,241,0.1) 0%, transparent 70%)', transform: 'translateZ(0)', backfaceVisibility: 'hidden' }}
+                style={{ background: 'radial-gradient(circle, rgba(99,102,241,0.1) 0%, transparent 70%)' }}
               />
               <div 
                 className="absolute bottom-0 left-0 w-28 h-28 rounded-full pointer-events-none" 
-                style={{ background: 'radial-gradient(circle, rgba(16,185,129,0.08) 0%, transparent 70%)', transform: 'translateZ(0)', backfaceVisibility: 'hidden' }}
+                style={{ background: 'radial-gradient(circle, rgba(16,185,129,0.08) 0%, transparent 70%)' }}
               />
 
               <div className="relative p-4 flex flex-col gap-3">
@@ -605,11 +593,7 @@ export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
                   {/* Enhanced Score circle with double ring */}
                   <div 
                     className="relative shrink-0 cursor-pointer select-none"
-                    onMouseDown={startLongPress}
-                    onMouseUp={cancelLongPress}
-                    onMouseLeave={cancelLongPress}
-                    onTouchStart={startLongPress}
-                    onTouchEnd={cancelLongPress}
+                    {...circleLongPress}
                     title="Mantén presionado para cambiar colores"
                   >
                     <svg width="80" height="80" className="transform -rotate-90 overflow-visible" style={{ filter: `drop-shadow(0 0 16px ${customCircleColor || '#6366f1'}35)` }}>
@@ -732,7 +716,7 @@ export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
                     ? 'bg-gradient-to-br from-[#2a1711] via-[#090b0e] to-[#160e0a] border-amber-500/20 shadow-[0_4px_24px_rgba(245,158,11,0.05)]'
                     : 'bg-gradient-to-br from-[#0c2419] via-[#090b0e] to-[#071318] border-emerald-500/20 shadow-[0_4px_24px_rgba(16,185,129,0.05)]'
                 }`}
-                style={{ willChange: 'transform, opacity', transform: 'translateZ(0)' }}
+                style={{ isolation: 'isolate' }}
                 initial={{ opacity: 0, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.15, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
@@ -744,7 +728,6 @@ export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
                     background: consistencyAssistant.hasDrop 
                       ? 'radial-gradient(circle, rgba(245,158,11,0.06) 0%, transparent 70%)'
                       : 'radial-gradient(circle, rgba(16,185,129,0.06) 0%, transparent 70%)',
-                    transform: 'translateZ(0)'
                   }}
                 />
 
@@ -984,12 +967,13 @@ export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
                 ))
               ) : weeklyEntries.length > 0 ? (
                 weeklyEntries.map((week, i) => (
-                  <FeedWeekCard 
-                    key={week.id} 
-                    entry={week} 
-                    prevEntry={weeklyEntries[i + 1]} // index i + 1 is the previous week in sorted descending order
-                    index={i} 
-                  />
+                  <div key={week.id}>
+                    <FeedWeekCard 
+                      entry={week} 
+                      prevEntry={weeklyEntries[i + 1]} // index i + 1 is the previous week in sorted descending order
+                      index={i} 
+                    />
+                  </div>
                 ))
               ) : (
                 <motion.div
@@ -1366,4 +1350,4 @@ export const ImprovementFeedView: React.FC<ImprovementFeedViewProps> = ({
       />
     </div>
   );
-};
+});

@@ -469,7 +469,7 @@ export const BadHabitWizard = React.memo<BadHabitWizardProps>(({
                                                         value={title}
                                                         onChange={(e) => setTitle(e.target.value)}
                                                         placeholder={t('badHabits.viceExamplePlaceholder', 'E.g. Smoking, TikTok...')}
-                                                        className="w-full bg-transparent border-b-2 border-white/10 px-1 py-3 text-xl sm:text-2xl font-bold text-white placeholder-white/10 focus:outline-none focus:border-rose-500/50 transition-colors"
+                                                        className={cn("w-full bg-transparent border-b-2 px-1 py-3 text-xl sm:text-2xl font-bold text-white placeholder-white/25 focus:outline-none transition-colors", title.length > 2 ? "border-white/10 focus:border-rose-500/50" : "border-amber-400")}
                                                         autoFocus
                                                     />
                                                 </div>
@@ -487,8 +487,9 @@ export const BadHabitWizard = React.memo<BadHabitWizardProps>(({
                                             <div className="space-y-3 pb-2">
                                                 <label className="text-[12px] sm:text-sm font-medium text-white/60 ml-1">
                                                     {t('badHabits.wizard.affectsAttribute', 'Afecta a tu atributo:')}
+                                                    {selectedAttributes.length === 0 && <span className="ml-2 px-2 py-0.5 rounded-full bg-[#ffb340] text-[#1b1200] text-[11px] font-semibold">{t('cu.need.pick', 'Falta elegir')}</span>}
                                                 </label>
-                                                <div className="grid grid-cols-2 gap-2 pr-1">
+                                                <div className={cn("grid grid-cols-2 gap-2 p-1.5 rounded-2xl border transition-colors", selectedAttributes.length === 0 ? "border-[#ffb340]/70" : "border-transparent")}>
                                                     {attributes.map(attr => {
                                                         const isSelected = selectedAttributes.includes(attr.id);
                                                         return (
@@ -622,7 +623,7 @@ export const BadHabitWizard = React.memo<BadHabitWizardProps>(({
                                                     value={reason}
                                                     onChange={(e) => setReason(e.target.value)}
                                                     placeholder={t('badHabits.wizard.reasonPlaceholder', 'Write your main reason for quitting this vice...')}
-                                                    className="w-full h-28 bg-white/[0.03] border border-white/[0.06] rounded-2xl px-4 py-3.5 text-white placeholder-white/15 focus:outline-none focus:bg-white/[0.05] focus:border-rose-500/30 focus:ring-1 focus:ring-rose-500/15 transition-all resize-none text-[13px]"
+                                                    className={cn("w-full h-28 bg-white/[0.03] border rounded-2xl px-4 py-3.5 text-white placeholder-white/35 focus:outline-none focus:bg-white/[0.05] transition-colors resize-none text-[13px]", reason.length > 5 ? "border-white/[0.06] focus:border-rose-500/30" : "border-amber-400")}
                                                 />
                                             </div>
 

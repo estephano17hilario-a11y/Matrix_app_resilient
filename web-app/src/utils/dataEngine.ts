@@ -1,3 +1,4 @@
+import { timesOfSessions } from './dayIndex';
 import { 
     subWeeks, 
     startOfMonth, endOfMonth, eachMonthOfInterval,
@@ -6,7 +7,7 @@ import {
     startOfQuarter, endOfQuarter
 } from 'date-fns';
 import { es } from 'date-fns/locale';
-import { startOfWeek, endOfWeek, eachWeekOfInterval, parseLocalDate } from './dateUtils';
+import { startOfWeek, endOfWeek, eachWeekOfInterval } from './dateUtils';
 import { Project, Attribute } from '../types';
 
 export const generateFocusData = (
@@ -86,9 +87,8 @@ export const generateFocusData = (
       if (projects.some(p => p.sessions && p.sessions.length > 0)) {
           projects.forEach(p => {
               if (p.sessions) {
-                  p.sessions.forEach(s => {
-                      const d = parseLocalDate(s.date);
-                      if (d < minDate) minDate = d;
+                  timesOfSessions(p.sessions).forEach(time => {
+                      if (time < minDate.getTime()) minDate = new Date(time);
                   });
               }
           });
@@ -142,15 +142,26 @@ export const generateFocusData = (
       return segmentBuckets.get(id)!;
   };
 
+  // Buckets are in order, so the first one that has not ended yet is the only candidate.
+  const starts = buckets.map(b => b.start.getTime());
+  const ends = buckets.map(b => b.end.getTime());
+  const bucketAt = (time: number) => {
+      if (Number.isNaN(time)) return -1;
+      let lo = 0, hi = ends.length;
+      while (lo < hi) {
+          const mid = (lo + hi) >> 1;
+          if (ends[mid] >= time) hi = mid; else lo = mid + 1;
+      }
+      return lo < ends.length && starts[lo] <= time ? lo : -1;
+  };
+
   // 2. Aggregate Data
   projects.forEach(p => {
      if (contextId === 'GLOBAL' || p.id === contextId || p.attribute === contextId) {
          if (p.sessions) {
-             p.sessions.forEach(s => {
-                const sDate = parseLocalDate(s.date);
-                
-                // Find matching bucket
-                const bucketIndex = buckets.findIndex(b => sDate >= b.start && sDate <= b.end);
+             const times = timesOfSessions(p.sessions);
+             p.sessions.forEach((s, i) => {
+                const bucketIndex = bucketAt(times[i]);
 
                 if (bucketIndex !== -1) {
                     const minutes = Math.floor(s.duration / 60);

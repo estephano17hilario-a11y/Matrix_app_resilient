@@ -1,4 +1,4 @@
-import React, { useMemo, useState, useEffect } from 'react';
+import React, { useCallback, useMemo, useState, useEffect } from 'react';
 import { Archive } from 'lucide-react';
 import { Project, Attribute } from '../../types';
 import { FocusStats } from './components/FocusStats';
@@ -8,6 +8,7 @@ import { AnimatePresence } from 'framer-motion';
 import { ReorderModal } from '../../components/ui/ReorderModal';
 import { useLongPress } from '../../hooks/useLongPress';
 import { useTranslation } from 'react-i18next';
+import { toLocalISOString } from '../../utils/dateUtils';
 
 export const FocusView = React.memo(({ 
     projects, 
@@ -43,7 +44,6 @@ export const FocusView = React.memo(({
     autoStartProjectId?: any,
     onAutoStartConsumed?: any,
     onToggleFullScreen?: any,
-    isActive?: any,
     openArchived?: boolean,
     onExitSession?: any,
     onSelectProject?: any,
@@ -96,6 +96,10 @@ export const FocusView = React.memo(({
         }
     }, { threshold: 600 });
 
+    const toggleArchived = useCallback(() => setShowArchived(v => !v), []);
+    const openReorder = useCallback(() => setIsReorderModalOpen(true), []);
+    const dayKey = toLocalISOString(new Date());
+
     // Handle Detail View
     const selectedProject = useMemo(() => 
         selectedProjectId ? projects.find(p => p.id === selectedProjectId) : null,
@@ -114,8 +118,8 @@ export const FocusView = React.memo(({
                     attributes={attributes} 
                     dailyLimits={dailyLimits}
                     showArchived={showArchived}
-                    onToggleArchived={() => setShowArchived(!showArchived)}
-                    onReorder={() => setIsReorderModalOpen(true)}
+                    onToggleArchived={toggleArchived}
+                    onReorder={openReorder}
                     isPro={isPro}
                     onOpenPro={onOpenPro}
                     weekStartDay={weekStartDay}
@@ -156,8 +160,9 @@ export const FocusView = React.memo(({
                                 <ProjectCardMinimal 
                                     project={project} 
                                     attribute={attribute} 
-                                    onClick={() => setSelectedProjectId(project.id)}
-                                    onStartFocus={() => onStartFocus?.(project.id)}
+                                    dayKey={dayKey}
+                                    onOpen={setSelectedProjectId}
+                                    onStartFocus={onStartFocus}
                                 />
                             </div>
                         </div>

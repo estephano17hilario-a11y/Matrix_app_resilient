@@ -1,3 +1,4 @@
+import { SlidePill } from '@/components/ui/SlidePill';
 import React, { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CheckCircle2, Clock, Flame, ListChecks, Activity, ChevronLeft, ChevronRight } from 'lucide-react';
@@ -81,7 +82,7 @@ export const FeedScoreBreakdownChart: React.FC<FeedScoreBreakdownChartProps> = (
   return (
     <motion.div
       className="rounded-2xl border border-white/[0.06] bg-gradient-to-br from-[#0c0d1b] via-[#050610] to-[#080918] p-4 shadow-lg relative overflow-hidden flex flex-col"
-      style={{ willChange: 'transform, opacity', transform: 'translateZ(0)' }}
+      style={{ isolation: 'isolate' }}
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
@@ -92,11 +93,11 @@ export const FeedScoreBreakdownChart: React.FC<FeedScoreBreakdownChartProps> = (
       {/* Ambient glows */}
       <div 
         className="absolute -top-8 right-8 w-20 h-20 rounded-full pointer-events-none"
-        style={{ background: 'radial-gradient(circle, rgba(99,102,241,0.08) 0%, transparent 70%)', transform: 'translateZ(0)' }}
+        style={{ background: 'radial-gradient(circle, rgba(99,102,241,0.08) 0%, transparent 70%)' }}
       />
       <div 
         className="absolute -bottom-6 left-6 w-16 h-16 rounded-full pointer-events-none"
-        style={{ background: 'radial-gradient(circle, rgba(34,197,94,0.06) 0%, transparent 70%)', transform: 'translateZ(0)' }}
+        style={{ background: 'radial-gradient(circle, rgba(34,197,94,0.06) 0%, transparent 70%)' }}
       />
 
       {/* Header */}
@@ -174,11 +175,9 @@ export const FeedScoreBreakdownChart: React.FC<FeedScoreBreakdownChartProps> = (
                     }`}
                   >
                     {isActive && (
-                      <motion.div
-                        layoutId={`active-chart-tab-${delay}`}
-                        className="absolute inset-0 bg-white rounded-lg"
-                        transition={{ type: 'spring', stiffness: 380, damping: 30 }}
-                      />
+                      <SlidePill
+                        group={`active-chart-tab-${delay}`}
+                        className="absolute inset-0 bg-white rounded-lg" />
                     )}
                     <span className="relative z-10">
                       {mode === 'general' ? 'General' :
@@ -330,7 +329,6 @@ export const FeedScoreBreakdownChart: React.FC<FeedScoreBreakdownChartProps> = (
                         className="w-full flex flex-col-reverse rounded-t-md overflow-hidden relative group cursor-pointer hover:scale-y-[1.03] origin-bottom transition-transform duration-200"
                         style={{ 
                           height: Math.max(totalHeight, 2),
-                          willChange: 'height',
                         }}
                         animate={{ height: Math.max(totalHeight, 2) }}
                         transition={{ type: 'spring', stiffness: 350, damping: 28 }}
@@ -342,7 +340,6 @@ export const FeedScoreBreakdownChart: React.FC<FeedScoreBreakdownChartProps> = (
                             style={{
                               background: `linear-gradient(to top, ${seg.color}dd, ${seg.gradientEnd})`,
                               minHeight: seg.height > 0 ? 1 : 0,
-                              willChange: 'height',
                             }}
                             initial={false}
                             animate={{

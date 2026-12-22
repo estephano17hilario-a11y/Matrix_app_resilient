@@ -22,7 +22,7 @@ export function AuthLayout({ children }: { children: ReactNode }) {
   const s3 = useMemo(() => stars(7, 42), []);
 
   return (
-    <div className="auth-root relative w-full h-full overflow-hidden bg-[#05040d] text-white selection:bg-violet-500/30">
+    <div className="auth-root relative w-full h-full overflow-hidden bg-[#05040d] text-white">
       <div aria-hidden className="absolute inset-0 pointer-events-none"
         style={{ background: 'radial-gradient(120% 80% at 50% -10%, #3b1a7a 0%, #1a0f3d 38%, #07061a 70%, #05040d 100%)' }} />
       <div aria-hidden className="absolute inset-0 pointer-events-none overflow-hidden auth-fade-in">

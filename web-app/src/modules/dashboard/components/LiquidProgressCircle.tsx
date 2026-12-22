@@ -1,5 +1,4 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import { Check } from 'lucide-react';
 
 interface LiquidProgressCircleProps {
@@ -9,6 +8,10 @@ interface LiquidProgressCircleProps {
     isCompleted: boolean;
     onClick?: (e: React.MouseEvent) => void;
 }
+
+// One per habit row: plain CSS transitions on purpose. With framer-motion every row built three
+// JS-animated components, and switching the habits tab had to create all of them at once.
+const SPRING = 'cubic-bezier(0.34, 1.3, 0.64, 1)';
 
 export const LiquidProgressCircle: React.FC<LiquidProgressCircleProps> = ({
     percentage,
@@ -24,10 +27,10 @@ export const LiquidProgressCircle: React.FC<LiquidProgressCircleProps> = ({
     const showWave = p > 0 && p < 100;
 
     return (
-        <motion.button
-            whileTap={{ scale: 0.9 }}
+        <button
+            type="button"
             onClick={onClick}
-            className="relative rounded-full overflow-hidden flex items-center justify-center border transition-colors duration-200"
+            className="relative rounded-full overflow-hidden flex items-center justify-center border transition-[transform,border-color] duration-200 active:scale-90"
             style={{
                 width: size,
                 height: size,
@@ -38,17 +41,14 @@ export const LiquidProgressCircle: React.FC<LiquidProgressCircleProps> = ({
         >
             {/* Liquid Fill Container - Mask */}
             <div className="absolute inset-0 rounded-full overflow-hidden">
-                <motion.div
+                <div
                     className="absolute inset-0 w-full h-full origin-bottom"
-                    initial={{ y: "100%" }}
-                    animate={{ y: `${100 - p}%` }}
-                    transition={{ type: "spring", stiffness: 60, damping: 15, mass: 0.8 }}
-                    style={{ backgroundColor: color, willChange: 'transform' }}
+                    style={{ backgroundColor: color, transform: `translateY(${100 - p}%)`, transition: 'transform 0.7s cubic-bezier(0.22, 1, 0.36, 1)' }}
                 >
                     {/* Wave Animation - Optimized to Single Layer for Performance */}
                     {showWave && (
                         <div
-                            className="absolute -top-[12px] left-[-50%] w-[200%] h-[24px]"
+                            className="lux-row-loop absolute -top-[12px] left-[-50%] w-[200%] h-[24px]"
                             style={{
                                 animation: 'lux-wave 2s linear infinite',
                                 backgroundImage: `url("data:image/svg+xml,%3Csvg width='200' height='24' viewBox='0 0 200 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 12C40 12 60 0 100 0C140 0 160 12 200 12V24H0V12Z' fill='${encodeURIComponent(color)}' fill-opacity='0.8'/%3E%3C/svg%3E")`,
@@ -58,25 +58,23 @@ export const LiquidProgressCircle: React.FC<LiquidProgressCircleProps> = ({
                             }}
                         />
                     )}
-                </motion.div>
+                </div>
             </div>
 
             {/* Checkmark */}
-             <motion.div
-                initial={false}
-                animate={{
-                    opacity: isCompleted ? 1 : 0,
-                    scale: isCompleted ? 1 : 0.5,
-                    rotate: isCompleted ? 0 : -45
-                }}
-                transition={{ type: "spring", stiffness: 450, damping: 20 }}
+             <div
                 className="relative z-10"
+                style={{
+                    opacity: isCompleted ? 1 : 0,
+                    transform: isCompleted ? 'none' : 'scale(0.5) rotate(-45deg)',
+                    transition: `transform 0.35s ${SPRING}, opacity 0.2s ease-out`,
+                }}
             >
                 <Check size={size * 0.5} className="text-white drop-shadow-md" strokeWidth={3} />
-            </motion.div>
+            </div>
             
             {/* Glossy Overlay */}
             <div className="absolute inset-0 rounded-full bg-gradient-to-b from-white/10 to-transparent pointer-events-none" />
-        </motion.button>
+        </button>
     );
 };

@@ -1,3 +1,4 @@
+import { SlidePill } from '@/components/ui/SlidePill';
 import React, { useState, useEffect, useMemo } from 'react';
 import { ChevronLeft, ChevronRight, Target, Layers, Plus, ChevronDown, Calendar as CalendarIcon, SlidersHorizontal, Check, Archive, Lock, ArrowUpDown } from 'lucide-react';
 import { Project, Attribute } from '../../../types';
@@ -397,14 +398,12 @@ export const FocusStats = React.memo(({
                                         return (
                                             <motion.div 
                                                 key={`tab-slot-${index}`} 
-                                                layout
                                                 initial={{ opacity: 0 }}
                                                 animate={{ opacity: 1 }}
                                                 exit={{ opacity: 0 }}
                                                 className="relative shrink-0"
                                             >
-                                                <motion.button
-                                                    layout
+                                                <button
                                                     onClick={() => {
                                                         if (isActive) {
                                                             setIsConfigOpen(!isConfigOpen);
@@ -413,7 +412,6 @@ export const FocusStats = React.memo(({
                                                             setIsConfigOpen(false); // Close if switching to another
                                                         }
                                                     }}
-                                                    transition={{ duration: 0.15, ease: "easeOut" }}
                                                     className={cn(
                                                         "py-1 rounded-md font-bold transition-all relative whitespace-nowrap overflow-visible",
                                                         label.length > 5 ? "px-1.5 text-[9px]" : "px-2.5 text-[10px]",
@@ -432,14 +430,11 @@ export const FocusStats = React.memo(({
                                                         )}
                                                     </span>
                                                     {isActive && (
-                                                        <motion.div
-                                                            layoutId="focusStatsActiveTab"
-                                                            className="absolute inset-0 bg-white rounded-lg"
-                                                            initial={false}
-                                                            transition={{ type: "tween", duration: 0.15, ease: "easeOut" }}
-                                                        />
+                                                        <SlidePill
+                                                            group="focusStatsActiveTab"
+                                                            className="absolute inset-0 bg-white rounded-lg" />
                                                     )}
-                                                </motion.button>
+                                                </button>
                                             </motion.div>
                                         );
                                     })}

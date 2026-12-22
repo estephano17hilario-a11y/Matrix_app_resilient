@@ -43,7 +43,7 @@ export const StatsHeader = React.memo(({
             ? 'mt-0 mb-0' 
             : 'mt-1 sm:mt-1.5'
     } ${isHidden ? 'opacity-0 pointer-events-none' : 'opacity-100 pointer-events-auto'}`}
-    style={{ contain: 'layout style', willChange: 'opacity, transform' }}
+    style={{ contain: 'layout style' }}
     >
         <div className={`flex items-center gap-2 sm:gap-4 flex-1 min-w-0 ${!isHidden ? 'pointer-events-auto' : ''}`}>
              {/* Avatar Widget - MOVED FIRST */}

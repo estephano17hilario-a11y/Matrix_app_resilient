@@ -1,4 +1,5 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
+import { isLiteDevice, prefersReducedMotion } from '../../../immersion/immersionPrefs';
 
 export interface ParticleConfig {
   enabled: boolean;
@@ -31,165 +32,73 @@ interface ParticleOverlayProps {
   color?: string;
 }
 
-interface Particle {
-  x: number;
-  y: number;
-  size: number;
-  speedY: number;
-  swayAmp: number;
-  swayPhase: number;
-  opacity: number;
-}
+// Each mote is a tiny element that the GPU moves on its own: nothing is drawn per frame (the canvas this
+// replaces repainted the full screen, with a blur per particle, 60 times a second).
+const COUNT = isLiteDevice ? 14 : 28;
+const SWAY = 8;
 
-export const ParticleOverlay: React.FC<ParticleOverlayProps> = React.memo(({
-  config,
-  isBreak,
-  isActive,
-  color = '#3b82f6'
-}) => {
-  const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const speedMultiplierRef = useRef<number>(isActive ? 1.0 : 0.0);
-  const animationFrameIdRef = useRef<number | null>(null);
-  const lastTimeRef = useRef<number | null>(null);
-  const particlesRef = useRef<Particle[]>([]);
+export const ParticleOverlay: React.FC<ParticleOverlayProps> = React.memo(({ config, isBreak, isActive, color = '#3b82f6' }) => {
+  const root = useRef<HTMLDivElement>(null);
+  const motes = useRef<Animation[]>([]);
+  const speed = useRef(isActive ? 1 : 0);
 
-  const shouldRender = (() => {
-    if (!config.enabled) return false;
-    if (config.trigger === 'BREAK_ONLY') return isBreak;
-    if (config.trigger === 'FOCUS_ONLY') return !isBreak;
-    return true; // BOTH
-  })();
+  const shown = config.enabled && (config.trigger === 'BREAK_ONLY' ? isBreak : config.trigger === 'FOCUS_ONLY' ? !isBreak : true);
+  const falling = (isBreak ? config.breakDirection : config.focusDirection) !== 'RISING';
+  const tint = isBreak ? (config.breakColor || color) : (config.focusColor || color);
 
-  const currentDirection = isBreak
-    ? (config.breakDirection || 'FALLING')
-    : (config.focusDirection || 'FALLING');
-  
-  const particleColor = isBreak
-    ? (config.breakColor || '#93c5fd')
-    : (config.focusColor || color);
-
-  const isFalling = currentDirection === 'FALLING';
-
-  // Initialize particles once or on canvas resize
-  const initParticles = (width: number, height: number) => {
-    const count = 35;
-    const particles: Particle[] = [];
-    for (let i = 0; i < count; i++) {
-      particles.push({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        size: Math.random() * 3 + 2.5,
-        speedY: Math.random() * 40 + 25, // px per sec
-        swayAmp: Math.random() * 15 + 5,
-        swayPhase: Math.random() * Math.PI * 2,
-        opacity: Math.random() * 0.5 + 0.4
-      });
-    }
-    particlesRef.current = particles;
-  };
+  const seeds = useMemo(() => Array.from({ length: COUNT }, () => ({
+    x: Math.random() * 100,
+    size: Math.random() * 3 + 2.5,
+    pace: Math.random() * 40 + 25, // px per second
+    sway: Math.random() * 14 + 5,
+    phase: Math.random() * Math.PI * 2,
+    opacity: Math.random() * 0.45 + 0.35,
+    at: Math.random(),
+  })), []);
 
   useEffect(() => {
-    if (!shouldRender) return;
+    const el = root.current;
+    if (!shown || !el || typeof el.animate !== 'function') return;
+    const h = window.innerHeight + 24;
+    motes.current = Array.from(el.children).map((node, i) => {
+      const s = seeds[i];
+      const duration = (h / s.pace) * 1000;
+      const frames = Array.from({ length: SWAY + 1 }, (_, k) => {
+        const p = k / SWAY;
+        const y = (falling ? p : 1 - p) * h - 12;
+        return { transform: `translate3d(${(Math.sin(s.phase + p * Math.PI * 4) * s.sway).toFixed(1)}px, ${y.toFixed(1)}px, 0)` };
+      });
+      const a = node.animate(frames, { duration, iterations: Infinity });
+      a.currentTime = s.at * duration;
+      if (speed.current === 0) a.pause(); else a.playbackRate = speed.current;
+      return a;
+    });
+    return () => { motes.current.forEach(a => a.cancel()); motes.current = []; };
+  }, [shown, falling, seeds]);
 
-    const canvas = canvasRef.current;
-    if (!canvas) return;
+  // Play and pause ease in and out over a second and a half instead of freezing the scene.
+  useEffect(() => {
+    if (!shown) return;
+    const target = isActive ? 1 : 0;
+    const id = window.setInterval(() => {
+      const v = speed.current + (target - speed.current) * 0.3;
+      speed.current = Math.abs(target - v) < 0.04 ? target : v;
+      motes.current.forEach(a => {
+        if (speed.current === 0) { a.pause(); return; }
+        a.updatePlaybackRate(speed.current);
+        if (a.playState !== 'running') a.play();
+      });
+      if (speed.current === target) window.clearInterval(id);
+    }, 120);
+    return () => window.clearInterval(id);
+  }, [isActive, shown]);
 
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-
-    const handleResize = () => {
-      const w = window.innerWidth;
-      const h = window.innerHeight;
-      canvas.width = w;
-      canvas.height = h;
-      if (particlesRef.current.length === 0) {
-        initParticles(w, h);
-      }
-    };
-
-    handleResize();
-    window.addEventListener('resize', handleResize);
-
-    lastTimeRef.current = performance.now();
-
-    const loop = (now: number) => {
-      if (!lastTimeRef.current) lastTimeRef.current = now;
-      const deltaTime = Math.min((now - lastTimeRef.current) / 1000, 0.1); // in seconds, capped
-      lastTimeRef.current = now;
-
-      // ─── 2-SECOND TRANSITION ACCELERATION / DECELERATION LOGIC ───
-      const targetSpeed = isActive ? 1.0 : 0.0;
-      const transitionRate = 0.5; // 1.0 / 2.0s = 0.5 per sec
-
-      if (speedMultiplierRef.current < targetSpeed) {
-        speedMultiplierRef.current = Math.min(targetSpeed, speedMultiplierRef.current + transitionRate * deltaTime);
-      } else if (speedMultiplierRef.current > targetSpeed) {
-        speedMultiplierRef.current = Math.max(targetSpeed, speedMultiplierRef.current - transitionRate * deltaTime);
-      }
-
-      const mult = speedMultiplierRef.current;
-      // Smooth ease curve: mult * mult * (3 - 2 * mult)
-      const smoothMult = mult * mult * (3 - 2 * mult);
-
-      const width = canvas.width;
-      const height = canvas.height;
-
-      ctx.clearRect(0, 0, width, height);
-
-      const directionSign = isFalling ? 1 : -1;
-
-      // Draw and update particles
-      for (const p of particlesRef.current) {
-        if (smoothMult > 0.0001) {
-          p.y += directionSign * p.speedY * smoothMult * deltaTime;
-          p.swayPhase += 1.5 * smoothMult * deltaTime;
-          p.x += Math.sin(p.swayPhase) * p.swayAmp * smoothMult * deltaTime * 0.1;
-
-          // Wrap around logic
-          if (isFalling && p.y > height + 10) {
-            p.y = -10;
-            p.x = Math.random() * width;
-          } else if (!isFalling && p.y < -10) {
-            p.y = height + 10;
-            p.x = Math.random() * width;
-          }
-
-          if (p.x > width + 10) p.x = -10;
-          if (p.x < -10) p.x = width + 10;
-        }
-
-        // Render particle
-        ctx.save();
-        ctx.globalAlpha = p.opacity;
-        ctx.fillStyle = particleColor;
-        ctx.shadowColor = particleColor;
-        ctx.shadowBlur = p.size * 2.5;
-
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.restore();
-      }
-
-      animationFrameIdRef.current = requestAnimationFrame(loop);
-    };
-
-    animationFrameIdRef.current = requestAnimationFrame(loop);
-
-    return () => {
-      window.removeEventListener('resize', handleResize);
-      if (animationFrameIdRef.current) {
-        cancelAnimationFrame(animationFrameIdRef.current);
-      }
-    };
-  }, [shouldRender, isActive, isBreak, isFalling, particleColor]);
-
-  if (!shouldRender) return null;
-
+  if (!shown || prefersReducedMotion()) return null;
   return (
-    <canvas
-      ref={canvasRef}
-      className="fixed inset-0 pointer-events-none z-10 overflow-hidden"
-    />
+    <div ref={root} className="fx-motes" aria-hidden="true">
+      {seeds.map((s, i) => (
+        <i key={i} style={{ left: `${s.x}%`, width: s.size * 2, height: s.size * 2, opacity: s.opacity, background: `radial-gradient(circle, ${tint} 0%, color-mix(in srgb, ${tint} 45%, transparent) 45%, transparent 72%)` }} />
+      ))}
+    </div>
   );
 });

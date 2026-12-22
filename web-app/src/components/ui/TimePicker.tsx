@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { useModalBack } from '../../hooks/useModalBack';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Sun, Moon, Clock, Keyboard } from 'lucide-react';
 import { cn } from '../../utils/cn';
@@ -11,12 +12,17 @@ interface TimePickerProps {
  placeholder?: string;
  className?: string;
  label?: string;
+ /** Draws the control that opens the picker (default: the value as a text button). */
+ trigger?: (open: () => void, text: string) => React.ReactNode;
 }
 
-export const TimePicker: React.FC<TimePickerProps> = ({ value, onChange, placeholder = '00:00', className, label }) => {
+export const TimePicker: React.FC<TimePickerProps> = ({ value, onChange, placeholder = '00:00', className, label, trigger }) => {
  const { t } = useTranslation();
  const [isOpen, setIsOpen] = useState(false);
  
+ // Android's back button closes the picker, not the form behind it.
+ useModalBack(isOpen, () => { setIsOpen(false); return true; });
+
  // Local State for the picker
  const [hour, setHour] = useState(12);
  const [minute, setMinute] = useState(0);
@@ -132,14 +138,14 @@ export const TimePicker: React.FC<TimePickerProps> = ({ value, onChange, placeho
 
  return (
  <>
- <button
+ {trigger ? trigger(() => setIsOpen(true), value ? formatDisplay() : '') : <button
  type="button"
  onClick={() => setIsOpen(true)}
  className={cn("flex items-center justify-between transition-colors", className)}
  >
  <span className={!value ? "text-white/20" : ""}>{formatDisplay()}</span>
  {!value && <span className="text-[10px] font-bold text-white/20 ml-2">{t('common.off', 'OFF')}</span>}
- </button>
+ </button>}
 
  {typeof document !== 'undefined' && createPortal(
  <AnimatePresence>

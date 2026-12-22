@@ -49,3 +49,11 @@ google-services.json
 # scratch scripts embed VPS credentials: never commit
 scratch/*.mjs
 scratch/backup_world/
+
+# builds y herramientas locales
+*.apk
+*.aab
+.claude/
+.impeccable/
+.playwright-mcp/
+*.logcat

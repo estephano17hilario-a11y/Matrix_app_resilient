@@ -111,6 +111,13 @@ const WigglyLine = () => (
  </div>
 );
 
+// One formatter for every card: toLocaleDateString builds a new one on each call.
+const SHORT_DATE = new Intl.DateTimeFormat(undefined, { month: 'short', day: 'numeric' });
+const shortDate = (ts: string | number) => {
+  const d = new Date(ts);
+  return isNaN(d.getTime()) ? '' : SHORT_DATE.format(d);
+};
+
 const formatTimestampWithTime = (ts?: string | number) => {
   if (!ts) return 'Reciente';
   const d = typeof ts === 'number' ? new Date(ts) : new Date(ts);
@@ -775,6 +782,18 @@ export const NotesView = React.memo(({ onInteractionStart, onInteractionEnd, pro
 
   // Pagination & Infinite Scroll State
   const [visibleNotesCount, setVisibleNotesCount] = useState(100);
+  // Opening the section builds what fits on screen; the rest of the page is added while the phone is idle.
+  const [builtNotes, setBuiltNotes] = useState(16);
+  useEffect(() => {
+    if (builtNotes >= visibleNotesCount) return;
+    const grow = () => setBuiltNotes(n => n + 14);
+    if (typeof window.requestIdleCallback === 'function') {
+      const id = window.requestIdleCallback(grow, { timeout: 500 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const id = window.setTimeout(grow, 60);
+    return () => window.clearTimeout(id);
+  }, [builtNotes, visibleNotesCount]);
 
   const notesContainerRef = useRef<HTMLDivElement | null>(null);
 
@@ -1361,15 +1380,15 @@ export const NotesView = React.memo(({ onInteractionStart, onInteractionEnd, pro
  }
 
  return matchesProject && matchesTheme && matchesFolder;
- }).sort((a, b) => {
-   const timeA = new Date(a.updatedAt || (a as any).createdAt || 0).getTime();
-   const timeB = new Date(b.updatedAt || (b as any).createdAt || 0).getTime();
-   return sortOrder === 'NEWEST' ? timeB - timeA : timeA - timeB;
- });
+ })
+ // Each date is parsed once, not on every comparison.
+ .map(note => ({ note, time: new Date(note.updatedAt || (note as any).createdAt || 0).getTime() }))
+ .sort((a, b) => (sortOrder === 'NEWEST' ? b.time - a.time : a.time - b.time))
+ .map(({ note }) => note);
  }, [notes, folders, filterProject, filterTheme, selectedFolderId, sortOrder, getAllSubFolderIds]);
 
  const noteCards = useMemo(() => {
- return filteredNotes.slice(0, visibleNotesCount).map(note => {
+ return filteredNotes.slice(0, Math.min(visibleNotesCount, builtNotes)).map(note => {
  const themeId = note.theme || 'slate';
  const themeColor = themeColorMap.get(themeId) || '#64748b';
  const project = note.projectId ? projectMap.get(note.projectId) : undefined;
@@ -1377,11 +1396,11 @@ export const NotesView = React.memo(({ onInteractionStart, onInteractionEnd, pro
  const previewBlock = note.blocks.find(b => b.type === 'text' && b.content.trim().length > 0);
  const previewText = previewBlock?.content || '';
  const updatedLabel = note.updatedAt
- ? new Date(note.updatedAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
+ ? shortDate(note.updatedAt)
  : '';
  return { note, themeColor, project, folder, previewText, updatedLabel };
  });
- }, [filteredNotes, visibleNotesCount, themeColorMap, projectMap, folderMap]);
+ }, [filteredNotes, visibleNotesCount, builtNotes, themeColorMap, projectMap, folderMap]);
 
  const monthMeta = useMemo(() => {
  const today = new Date();
@@ -1682,7 +1701,7 @@ export const NotesView = React.memo(({ onInteractionStart, onInteractionEnd, pro
  document.body
  )}
 
- <div className={`h-full flex flex-col min-h-0 transition-[opacity,transform] duration-400 ease-[cubic-bezier(0.32,0.72,0,1)] ${editorMode !== 'NONE' || showEventsHub ? 'opacity-0 scale-95 pointer-events-none' : 'opacity-100 scale-100'}`} style={{ willChange: 'transform, opacity' }}>
+ <div className={`h-full flex flex-col min-h-0 transition-[opacity,transform] duration-400 ease-[cubic-bezier(0.32,0.72,0,1)] ${editorMode !== 'NONE' || showEventsHub ? 'opacity-0 scale-95 pointer-events-none' : 'opacity-100 scale-100'}`}>
  <div data-tour="notes-header" className="flex items-center justify-between mb-6 mt-4 relative z-10 px-4">
  {/* Left: Filter */}
  <div className="flex items-center gap-2 flex-1">

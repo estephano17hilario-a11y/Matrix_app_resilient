@@ -149,10 +149,11 @@ const NAME_FIELD = '[data-tour="wiz-body"] .cu-bigfield, [data-tour="wiz-body"] 
 
 const WIZ: Record<string, Record<string, WizCopy>> = {
   task: {
+    choose: { title: ['Una tarea', 'One task'], body: ['Para varias de golpe tienes el lote.', 'For several at once there is the batch.'], todo: ['Toca «Crear tarea».', 'Tap "Create task".'], focus: '[data-tour="quest-one"]' },
+    write: { title: ['Lote de tareas', 'Task batch'], body: ['Un nombre por tarea; los detalles van después.', 'One name per task; details come later.'], todo: ['Escribe una tarea.', 'Type a task.'], focus: NAME_FIELD },
     what: { title: ['1 · Nombre', '1 · Name'], body: ['Empieza con un verbo: «Llamar a mamá».', 'Start with a verb: "Call mom".'], todo: ['Escribe el nombre.', 'Type the name.'], focus: NAME_FIELD },
-    when: { title: ['2 · Cuándo', '2 · When'], body: ['Las de HOY cuentan para tu ELO.', 'Tasks due TODAY count for ELO.'], todo: ['Elige una fecha.', 'Pick a date.'] },
-    effort: { title: ['3 · Esfuerzo', '3 · Effort'], body: ['Más difícil, más XP y oro.', 'Harder means more XP and gold.'], todo: ['Elige la dificultad.', 'Pick the difficulty.'] },
-    organize: { title: ['4 · Rasgo', '4 · Trait'], body: ['Cada tarea sube un rasgo de tu perfil.', 'Every task raises a trait on your profile.'], todo: ['Elige un rasgo.', 'Pick a trait.'] },
+    effort: { title: ['2 · Dificultad y rasgo', '2 · Difficulty and trait'], body: ['Más difícil, más XP. Cada tarea sube un rasgo.', 'Harder means more XP. Every task raises a trait.'], todo: ['Elige un rasgo.', 'Pick a trait.'], focus: '[data-tour="quest-trait"]' },
+    when: { title: ['3 · Cuándo', '3 · When'], body: ['Las de HOY cuentan para tu ELO.', 'Tasks due TODAY count for ELO.'], todo: ['Elige un día.', 'Pick a day.'] },
   },
   habit: {
     what: { title: ['1 · Hábito', '1 · Habit'], body: ['Nombre corto: «Leer 10 min». Elige el rasgo que sube.', 'Short name: "Read 10 min". Pick the trait it raises.'], todo: ['Escribe el nombre.', 'Type the name.'], focus: NAME_FIELD },

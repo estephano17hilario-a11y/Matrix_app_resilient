@@ -1,4 +1,5 @@
-import React, { useMemo, useState, useRef, useEffect, useLayoutEffect, useCallback } from 'react';
+import { SlidePill } from '@/components/ui/SlidePill';
+import React, { useMemo, useState, useRef, useEffect, useCallback } from 'react';
 import { Target, Plus, Filter, Calendar, Zap, CheckCircle2, Circle, Brain, Swords, SlidersHorizontal, X, Coins, ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Quest, Attribute, Project } from '../../types';
@@ -35,6 +36,11 @@ interface TaskListProps {
 
 // Optimization: Memoized Item Wrapper
 const MemoizedQuestItem = React.memo(QuestItem);
+
+const ROWS_FIRST = 14;
+const ROWS_MORE = 12;
+/** Usual height of a task row, for the space of the ones not built yet. */
+const ROW_ESTIMATE = 86;
 
 export const TaskList: React.FC<TaskListProps> = React.memo(({ quests, attributes, projects, smartProjects, onCompleteQuest, onDeleteQuest, onEditQuest, onAddQuest, onFocusProject, dailyLimits, defaultChartViews, isActive = true }) => {
  const { t } = useTranslation();
@@ -217,7 +223,11 @@ export const TaskList: React.FC<TaskListProps> = React.memo(({ quests, attribute
  const headerRef = useRef<HTMLDivElement>(null);
  const filtersRef = useRef<HTMLDivElement>(null);
 
+ // Only when the filters open or close: on mount it would scroll the page past the HUD at app start.
+ const filtersWere = useRef(showFilters);
  useEffect(() => {
+ if (filtersWere.current === showFilters) return;
+ filtersWere.current = showFilters;
  if (showFilters) {
  setTimeout(() => {
  filtersRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -236,62 +246,22 @@ export const TaskList: React.FC<TaskListProps> = React.memo(({ quests, attribute
  setHideCompleted(defaultTaskFilters.hideCompleted ?? true);
  }, [defaultTaskFilters]);
 
- // VIRTUALIZATION LOGIC
- const listContainerRef = useRef<HTMLDivElement>(null);
- const ITEM_ESTIMATE = 160; // Reduced slightly to ensure density
- const OVERSCAN = 5;
- const [scrollTop, setScrollTop] = useState(0);
- const [viewportHeight, setViewportHeight] = useState(600); // Default estimate
-
- // Only virtualize if list is long enough
- const isVirtualized = sortedQuests.length > 20 && !pinnedQuestId;
-
- const handleScroll = useCallback((e: React.UIEvent<HTMLDivElement>) => {
- const target = e.currentTarget;
- // Use requestAnimationFrame to debounce state updates
- requestAnimationFrame(() => {
- setScrollTop(target.scrollTop);
- });
- }, []);
-
- // Measure viewport on mount/resize
- useLayoutEffect(() => {
- const el = listContainerRef.current;
- if (!el) return;
- 
- // Hidden sections measure 0: assume a full screen so the list is complete
- // the moment the section is shown, not one frame later.
- const measure = () => setViewportHeight(el.clientHeight || window.innerHeight);
- measure();
- 
- const observer = new ResizeObserver(measure);
- observer.observe(el);
- return () => observer.disconnect();
- }, []);
-
- const { virtualItems, paddingTop, paddingBottom } = useMemo(() => {
- if (!isVirtualized) {
- return { 
- virtualItems: sortedQuests, 
- totalHeight: 'auto', 
- paddingTop: 0, 
- paddingBottom: 0 
- };
+ // Only the first batch of rows is built when the section mounts; the rest is added while the
+ // phone is idle and then stays, so neither opening the section nor scrolling it builds rows.
+ const [builtRows, setBuiltRows] = useState(ROWS_FIRST);
+ const hasMoreRows = builtRows < sortedQuests.length;
+ useEffect(() => {
+ if (!hasMoreRows) return;
+ const grow = () => setBuiltRows(n => n + ROWS_MORE);
+ if (typeof window.requestIdleCallback === 'function') {
+ const id = window.requestIdleCallback(grow, { timeout: 500 });
+ return () => window.cancelIdleCallback(id);
  }
-
- const totalHeightVal = sortedQuests.length * ITEM_ESTIMATE;
- const startIndex = Math.max(0, Math.floor(scrollTop / ITEM_ESTIMATE) - OVERSCAN);
- const endIndex = Math.min(
- sortedQuests.length,
- Math.ceil((scrollTop + viewportHeight) / ITEM_ESTIMATE) + OVERSCAN
- );
-
- const virtualItems = sortedQuests.slice(startIndex, endIndex);
- const paddingTop = startIndex * ITEM_ESTIMATE;
- const paddingBottom = Math.max(0, totalHeightVal - (endIndex * ITEM_ESTIMATE));
-
- return { virtualItems, totalHeight: totalHeightVal, paddingTop, paddingBottom };
- }, [sortedQuests, scrollTop, viewportHeight, isVirtualized]);
+ const id = window.setTimeout(grow, 60);
+ return () => window.clearTimeout(id);
+ }, [hasMoreRows, builtRows]);
+ const rows = hasMoreRows && !pinnedQuestId ? sortedQuests.slice(0, builtRows) : sortedQuests;
+ const pendingHeight = (sortedQuests.length - rows.length) * ROW_ESTIMATE;
 
  const safeTaskXp = Math.max(0, Number(dailyLimits?.taskXp || 0));
  const safeTaskTraitPoints = Math.max(0, Number(dailyLimits?.taskTraitPoints || 0));
@@ -494,11 +464,9 @@ export const TaskList: React.FC<TaskListProps> = React.memo(({ quests, attribute
  )}
  >
  {timeframe === tf && (
- <motion.div
- layoutId="timeframeTab"
- className="absolute inset-0 bg-white/10 rounded-md border border-white/20"
- transition={{ type: "spring", bounce: 0.2, duration: 0.2 }}
- />
+ <SlidePill
+ group="timeframeTab"
+ className="absolute inset-0 bg-white/10 rounded-md border border-white/20" />
  )}
  <span className="relative z-20">{t(`tasks.filterDateTabs.${tf}`, tf.replace('_', ' '))}</span>
  </button>
@@ -677,8 +645,6 @@ export const TaskList: React.FC<TaskListProps> = React.memo(({ quests, attribute
  </div>
 
  <div 
- ref={listContainerRef} 
- onScroll={handleScroll}
  className="flex flex-col pb-24 gap-3 flex-1 min-h-0"
  >
  {sortedQuests.length === 0 ? (
@@ -687,16 +653,11 @@ export const TaskList: React.FC<TaskListProps> = React.memo(({ quests, attribute
  </div>
  ) : (
  <>
- {paddingTop > 0 && <div style={{ height: paddingTop }} />}
  <div data-tour="task-list">
- {virtualItems.map((quest) => (
+ {rows.map((quest) => (
  <div
  key={quest.id}
  className="lux-reveal w-full"
- style={{
- contentVisibility: 'auto',
- containIntrinsicSize: '160px',
- }}
  >
  <MemoizedQuestItem 
  quest={quest} 
@@ -713,7 +674,7 @@ export const TaskList: React.FC<TaskListProps> = React.memo(({ quests, attribute
  </div>
  ))}
  </div>
- {paddingBottom > 0 && <div style={{ height: paddingBottom }} />}
+ {pendingHeight > 0 && <div style={{ height: pendingHeight }} />}
  </>
  )}
  </div>

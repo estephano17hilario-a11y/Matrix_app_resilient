@@ -58,7 +58,7 @@ export const isLiteDevice = (() => {
   if (typeof navigator === 'undefined') return false;
   const cores = navigator.hardwareConcurrency || 8;
   const memory = (navigator as any).deviceMemory || 8;
-  return cores <= 4 || memory <= 3;
+  return cores <= 4 || memory <= 4;
 })();
 
 // Whether the immersive layer should animate at all right now.

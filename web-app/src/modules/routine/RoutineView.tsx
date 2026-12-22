@@ -1,3 +1,4 @@
+import { useStableCallback } from '../../hooks/useStableCallback';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import * as LucideIcons from '@/utils/lucideRegistry';
@@ -155,7 +156,9 @@ const RoutineCard: React.FC<CardProps> = React.memo(({ item, Icon, index, exactT
           style={{ borderColor: c, backgroundColor: item.done ? c : '#07070b', boxShadow: item.done ? `0 0 12px ${c}99` : 'none' }}
         />
         {isNext && !item.done && (
-          <span className="absolute left-1/2 top-[26px] -translate-x-1/2 w-[12px] h-[12px] rounded-full animate-ping" style={{ backgroundColor: c, opacity: 0.5 }} />
+          <span aria-hidden className="lux-fx-clip absolute left-1/2 top-[18px] -translate-x-1/2 w-[28px] h-[28px]">
+            <span className="absolute inset-[8px] rounded-full animate-ping" style={{ backgroundColor: c, opacity: 0.5 }} />
+          </span>
         )}
       </div>
 
@@ -173,7 +176,6 @@ const RoutineCard: React.FC<CardProps> = React.memo(({ item, Icon, index, exactT
             : `linear-gradient(135deg, ${c}26 0%, rgba(11,11,17,0.94) 58%)`,
           border: `1px solid ${item.done ? 'rgba(255,255,255,0.05)' : `${c}38`}`,
           boxShadow: item.done ? 'none' : `0 8px 24px -14px ${c}80`,
-          willChange: 'transform',
         }}
       >
         {/* Accent bar */}
@@ -277,7 +279,7 @@ RoutineCard.displayName = 'RoutineCard';
 
 // ── Main view ───────────────────────────────────────────────────────────────
 
-export const RoutineView: React.FC<RoutineViewProps> = ({
+export const RoutineView: React.FC<RoutineViewProps> = React.memo(({
   userId, habits, quests, projects, attributes, isActive = true, journalEntries = [],
   onCompleteHabit, onUpdateHabit, onEditHabit, onLocateHabit, onLocateQuest, onCompleteQuest, onEditQuest, onAddQuest, onAddHabit, onFocusProject, onOpenJournal, onScheduleHabit, onScheduleQuest,
 }) => {
@@ -486,7 +488,7 @@ export const RoutineView: React.FC<RoutineViewProps> = ({
   const shortDate = date.toLocaleDateString(es ? 'es-ES' : 'en-US', { weekday: 'short', day: 'numeric', month: 'short' }).replace(/\./g, '');
   const fmt = (t: string) => formatClock(t, !config.use24h);
 
-  const toggleItem = useCallback((e: React.MouseEvent, item: RoutineItem, dayKeyOverride?: string) => {
+  const toggleItem = useStableCallback((e: React.MouseEvent, item: RoutineItem, dayKeyOverride?: string) => {
     e.stopPropagation();
     // The calendar can show several days: the action belongs to the day the block is on.
     const target = dayKeyOverride && dayKeyOverride !== dayKey ? new Date(`${dayKeyOverride}T00:00:00`) : date;
@@ -517,9 +519,9 @@ export const RoutineView: React.FC<RoutineViewProps> = ({
         else onOpenJournal?.(targetKey);
         break;
     }
-  }, [date, dayKey, onCompleteHabit, onUpdateHabit, onCompleteQuest, onFocusProject, onOpenJournal, reminders]);
+  });
 
-  const openItem = useCallback((item: RoutineItem) => {
+  const openItem = useStableCallback((item: RoutineItem) => {
     // Tapping a card never edits: it takes you to where the item lives and flashes it.
     if (item.kind === 'TASK' && item.quest) {
       if (onLocateQuest) onLocateQuest(item.quest.id); else onEditQuest?.(item.quest);
@@ -529,7 +531,7 @@ export const RoutineView: React.FC<RoutineViewProps> = ({
     } else if (item.kind === 'PROJECT' && item.project) onFocusProject?.(item.project.id);
     else if (item.kind === 'JOURNAL' && item.reminderId) setReminderSheet({ id: item.reminderId, date: dayKey });
     else if (item.kind === 'JOURNAL') onOpenJournal?.(dayKey);
-  }, [date, dayKey, onLocateHabit, onLocateQuest, onEditQuest, onEditHabit, onFocusProject, onOpenJournal]);
+  });
 
   // Calendar edits (moved / resized blocks): habits and tasks are merged by the dashboard's own handlers.
   const applyEdit = useCallback((patch: EditPatch) => {
@@ -928,7 +930,9 @@ export const RoutineView: React.FC<RoutineViewProps> = ({
                         {nowBeforeId === item.id && (
                           <div className="relative flex items-center gap-2 py-1.5" style={{ paddingLeft: (config.timeLeft ? TIME_COL : 0) + 3 }}>
                             <span className="relative flex w-[18px] h-[18px] items-center justify-center">
-                              <span className="absolute w-full h-full rounded-full bg-rose-400/40 animate-ping" />
+                              <span aria-hidden className="lux-fx-clip absolute -inset-[10px]">
+                                <span className="absolute inset-[10px] rounded-full bg-rose-400/40 animate-ping" />
+                              </span>
                               <span className="relative w-2.5 h-2.5 rounded-full bg-rose-400 shadow-[0_0_10px_rgba(251,113,133,0.9)]" />
                             </span>
                             <span className="text-[10px] font-black tabular-nums text-rose-300">{fmt(hhmm(now))}</span>
@@ -1002,6 +1006,6 @@ export const RoutineView: React.FC<RoutineViewProps> = ({
       )}
     </div>
   );
-};
+});
 
 export default RoutineView;

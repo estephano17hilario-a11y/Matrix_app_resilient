@@ -1,0 +1,163 @@
+/* Focus session. Everything that moves here is a transform or an opacity on its own small layer, so a
+   running timer costs the main thread one short update per second and nothing else. */
+.fx-root {
+  --fx: #3b82f6;
+  --fx-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --fx-dial: min(80vw, 44dvh, 360px);
+  position: fixed; inset: 0; z-index: 9999; width: 100vw; height: 100dvh; overflow: hidden;
+  display: flex; flex-direction: column; color: #fff; background: #050508;
+  touch-action: none; user-select: none; -webkit-user-select: none; overscroll-behavior: none;
+  animation: fx-open 0.34s var(--fx-ease) both;
+}
+.fx-root[data-closing] { animation: fx-close 0.22s 0.04s ease-in both; pointer-events: none; }
+@keyframes fx-open { from { opacity: 0; transform: scale(1.03); } to { opacity: 1; transform: none; } }
+@keyframes fx-close { from { opacity: 1; transform: none; } to { opacity: 0; transform: scale(0.97); } }
+.fx-sky {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(90% 46% at 50% 108%, color-mix(in srgb, var(--fx) 26%, transparent), transparent 72%),
+    radial-gradient(130% 70% at 50% -12%, color-mix(in srgb, var(--fx) 15%, transparent), transparent 70%);
+}
+.fx-session { position: relative; flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; }
+
+/* ── Header ── */
+.fx-top { position: relative; z-index: 50; flex: none; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: calc(var(--sat, 0px) + 26px) 20px 0; }
+.fx-icon { flex: none; width: 46px; height: 46px; border-radius: 99px; display: flex; align-items: center; justify-content: center; color: rgba(255, 255, 255, 0.82); background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.09); position: relative; transition: transform 0.2s var(--fx-ease), background-color 0.2s; }
+.fx-icon:active { transform: scale(0.9); background: rgba(255, 255, 255, 0.14); }
+.fx-icon > i { position: absolute; top: 11px; right: 11px; width: 8px; height: 8px; border-radius: 99px; background: var(--fx); border: 1.5px solid #101016; }
+.fx-title { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; position: relative; }
+.fx-name { max-width: 100%; min-height: 46px; display: inline-flex; align-items: center; gap: 9px; padding: 0 4px; border: 0; background: transparent; color: #fff; font-size: 18px; font-weight: 700; letter-spacing: -0.02em; }
+.fx-name > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fx-name > i { flex: none; width: 9px; height: 9px; border-radius: 99px; background: var(--fx); box-shadow: 0 0 12px var(--fx); }
+.fx-chips { display: flex; gap: 8px; max-width: 100%; }
+.fx-chip { min-height: 34px; white-space: nowrap; max-width: 190px; padding: 0 13px; border-radius: 99px; display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 600; color: rgba(255, 255, 255, 0.78); background: rgba(255, 255, 255, 0.07); border: 1px solid transparent; transition: transform 0.2s var(--fx-ease), background-color 0.2s, border-color 0.2s, color 0.2s; }
+.fx-chip > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fx-chip:active { transform: scale(0.95); }
+.fx-chip[data-on] { color: #fff; background: color-mix(in srgb, var(--fx) 30%, #15151b); border-color: color-mix(in srgb, var(--fx) 70%, #fff); }
+
+/* ── Middle ── */
+.fx-main { position: relative; z-index: 10; flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(16px, 3.4dvh, 34px); }
+.fx-slot { position: relative; height: 46px; width: 100%; display: flex; align-items: center; justify-content: center; }
+.fx-swap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 0 20px; opacity: 0; transform: translateY(8px); pointer-events: none; visibility: hidden; transition: opacity 0.35s ease, transform 0.45s var(--fx-ease), visibility 0s 0.35s; }
+.fx-swap[data-on] { opacity: 1; transform: none; pointer-events: auto; visibility: visible; transition: opacity 0.35s ease, transform 0.45s var(--fx-ease), visibility 0s; }
+.fx-note { font-size: 15px; font-weight: 500; color: rgba(255, 255, 255, 0.66); font-variant-numeric: tabular-nums; }
+.fx-note b { color: #fff; font-weight: 700; }
+
+.fx-modes { position: relative; display: grid; grid-template-columns: 1fr 1fr; padding: 4px; border-radius: 99px; background: rgba(255, 255, 255, 0.07); }
+.fx-modes::before { content: ""; position: absolute; inset: 4px 50% 4px 4px; border-radius: 99px; background: #fff; transition: transform 0.42s var(--fx-ease); }
+.fx-modes[data-mode="STOPWATCH"]::before { transform: translateX(100%); }
+.fx-modes button { position: relative; min-width: 108px; height: 38px; border: 0; background: transparent; font-size: 14.5px; font-weight: 700; color: rgba(255, 255, 255, 0.7); transition: color 0.25s; }
+.fx-modes button[aria-selected="true"] { color: #0b0b10; }
+
+/* ── Dial ── */
+.fx-dial { position: relative; flex: none; width: var(--fx-dial); height: var(--fx-dial); animation: fx-dial-in 0.7s 0.04s var(--fx-ease) both; }
+@keyframes fx-dial-in { from { opacity: 0; transform: scale(0.86); } to { opacity: 1; transform: none; } }
+.fx-aura { position: absolute; inset: -34%; pointer-events: none; opacity: 0.5; transition: opacity 1.6s ease; }
+.fx-aura > i { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--fx) 46%, transparent) 0%, color-mix(in srgb, var(--fx) 17%, transparent) 42%, transparent 69%); animation: fx-breathe 9s ease-in-out infinite; animation-play-state: paused; }
+.fx-dial[data-state="running"] .fx-aura { opacity: 1; }
+.fx-dial[data-state="running"] .fx-aura > i { animation-play-state: running; }
+@keyframes fx-breathe { 0%, 100% { transform: scale(0.9); opacity: 0.72; } 45% { transform: scale(1.07); opacity: 1; } }
+.fx-face { position: absolute; inset: 6.5%; border-radius: 50%; background: radial-gradient(circle at 50% 18%, #1c1c26 0%, #0d0d13 52%, #08080c 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 -22px 44px -20px color-mix(in srgb, var(--fx) 40%, transparent); }
+.fx-dial svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.fx-sweep { opacity: 0; transition: opacity 0.8s ease; }
+.fx-dial[data-state="running"] .fx-sweep { opacity: 1; }
+.fx-dial[data-state="paused"] .fx-sweep { opacity: 0.35; }
+
+/* The arc is two half rings turning behind two half windows: it moves without ever being repainted. */
+.fx-ring { position: absolute; inset: 4.6%; pointer-events: none; transition: opacity 0.6s ease; }
+.fx-dial[data-state="paused"] .fx-ring { opacity: 0.55; }
+.fx-half { position: absolute; top: 0; bottom: 0; width: 50%; overflow: hidden; }
+.fx-half.fx-r { left: 50%; }
+.fx-half.fx-l { left: 0; }
+.fx-half > i { position: absolute; top: 0; width: 200%; height: 100%; border-radius: 50%; border: calc(var(--fx-dial) * 0.026) solid var(--fx); will-change: transform; }
+.fx-half.fx-r > i { left: -100%; clip-path: inset(0 50% 0 0); }
+.fx-half.fx-l > i { left: 0; clip-path: inset(0 0 0 50%); }
+.fx-tip { position: absolute; inset: 0; will-change: transform; }
+.fx-tip > i { position: absolute; left: 50%; top: calc(var(--fx-dial) * 0.013); width: calc(var(--fx-dial) * 0.052); height: calc(var(--fx-dial) * 0.052); margin: calc(var(--fx-dial) * -0.026) 0 0 calc(var(--fx-dial) * -0.026); border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px color-mix(in srgb, var(--fx) 60%, transparent), 0 0 22px 4px var(--fx); }
+.fx-wave { position: absolute; inset: 4%; border-radius: 50%; border: 2px solid var(--fx); pointer-events: none; opacity: 0; animation: fx-wave 1.25s var(--fx-ease) both; }
+@keyframes fx-wave { from { opacity: 0.75; transform: scale(0.98); } to { opacity: 0; transform: scale(1.5); } }
+
+.fx-center { position: absolute; inset: 12%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(var(--fx-dial) * 0.026); border-radius: 50%; }
+.fx-step { font-size: 13.5px; font-weight: 600; color: color-mix(in srgb, var(--fx) 62%, #fff); }
+.fx-time { display: flex; align-items: center; justify-content: center; border: 0; padding: 0; background: transparent; color: #fff; font-size: calc(var(--fx-dial) * 0.232); line-height: 1; font-weight: 600; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; touch-action: none; }
+.fx-time[data-long] { font-size: calc(var(--fx-dial) * 0.188); }
+.fx-time[data-drag] { cursor: ns-resize; }
+.fx-digit { position: relative; display: inline-block; width: 0.625em; height: 1.06em; line-height: 1.06em; text-align: center; }
+.fx-digit > span { position: absolute; inset: 0; }
+.fx-digit > .fx-in { animation: fx-in 0.46s var(--fx-ease) both; }
+.fx-digit > .fx-out { animation: fx-out 0.3s ease-in both; }
+@keyframes fx-in { from { opacity: 0; transform: translateY(0.42em); } to { opacity: 1; transform: none; } }
+@keyframes fx-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(-0.36em); } }
+.fx-colon { width: 0.28em; text-align: center; opacity: 0.5; transform: translateY(-0.06em); }
+.fx-time-input { width: 2.4em; border: 0; border-bottom: 2px solid var(--fx); border-radius: 0; background: transparent; outline: 0; text-align: center; color: #fff; font: inherit; letter-spacing: inherit; }
+.fx-status { display: inline-flex; align-items: center; gap: 8px; min-height: 22px; font-size: 14.5px; font-weight: 600; color: rgba(255, 255, 255, 0.68); }
+.fx-status > i { width: 7px; height: 7px; border-radius: 99px; background: rgba(255, 255, 255, 0.4); }
+.fx-dial[data-state="running"] .fx-status > i { background: var(--fx); animation: fx-dot 1.6s ease-in-out infinite alternate; }
+@keyframes fx-dot { from { opacity: 0.35; } to { opacity: 1; } }
+
+/* ── Routine strip ── */
+.fx-route { width: min(86vw, 380px); border: 0; padding: 6px 2px; background: transparent; color: rgba(255, 255, 255, 0.72); display: flex; flex-direction: column; gap: 9px; }
+.fx-route-bars { display: flex; gap: 4px; height: 7px; }
+.fx-route-bars > i { min-width: 5px; border-radius: 99px; background: rgba(255, 255, 255, 0.14); position: relative; overflow: hidden; }
+.fx-route-bars > i[data-done] { background: color-mix(in srgb, var(--step) 55%, #15151b); }
+.fx-route-bars > i[data-now] { background: var(--step); }
+.fx-route-text { display: flex; justify-content: center; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; }
+
+/* ── Controls ── */
+.fx-controls { position: relative; z-index: 20; flex: none; display: flex; align-items: flex-start; justify-content: center; gap: 34px; padding: 18px 24px calc(var(--sab, 0px) + 34px); animation: fx-rise 0.6s 0.1s var(--fx-ease) both; }
+@keyframes fx-rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+.fx-side { width: 78px; padding-top: 14px; border: 0; background: transparent; color: rgba(255, 255, 255, 0.72); display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
+.fx-side > i { width: 58px; height: 58px; border-radius: 99px; display: flex; align-items: center; justify-content: center; font-style: normal; color: #fff; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.1); transition: transform 0.22s var(--fx-ease), background-color 0.2s, border-color 0.2s; }
+.fx-side:active > i { transform: scale(0.9); background: rgba(255, 255, 255, 0.16); }
+.fx-side[data-on] { color: #fff; }
+.fx-side[data-on] > i { background: color-mix(in srgb, var(--fx) 34%, #15151b); border-color: color-mix(in srgb, var(--fx) 75%, #fff); }
+.fx-play { position: relative; flex: none; width: 92px; height: 92px; border-radius: 99px; border: 0; color: #fff; background: linear-gradient(180deg, color-mix(in srgb, var(--fx) 80%, #fff), var(--fx) 55%, color-mix(in srgb, var(--fx) 82%, #000)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 18px 44px -14px var(--fx); transition: transform 0.28s var(--fx-ease); }
+.fx-play:active { transform: scale(0.92); }
+.fx-play > span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; transition: opacity 0.22s ease, transform 0.42s var(--fx-ease); }
+.fx-play > span[data-off] { opacity: 0; transform: scale(0.5) rotate(-60deg); }
+
+/* ── Sheets of the session ── */
+.fx-tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.fx-track { min-height: 92px; padding: 14px; border-radius: 20px; border: 1.5px solid transparent; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; text-align: left; font-size: 15px; font-weight: 600; color: var(--cu-label-2); background: var(--cu-fill); transition: transform 0.2s var(--cu-ease), background-color 0.2s, border-color 0.2s, color 0.2s; }
+.fx-track:active { transform: scale(0.96); }
+.fx-track[data-on] { color: var(--cu-label); background: color-mix(in srgb, var(--cu-accent) 30%, #1d1d23); border-color: color-mix(in srgb, var(--cu-accent) 85%, #fff); }
+.fx-range { width: 100%; height: 32px; accent-color: var(--cu-accent); }
+.fx-insert { align-self: center; min-height: 34px; padding: 0 14px; border-radius: 99px; border: 1px dashed var(--cu-hairline); background: transparent; color: var(--cu-label-2); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px; }
+.fx-steps { display: flex; flex-direction: column; gap: 6px; }
+.fx-steps .cu-group { overflow: hidden; }
+
+/* ── Drifting motes ── */
+.fx-motes { position: absolute; inset: 0; overflow: hidden; pointer-events: none; contain: strict; transition: opacity 1.4s ease; }
+.fx-motes > i { position: absolute; top: 0; left: 0; border-radius: 50%; }
+
+@media (max-width: 350px) { .fx-chip { padding: 0 10px; font-size: 13px; } .fx-swap { padding: 0 10px; gap: 6px; } }
+@media (max-height: 640px) {
+  .fx-root { --fx-dial: min(70vw, 40dvh); }
+  .fx-top { padding-top: calc(var(--sat, 0px) + 12px); }
+  .fx-controls { padding-top: 8px; padding-bottom: 16px; }
+}
+html.lux-lite .fx-aura > i { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .fx-root, .fx-dial, .fx-controls, .fx-digit > .fx-in, .fx-aura > i, .fx-status > i { animation: none !important; }
+  .fx-digit > .fx-out, .fx-wave { display: none; }
+}
+
+/* ── History, form and look ── */
+.fx-period { display: flex; align-items: center; justify-content: space-between; }
+.fx-period > button { width: 44px; height: 44px; border: 0; border-radius: 99px; display: flex; align-items: center; justify-content: center; background: var(--cu-fill); color: var(--cu-label); }
+.fx-period > button:disabled { opacity: 0.3; }
+.fx-period > span { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 14px; color: var(--cu-label-2); }
+.fx-period b { font-size: 17px; font-weight: 700; color: var(--cu-label); }
+.fx-period b::first-letter { text-transform: uppercase; }
+.fx-empty { margin: 0; padding: 26px 16px; text-align: center; font-size: 15px; color: var(--cu-label-2); }
+.fx-wheels { position: relative; display: grid; grid-template-columns: 1fr auto 1fr auto; align-items: center; padding: 0 28px; }
+.fx-wheels::before { content: ""; position: absolute; left: 14px; right: 14px; top: 50%; height: 48px; margin-top: -24px; border-radius: 14px; background: var(--cu-fill); }
+.fx-wheels > * { position: relative; }
+.fx-wheels > span { font-size: 15px; font-weight: 600; color: var(--cu-label-2); }
+.fx-look { padding: 12px; }
+.fx-colors { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; margin-top: 12px; justify-items: center; }
+.fx-colors > * { position: relative; width: 36px; height: 36px; border-radius: 99px; border: 0; display: flex; align-items: center; justify-content: center; color: var(--cu-label); box-shadow: 0 0 0 2px transparent; transition: box-shadow 0.2s, transform 0.2s var(--cu-ease); }
+.fx-colors > *:active { transform: scale(0.9); }
+.fx-colors > [aria-pressed="true"], .fx-colors > [data-on] { box-shadow: 0 0 0 2px #1c1c22, 0 0 0 4px #fff; }
+.fx-colors > label { background: var(--cu-fill); }
+.fx-colors input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }

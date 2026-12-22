@@ -26,7 +26,7 @@ export function OnboardingLayout({ children, still = false }: OnboardingLayoutPr
   const particles3 = useMemo(() => generateParticles(1), []);
 
   return (
-    <div data-still={still} className="relative w-full h-full flex flex-col overflow-hidden bg-black text-white selection:bg-indigo-500/30">
+    <div data-still={still} className="relative w-full h-full flex flex-col overflow-hidden bg-black text-white">
       
       {/* Exact Cosmic Void Background matching the Register Zone */}
       <div 

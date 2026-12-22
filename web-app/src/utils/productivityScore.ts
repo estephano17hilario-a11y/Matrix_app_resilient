@@ -1,3 +1,4 @@
+import { historyHasDay, secondsOnDay } from './dayIndex';
 import { Quest, Habit, Project } from '../types';
 import { DailyLimits } from '../types/User';
 import { toLocalISOString, getHistoryDateKey, getCompletedCountThisPeriod } from './dateUtils';
@@ -77,7 +78,7 @@ export const hasStaleDailyState = (h: Habit, dayKey: string): boolean => {
 
 /** Whether a habit counts as completed on `dayKey`. */
 export function isHabitDoneOn(h: Habit, dayKey: string): boolean {
-  if ((h.history || []).some(d => getHistoryDateKey(d) === dayKey)) return true;
+  if (historyHasDay(h.history, dayKey)) return true;
   return !!h.completedToday && isFreshOn(h, dayKey);
 }
 
@@ -271,18 +272,7 @@ export function getDetailedScoreBreakdown(
       const pTarget = p.goalTarget || 0;
       if (pTarget > 0) {
         const share = pTarget / focusTargetMinutes;
-        let actualMin = 0;
-        if (p.sessions) {
-          const sessionsOnDay = p.sessions.filter(s => {
-            if (!s.date) return false;
-            try {
-              return toLocalISOString(new Date(s.date)) === dayStr;
-            } catch (e) {
-              return false;
-            }
-          });
-          actualMin = Math.round(sessionsOnDay.reduce((acc, s) => acc + (s.duration || 0), 0) / 60);
-        }
+        const actualMin = Math.round(secondsOnDay(p.sessions, dayStr) / 60);
         const comp = Math.min(actualMin / pTarget, 1.0);
         accumulatedFocusScore += share * comp * focusWeight;
       }

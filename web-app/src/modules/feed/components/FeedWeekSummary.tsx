@@ -89,7 +89,7 @@ export const FeedWeekSummary: React.FC<FeedWeekSummaryProps> = ({ entries, delay
   return (
     <motion.div
       className={`relative overflow-hidden rounded-2xl border ${cardStyle.bgClass}`}
-      style={{ willChange: 'transform, opacity', transform: 'translateZ(0)' }}
+      style={{ isolation: 'isolate' }}
       initial={{ opacity: 0, y: 18 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
@@ -107,8 +107,6 @@ export const FeedWeekSummary: React.FC<FeedWeekSummaryProps> = ({ entries, delay
         className="absolute top-0 right-0 w-36 h-36 rounded-full pointer-events-none" 
         style={{ 
           background: `radial-gradient(circle, ${scoreColor}0b 0%, transparent 70%)`,
-          transform: 'translateZ(0)',
-          backfaceVisibility: 'hidden'
         }}
       />
 

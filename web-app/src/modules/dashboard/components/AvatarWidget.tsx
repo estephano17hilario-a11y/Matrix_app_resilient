@@ -88,7 +88,7 @@ const MiniLiquidBar = ({  value,
                     initial={{ scaleX: 0 }}
                     animate={{ scaleX: percent / 100 }}
                     transition={{ type: "spring", stiffness: 100, damping: 20 }}
-                    style={{ originX: 0, willChange: 'transform' }}
+                    style={{ originX: 0 }}
                     className={`h-full absolute left-0 top-0 w-full rounded-full bg-gradient-to-r ${theme.gradient} ${theme.shadow}`}
                  />
             </div>

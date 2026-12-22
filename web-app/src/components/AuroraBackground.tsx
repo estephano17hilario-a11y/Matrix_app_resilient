@@ -88,8 +88,7 @@ const AuroraBackgroundComponent: React.FC<AuroraBackgroundProps> = ({ overrideCo
                          radial-gradient(at 100% 100%, ${primaryGlow} 0px, transparent 70%),
                          radial-gradient(at 0% 100%, ${secondaryGlow} 0px, transparent 70%)
                      `,
-                     opacity: vividMode ? 0.8 : 0.5,
-                     willChange: 'transform'
+                     opacity: vividMode ? 0.8 : 0.5
                  }}
              />
 
@@ -175,8 +174,7 @@ const AuroraBackgroundComponent: React.FC<AuroraBackgroundProps> = ({ overrideCo
             className="absolute top-[-10%] right-[-10%] w-[80vw] h-[80vw] rounded-full"
             style={{ 
                 background: `radial-gradient(circle, ${primaryGlow} 0%, transparent 70%)`,
-                opacity: vividMode ? 0.75 : 0.4,
-                backfaceVisibility: 'hidden'
+                opacity: vividMode ? 0.75 : 0.4
             }} 
           />
 
@@ -185,8 +183,7 @@ const AuroraBackgroundComponent: React.FC<AuroraBackgroundProps> = ({ overrideCo
             className="absolute bottom-[-10%] left-[-10%] w-[80vw] h-[80vw] rounded-full"
             style={{ 
                 background: `radial-gradient(circle, ${secondaryGlow} 0%, transparent 70%)`,
-                opacity: vividMode ? 0.65 : 0.3,
-                backfaceVisibility: 'hidden'
+                opacity: vividMode ? 0.65 : 0.3
             }}
           />
 
@@ -195,8 +192,7 @@ const AuroraBackgroundComponent: React.FC<AuroraBackgroundProps> = ({ overrideCo
             className="absolute top-[20%] left-[20%] w-[60vw] h-[60vw] rounded-full"
             style={{ 
                 background: `radial-gradient(circle, ${accentGlow} 0%, transparent 60%)`,
-                opacity: vividMode ? 0.45 : 0.18,
-                backfaceVisibility: 'hidden'
+                opacity: vividMode ? 0.45 : 0.18
             }}
           />
         </>

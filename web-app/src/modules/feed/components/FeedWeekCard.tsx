@@ -170,7 +170,7 @@ export const FeedWeekCard: React.FC<FeedWeekCardProps> = ({ entry, prevEntry, in
   return (
     <motion.div
       className="relative group"
-      style={{ willChange: 'transform, opacity', transform: 'translateZ(0)' }}
+      style={{ isolation: 'isolate' }}
       initial={{ opacity: 0, y: 20, scale: 0.97 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       transition={{ delay, duration: 0.55, ease: [0.16, 1, 0.3, 1] }}

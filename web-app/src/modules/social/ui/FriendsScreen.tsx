@@ -230,7 +230,7 @@ const FriendsTab: React.FC<{ onOpen: (f: FriendEntry) => void; onGo: (t: Tab) =>
   const myPos = board.findIndex(r => r.entry === null) + 1;
   const activeDuels = snap.duels.filter(d => d.status === 'ACTIVE').length;
   const activeStreaks = snap.streaks.filter(s => s.status === 'ACTIVE').length;
-  const codeChars = (snap.myCode ?? '········').split('');
+  const codeChars = String(snap.myCode ?? '········').split('');
 
   return (
     <>

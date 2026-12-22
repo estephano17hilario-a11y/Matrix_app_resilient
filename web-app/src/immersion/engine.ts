@@ -15,7 +15,8 @@ import { revealNow } from './reveal';
 // Rules this module follows so it holds 60fps on Android WebViews:
 //   • DOM layers only get `transform` / `opacity` (compositor-only properties)
 //   • the sky is one viewport-sized canvas, redrawn only while something moves
-//   • the rAF loop sleeps as soon as the camera settles (desktop keeps a slow
+//   • where the sky draws itself (worker), there is no frame loop at all: the far layer glides on the GPU
+//   • otherwise the rAF loop sleeps as soon as the camera settles (desktop keeps a slow
 //     30fps drift; phones get their life from the hand's own motion instead)
 //   • frame times are reported to the perf governor, which lowers quality if
 //     a device can't keep up
@@ -111,9 +112,84 @@ const drawStars = (now = performance.now()) => {
   });
 };
 
+// ── Gliding (phones) ─────────────────────────────────────────────────────────
+//
+// When the sky draws itself in its worker, all that is left here is the far layer swaying a few pixels.
+// Moved frame by frame it kept the main thread rebuilding the page's layers for almost two seconds after
+// every section change, and for as long as the phone trembled in the hand. It is told once where to go
+// instead, and the GPU takes it there with nobody else involved.
+
+const gliding = () => !!starfield?.drivesItself && !hoverCapable && immersionActive();
+
+const TRAVEL_GLIDE_MS = 900;
+const SWAY_GLIDE_MS = 480;
+const SWAY_EVERY_MS = 160; // the tilt and the scroll change all the time: a new course at most this often
+let travellingUntil = 0;
+let lastGlide = 0;
+let glideTimer = 0;
+
+const glideTo = (el: HTMLElement, transform: string, ms: number) => {
+  if (el.dataset.luxGlide === transform) return;
+  el.dataset.luxGlide = transform;
+  el.style.transition = `transform ${ms}ms cubic-bezier(0.22, 0.8, 0.3, 1)`;
+  el.style.transform = transform;
+};
+
+const stopGliding = (el: HTMLElement) => {
+  if (!el.dataset.luxGlide) return;
+  delete el.dataset.luxGlide;
+  el.style.transition = '';
+};
+
+const glide = () => {
+  window.clearTimeout(glideTimer);
+  glideTimer = 0;
+  if (!gliding()) return;
+  lastGlide = performance.now();
+  // If the physics loop has to take over, it starts from here.
+  cam.x = cam.target; cam.v = 0; tilt.x = tilt.tx; tilt.y = tilt.ty; scroll.y = scroll.ty;
+  const { w, h } = viewport;
+  const ms = Math.max(SWAY_GLIDE_MS, Math.round(travellingUntil - lastGlide));
+  const tx = -Math.sin(cam.x * 0.85) * w * 0.035 + tilt.x * w * 0.014;
+  const ty = Math.cos(cam.x * 0.6) * h * 0.018 + tilt.y * h * 0.012 - Math.min(scroll.y * 0.025, h * 0.035);
+  layers.forEach(layer => {
+    if (layer.kind === 'far') glideTo(layer.el, `translate3d(${Math.round(tx)}px, ${Math.round(ty)}px, 0)`, ms);
+  });
+  sheens.forEach(el => glideTo(el, `translate3d(${(-tilt.x * 14).toFixed(1)}%, ${(-tilt.y * 14).toFixed(1)}%, 0)`, ms));
+};
+
+const glideSoon = () => {
+  if (glideTimer) return;
+  glideTimer = window.setTimeout(glide, Math.max(0, lastGlide + SWAY_EVERY_MS - performance.now()));
+};
+
+// The governor still needs to know how this phone copes, but only for a while: these many frames each time
+// the app is opened or returned to.
+const SAMPLES = 600;
+const SAMPLE_MS = 700;
+let samplesLeft = SAMPLES;
+let sampleUntil = 0;
+let sampleRaf = 0;
+let lastSample = 0;
+const sample = (now: number) => {
+  sampleRaf = 0;
+  if (lastSample) { reportFrame(now - lastSample); samplesLeft--; }
+  lastSample = now;
+  if (now < sampleUntil && samplesLeft > 0 && !document.hidden) sampleRaf = requestAnimationFrame(sample);
+  else lastSample = 0;
+};
+const sampleFrames = () => {
+  if (samplesLeft <= 0) return;
+  sampleUntil = performance.now() + SAMPLE_MS;
+  if (!sampleRaf) sampleRaf = requestAnimationFrame(sample);
+};
+
 let frameParity = 0;
 
 const render = (now = performance.now()) => {
+  if (gliding()) { drawStars(now); glideSoon(); return; }
+  layers.forEach(layer => stopGliding(layer.el));
+  sheens.forEach(stopGliding);
   if (!immersionActive()) {
     layers.forEach(layer => { layer.el.style.transform = ''; });
     sheens.forEach(el => { el.style.transform = ''; });
@@ -200,6 +276,12 @@ const idle = (now: number) => {
 const wake = () => {
   if (document.hidden) return;
   pushSky(); // the sky starts moving now, without waiting for a main-thread frame
+  if (gliding()) {
+    if (raf) { cancelAnimationFrame(raf); raf = 0; lastFrame = 0; }
+    if (performance.now() < travellingUntil) glide(); else glideSoon();
+    sampleFrames();
+    return;
+  }
   if (raf) cancelAnimationFrame(raf); // an idle frame may be queued: switch to physics
   raf = requestAnimationFrame(step);
 };
@@ -291,7 +373,7 @@ export const startImmersion = () => {
     if (document.hidden) {
       if (raf) cancelAnimationFrame(raf);
       raf = 0; lastFrame = 0; lastDriftAt = 0;
-    }
+    } else samplesLeft = SAMPLES;
     syncWithPrefs();
     wake();
   });
@@ -388,6 +470,7 @@ export const setScene = (index: number) => {
   if (!Number.isFinite(index) || index === cam.target) return;
   cam.target = index;
   if (!immersionActive()) { cam.x = index; cam.v = 0; render(); return; }
+  travellingUntil = performance.now() + TRAVEL_GLIDE_MS;
   wake();
 };
 

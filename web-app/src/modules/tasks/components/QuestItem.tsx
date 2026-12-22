@@ -104,7 +104,7 @@ export const QuestItem = React.memo(({ quest, attribute, project, smartProject, 
     if (!deadlineInfo) return null;
     if (deadlineInfo.key === 'today') return t('dashboard.today');
     if (deadlineInfo.key === 'tomorrow') return t('tomorrow');
-    if (deadlineInfo.key === 'inDays') return t('common.inDays', { days: deadlineInfo.days });
+    if (deadlineInfo.key === 'inDays') return t('common.inDays', { count: deadlineInfo.days });
     if (deadlineInfo.key === 'overdue') return t('overdue');
     return deadlineInfo.text;
   };

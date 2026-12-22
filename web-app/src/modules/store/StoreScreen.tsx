@@ -1,3 +1,4 @@
+import { SlidePill } from '@/components/ui/SlidePill';
 import React, { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
@@ -489,9 +490,9 @@ const StoreContent = ({ gold, badHabits, attributes, viceLedger, onBuyVice, onSp
                 className="relative flex flex-1 flex-col items-center justify-center gap-0.5 rounded-xl py-2 text-[10.5px] font-bold"
               >
                 {on && (
-                  <motion.span layoutId="store-tab" className="absolute inset-0 rounded-xl bg-amber-400/15 border border-amber-400/30" transition={{ type: 'spring', stiffness: 420, damping: 34 }}>
+                  <SlidePill group="store-tab" className="absolute inset-0 rounded-xl bg-amber-400/15 border border-amber-400/30">
                     <span className="absolute inset-x-4 -bottom-px h-px bg-gradient-to-r from-transparent via-amber-300 to-transparent" />
-                  </motion.span>
+                  </SlidePill>
                 )}
                 <Icon size={16} className={clsx('relative', on ? 'text-amber-300' : 'text-white/40')} />
                 <span className={clsx('relative', on ? 'text-white' : 'text-white/45')}>{label}</span>

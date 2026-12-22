@@ -13,6 +13,9 @@
     --view-inactive-blur: 0px;
     --toast-blur: 8px;
 
+    /* What `transition: all` should mean: everything but `visibility` (see tailwind.config.js). */
+    --lux-all: color, background-color, background-position, background-size, border-color, border-width, border-radius, outline-color, text-decoration-color, fill, stroke, stroke-dasharray, stroke-dashoffset, opacity, box-shadow, text-shadow, transform, translate, scale, rotate, filter, backdrop-filter, clip-path, width, height, min-width, min-height, max-width, max-height, padding, margin, gap, top, right, bottom, left, flex-grow, flex-basis, grid-template-rows, grid-template-columns, font-size, letter-spacing, line-height;
+
     -webkit-tap-highlight-color: transparent;
     -webkit-touch-callout: none;
     user-select: none;
@@ -23,6 +26,9 @@
     /* Prevent horizontal scroll */
     overflow-x: hidden;
   }
+
+  /* Only on what can be selected: on the app root it cost one extra style per element on screen. */
+  input::selection, textarea::selection, [contenteditable]::selection { background: rgb(6 182 212 / 0.3); }
 
   /* HARDWARE ACCELERATION UTILITIES */
   .gpu-accelerated {
@@ -247,9 +253,8 @@
   position: relative; 
   isolation: isolate; 
   overflow: hidden; 
-  will-change: transform; 
   box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); 
-  transform: translateZ(0); 
+  transform: translate(0); 
 } 
 
 .aura-container::before { 
@@ -297,10 +302,11 @@
   overflow: hidden; 
   background: #1a1a1a; 
   z-index: 10; 
-  transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); 
+  transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transition-property: var(--lux-all);
   box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); 
   border: 1px solid rgba(255,255,255,0.1); 
-  transform: translateZ(0); 
+  transform: translate(0); 
 } 
 .btn-orb-glow::before { 
   content: ''; 
@@ -998,6 +1004,15 @@ body, button, input, textarea {
   position: relative;
   z-index: 5;
 }
+
+/* The tiny loops repeated on every row of a list (14px flames, the wave of a half-done habit). Each one
+   is a GPU layer, and splits the row around it into more: on low-end phones that halved the frames
+   while scrolling, so there they are drawn still. */
+html.lux-lite .lux-row-loop { animation: none !important; will-change: auto !important; }
+
+/* Holds a small ambient animation (ping, halo, bob). The clip tells the browser how far the
+   animation can reach: without it, everything painted after it becomes its own GPU layer. */
+.lux-fx-clip { overflow: hidden; contain: layout paint style; pointer-events: none; }
 
 /* Compositor-only replacements for JS (framer-motion) infinite loops, see perf notes 2026-11-27. */
 .lux-bar-shimmer { animation: lux-bar-shimmer 5s linear infinite; will-change: transform; }

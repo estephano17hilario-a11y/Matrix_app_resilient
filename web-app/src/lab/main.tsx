@@ -1,3 +1,4 @@
+import '../immersion/quietAnimations';
 // DEV-ONLY design lab. Renders the real app tree with a mocked session so the
 // UI can be reviewed without signing in. Every request to a non-local host is
 // answered locally, so nothing reaches Supabase or any other backend.
@@ -51,6 +52,8 @@ const boot = async () => {
   await import('@/i18n');
   // Handle for poking the immersion engine from the devtools console.
   (window as any).__lux = await import('@/immersion/engine');
+  (window as any).__back = (await import('@/hooks/useModalBack')).runModalBack;
+  (window as any).__monitor = (await import('@/modules/monitor/monitorStore')).monitor;
   (window as any).__luxLife = { ...(await import('@/immersion/lifeStore')), ...(await import('@/immersion/lifeState')) };
 
   await PersistenceService.initialize();
@@ -205,6 +208,68 @@ const boot = async () => {
       const only = /collection_name=eq\.(\w+)/.exec(u)?.[1];
       return only ? rows.filter(r => r.collection_name === only) : rows;
     };
+  }
+
+  // ?heavy → a long-time user's account (a year of history), for performance work: a small seed hides
+  // the cost of everything that grows with the data.
+  if (new URLSearchParams(location.search).has('heavy')) {
+    let seed = 11;
+    const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+    const { TRAITS_LIST } = await import('@/modules/dashboard/constants');
+    const traits = ['DISCIPLINA', 'RESILIENCIA', 'FISICO', 'MENTAL', 'SOCIAL'];
+    const DAY = 86400000;
+    const words = 'plan foco lectura proyecto idea reunión hábito informe salud viaje lista resumen capítulo entreno cliente'.split(' ');
+    const text = (n: number) => Array.from({ length: n }, () => words[Math.floor(rnd() * words.length)]).join(' ');
+    PersistenceService.saveCollection(LAB_UID, 'habits', Array.from({ length: 24 }, (_, i) => {
+      const history = Array.from({ length: 365 }, (_, b) => b).filter(b => b < 5 + i || rnd() > 0.3).map(sDay);
+      const done = i % 3 === 0;
+      return {
+        id: `h${i}`, title: `${text(2)} ${i}`, streak: 5 + i, completedToday: done, attribute: traits[i % 5], totalCompletions: history.length,
+        frequency: 'DAILY', type: i % 5 === 4 ? 'QUANTITY' : 'BOOLEAN', targetValue: i % 5 === 4 ? 8 : undefined, currentValue: 3, unit: 'vasos',
+        estimatedTime: 20, impact: 2, createdAt: Date.now() - 365 * DAY, reminderTime: `${String(6 + (i % 16)).padStart(2, '0')}:30`,
+        superHabit: ['gym', 'estudiar', 'meditacion', undefined, undefined, undefined][i % 6], lastUpdatedDate: sDay(0),
+        history: done ? history : history.filter(d => d !== sDay(0)),
+      };
+    }));
+    PersistenceService.saveCollection(LAB_UID, 'badHabits', Array.from({ length: 8 }, (_, i) => ({
+      id: `b${i}`, title: `vicio ${text(1)} ${i}`, attribute: traits[i % 5], difficulty: 'B', createdAt: Date.now() - 200 * DAY, streak: i * 3, goldPenalty: 50, hpPenalty: 10, balance: 100,
+      history: Array.from({ length: 200 }, (_, b) => b).filter(() => rnd() > 0.9).map(sDay), relapses: [],
+    })));
+    PersistenceService.saveCollection(LAB_UID, 'quests', Array.from({ length: 400 }, (_, i) => {
+      const done = i >= 40;
+      return {
+        id: `q${i}`, title: `${text(4)} ${i}`, difficulty: 'SABC'[i % 4], completed: done, completedAt: done ? Date.now() - Math.floor(rnd() * 300) * DAY : undefined,
+        attribute: traits[i % 5], deadline: sDay(done ? Math.floor(rnd() * 300) : (i % 6) - 3), createdAt: Date.now() - 300 * DAY, estimatedTime: 45,
+        subtasks: i % 3 ? [] : Array.from({ length: 4 }, (_, k) => ({ id: `q${i}-${k}`, title: text(3), completed: k < 2 })),
+      };
+    }));
+    PersistenceService.saveCollection(LAB_UID, 'projects', Array.from({ length: 10 }, (_, i) => {
+      const sessions = Array.from({ length: 200 }, (_, k) => ({ id: `s${i}-${k}`, type: 'POMO', duration: 1500 + Math.floor(rnd() * 3000), date: `${sDay(k + (i % 3))}T${String(8 + (i % 12)).padStart(2, '0')}:00:00` }));
+      return {
+        id: `p${i}`, title: `${text(2)} ${i}`, description: '', attribute: traits[i % 5], color: ['#8b5cf6', '#06b6d4', '#f59e0b', '#ef4444', '#10b981'][i % 5], goalTarget: 600, goalFrequency: 'WEEKLY',
+        uiFrequency: 'WEEKLY', uiTarget: 10, uiUnit: 'HOURS', pomoDuration: 25, breakDuration: 5, impact: 3, totalTime: sessions.reduce((a, x) => a + x.duration, 0), createdAt: Date.now() - 220 * DAY, sessions,
+      };
+    }));
+    PersistenceService.saveCollection(LAB_UID, 'notes', Array.from({ length: 150 }, (_, i) => ({
+      id: `n${i}`, title: `${text(3)} ${i}`, blocks: Array.from({ length: 12 }, (_, k) => ({ id: `n${i}-${k}`, type: 'text', content: text(18) })),
+      updatedAt: new Date(Date.now() - i * DAY).toISOString(), createdAt: Date.now() - i * DAY, theme: ['blue', 'purple', undefined][i % 3],
+    })));
+    PersistenceService.saveCollection(LAB_UID, 'journal', Array.from({ length: 200 }, (_, i) => ({
+      id: `j${i}`, date: sDay(i + 1), mood: ['good', 'rad', 'meh', 'good'][i % 4], tags: [], blocks: [{ id: `jb${i}`, type: 'text', content: text(40) }],
+    })));
+    PersistenceService.saveCollection(LAB_UID, 'attributes', traits.map((id, i) => {
+      const tr = TRAITS_LIST.find(x => x.id === id)!;
+      return { id, label: tr.label, color: tr.color, level: 9 + i, xp: 30, maxXp: 200, subTraits: [], history: Array.from({ length: 300 }, (_, k) => ({ date: sDay(300 - k), xp: k % 200, level: 1 + Math.floor(k / 30) })) };
+    }));
+    const rows = ['habits', 'badHabits', 'quests', 'projects', 'notes', 'journal', 'attributes'].flatMap(c =>
+      (PersistenceService.getCollection<any>(LAB_UID, c) || []).map((item: any) => ({ id: `${LAB_UID}_${c}_${item.id}`, collection_name: c, data: item })));
+    (window as any).__labFetch = (url: string) => {
+      const u = decodeURIComponent(url.replace(/\+/g, ' '));
+      if (!u.includes('user_collections') || !u.includes('data') || /id=gt\./.test(u)) return undefined;
+      const only = /collection_name=eq\.(\w+)/.exec(u)?.[1];
+      return only ? rows.filter(r => r.collection_name === only) : rows;
+    };
+    localStorage.setItem(`lux_monitor_seen_${LAB_UID}`, 'true');
   }
 
   const profile: any = {

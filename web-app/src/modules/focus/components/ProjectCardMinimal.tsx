@@ -6,16 +6,19 @@ import { ChevronRight, Play, Flame } from 'lucide-react';
 import { addDays, format } from 'date-fns';
 import { es } from 'date-fns/locale';
 import { getDynamicDailyTarget } from '../../../utils/projectUtils';
+import { secondsOnDay } from '../../../utils/dayIndex';
 import { useTranslation } from 'react-i18next';
 
 interface ProjectCardMinimalProps {
     project: Project;
     attribute?: Attribute;
-    onClick?: () => void;
-    onStartFocus?: () => void;
+    /** Today (yyyy-MM-dd): the card shows today's progress, so a new day must redraw it. */
+    dayKey: string;
+    onOpen?: (projectId: string) => void;
+    onStartFocus?: (projectId: string) => void;
 }
 
-export const ProjectCardMinimal: React.FC<ProjectCardMinimalProps> = ({ project, attribute, onClick, onStartFocus }) => {
+export const ProjectCardMinimal: React.FC<ProjectCardMinimalProps> = React.memo(({ project, attribute, dayKey, onOpen, onStartFocus }) => {
     const { t, i18n } = useTranslation();
     const themeColor = project.color || attribute?.color || '#f43f5e';
 
@@ -33,24 +36,10 @@ export const ProjectCardMinimal: React.FC<ProjectCardMinimalProps> = ({ project,
     const effectiveFrequency = project.uiFrequency || project.goalFrequency;
 
     if (effectiveFrequency === 'DAILY') {
-        const todayStr = new Date().toDateString();
-        const todaySeconds = (project.sessions || [])
-            .filter(s => new Date(s.date).toDateString() === todayStr)
-            .reduce((acc, s) => {
-                const duration = Number.isFinite(s.duration) ? Math.max(0, s.duration) : 0;
-                return acc + duration;
-            }, 0);
-        currentMinutesForProgress = Math.floor(todaySeconds / 60);
+        currentMinutesForProgress = Math.floor(secondsOnDay(project.sessions, dayKey) / 60);
     } else if (effectiveFrequency === 'WEEKLY' || effectiveFrequency === 'MONTHLY') {
         goalMinutes = getDynamicDailyTarget(project);
-        const todayStr = new Date().toDateString();
-        const todaySeconds = (project.sessions || [])
-            .filter(s => new Date(s.date).toDateString() === todayStr)
-            .reduce((acc, s) => {
-                const duration = Number.isFinite(s.duration) ? Math.max(0, s.duration) : 0;
-                return acc + duration;
-            }, 0);
-        currentMinutesForProgress = Math.floor(todaySeconds / 60);
+        currentMinutesForProgress = Math.floor(secondsOnDay(project.sessions, dayKey) / 60);
     }
 
     currentMinutesForProgress = Math.max(0, currentMinutesForProgress);
@@ -123,10 +112,10 @@ export const ProjectCardMinimal: React.FC<ProjectCardMinimalProps> = ({ project,
     return (
         <motion.div
             onClick={(e) => {
-                if (onClick) {
+                if (onOpen) {
                     e.preventDefault();
                     e.stopPropagation();
-                    onClick();
+                    onOpen(project.id);
                 }
             }}
             whileTap={{ scale: 0.98 }}
@@ -144,7 +133,7 @@ export const ProjectCardMinimal: React.FC<ProjectCardMinimalProps> = ({ project,
                 onClick={(e) => {
                     e.preventDefault();
                     e.stopPropagation();
-                    if (onStartFocus && !isArchived) onStartFocus();
+                    if (onStartFocus && !isArchived) onStartFocus(project.id);
                 }}
                 disabled={!!isArchived}
                 className={cn(
@@ -294,4 +283,4 @@ export const ProjectCardMinimal: React.FC<ProjectCardMinimalProps> = ({ project,
             </div>
         </motion.div>
     );
-};
+});

@@ -1,3 +1,4 @@
+import { SlidePill } from '@/components/ui/SlidePill';
 import React, { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useLux } from '@/context/LuxContext';
@@ -27,11 +28,9 @@ const CategoryTab = ({
  >
  {/* Active Background Pill */}
  {isActive && (
- <motion.div
- layoutId="activeTab"
- className="absolute inset-0 bg-white/20 border border-white/20 rounded-full"
- transition={{ type: "spring", stiffness: 450, damping: 25 }}
- />
+ <SlidePill
+ group="activeTab"
+ className="absolute inset-0 bg-white/20 border border-white/20 rounded-full" />
  )}
  <span className="relative z-10 flex items-center gap-2">
  {label}

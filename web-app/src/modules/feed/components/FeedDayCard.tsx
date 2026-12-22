@@ -37,7 +37,7 @@ const formatFocusTime = (minutes: number) => {
   return m > 0 ? `${h}h ${m}m` : `${h}h`;
 };
 
-export const FeedDayCard: React.FC<FeedDayCardProps> = ({ entry, prevEntry, index, isToday = false, user, onSaveEntry }) => {
+export const FeedDayCard: React.FC<FeedDayCardProps> = React.memo(({ entry, prevEntry, index, isToday = false, user, onSaveEntry }) => {
   const { t, i18n } = useTranslation();
   const isSpanish = i18n.language === 'es';
   const { dayName, day, month } = formatDate(entry.date, isSpanish);
@@ -138,7 +138,7 @@ export const FeedDayCard: React.FC<FeedDayCardProps> = ({ entry, prevEntry, inde
   return (
     <motion.div
       className="relative group"
-      style={{ willChange: 'transform, opacity', transform: 'translateZ(0)' }}
+      style={{ isolation: 'isolate' }}
       initial={{ opacity: 0, y: 20, scale: 0.97 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       transition={{ 
@@ -178,7 +178,7 @@ export const FeedDayCard: React.FC<FeedDayCardProps> = ({ entry, prevEntry, inde
         {isToday && (
           <div 
             className="absolute -top-16 -right-16 w-36 h-36 rounded-full pointer-events-none" 
-            style={{ background: 'radial-gradient(circle, rgba(99,102,241,0.1) 0%, transparent 70%)', transform: 'translateZ(0)', backfaceVisibility: 'hidden' }}
+            style={{ background: 'radial-gradient(circle, rgba(99,102,241,0.1) 0%, transparent 70%)' }}
           />
         )}
 
@@ -410,4 +410,4 @@ export const FeedDayCard: React.FC<FeedDayCardProps> = ({ entry, prevEntry, inde
       </div>
     </motion.div>
   );
-};
+});

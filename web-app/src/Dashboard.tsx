@@ -1,4 +1,5 @@
 import { useState, useEffect, useLayoutEffect, useRef, Suspense, useCallback, useMemo, startTransition } from 'react';
+import { runModalBack } from './hooks/useModalBack';
 import { createPortal } from 'react-dom';
 import { App } from '@capacitor/app';
 import { Capacitor } from '@capacitor/core';
@@ -55,6 +56,7 @@ import { monitor, SEEN_KEY } from './modules/monitor/monitorStore';
 import { cn } from './utils/cn';
 import { pulseWorld, runSceneTransition, setScene, setSceneAccent, setWorldScroll } from './immersion/engine';
 import { revealNow } from './immersion/reveal';
+import { startRestHidden } from './immersion/restHidden';
 import { onPress } from './immersion/press';
 import { preloadable } from './utils/preloadable';
 import { locateBus } from './utils/locateBus';
@@ -105,6 +107,7 @@ const ON_DEMAND = [HabitVisualView, FocusView, NotesView, AchievementsScreen, St
 
 // Started when this module is evaluated (script start), in parallel with persistence and
 // auth, instead of after the Dashboard's first render. The boot splash waits for these.
+startRestHidden();
 ON_DEMAND.forEach(c => { registerWarmup(() => c.preload()); });
 // The Routine section is the only one not mounted from the start: it mounts behind the splash.
 const routineMounted = deferredWarmup();
@@ -656,7 +659,8 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
 
  // --- NAVIGATION HISTORY STACK ---
  // Tracks the history of views to support "Back to Previous Page" functionality
- const [viewHistory, setViewHistory] = useState<string[]>(['TASKS']);
+ // A ref: nothing on screen shows it, and as state it redrew the whole dashboard after every tap.
+ const viewHistory = useRef<string[]>(['TASKS']);
  const isBackNavigating = useRef(false);
 
  useEffect(() => {
@@ -668,17 +672,9 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  return;
  }
 
- setViewHistory(prev => {
- // Prevent duplicate entries if the view didn't actually change
- if (prev[prev.length - 1] === currentView) return prev;
- 
- // Limit history size to 20 to prevent memory leaks
- const newHistory = [...prev, currentView];
- if (newHistory.length > 20) {
- return newHistory.slice(newHistory.length - 20);
- }
- return newHistory;
- });
+ const past = viewHistory.current;
+ // No duplicates if the view didn't actually change; the last 20 are plenty.
+ if (past[past.length - 1] !== currentView) viewHistory.current = [...past, currentView].slice(-20);
  }, [currentView]);
 
  const isOverlayActive = activeModal || validationHabit || isDockOpen;
@@ -1054,7 +1050,17 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  // --- HABIT ACTIONS & CONFIRMATION ---
  const [habitActionsHabit, setHabitActionsHabit] = useState<Habit | null>(null);
  const [badHabitActionsHabit, setBadHabitActionsHabit] = useState<BadHabit | null>(null);
- const isBackgroundHidden = !!validationHabit || !!habitActionsHabit || !!badHabitActionsHabit || isSettingsOpen || isWizardOpen || isProgressOpen || isPomodoroActive || currentView === 'STREAK';
+ // Only a screen that covers everything (a session, "Ver progreso") takes the app off the screen, once it is
+// fully over it, and gives it back before it goes. It used to vanish on the tap, for small menus too: a black
+// flash on opening, and the whole section and its header built again on closing.
+const isCovered = isPomodoroActive || isProgressOpen;
+const [coverArrived, setCoverArrived] = useState(false);
+useEffect(() => {
+ if (!isCovered) { setCoverArrived(false); return; }
+ const id = window.setTimeout(() => setCoverArrived(true), 420);
+ return () => window.clearTimeout(id);
+}, [isCovered]);
+const isBackgroundHidden = (isCovered && coverArrived) || currentView === 'STREAK';
  const [confirmationModal, setConfirmationModal] = useState<{
  isOpen: boolean;
  title: string;
@@ -1228,6 +1234,14 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
     setActiveModal('PROJECT');
   }, []);
 
+  const openProgress = useCallback(() => setIsProgressOpen(true), []);
+
+  const openJournalAt = useCallback((dateStr: string) => {
+    setCurrentView('NOTES');
+    setNoteViewMode('JOURNAL');
+    setTimeout(() => window.dispatchEvent(new CustomEvent('open_journal_date', { detail: { dateStr } })), 200);
+  }, []);
+
   const handleAutoStartConsumed = useCallback(() => {
     setFocusAutoStartProjectId(null);
   }, []);
@@ -1282,6 +1296,14 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  window.dispatchEvent(new CustomEvent('quest-created'));
  window.dispatchEvent(new CustomEvent('lux:created', { detail: { kind: 'task' } }));
  }, [handleQuestConfirm]);
+
+ const handleQuestBatchSave = useCallback((list: Partial<Quest>[]) => {
+  logicRef.current.handleQuestBatchConfirm(list);
+  setEditingQuest(null);
+  setSmartTaskProps(null);
+  window.dispatchEvent(new CustomEvent('quest-created'));
+  window.dispatchEvent(new CustomEvent('lux:created', { detail: { kind: 'task' } }));
+ }, []);
 
  const handleDeleteSmartProject = useCallback(async (projectId?: string) => {
  const targetId = projectId || smartProject?.id;
@@ -1553,13 +1575,16 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  // (the scene transition already carries the motion); sub-mode switches
  // inside a section keep the smooth scroll.
  const scrollContainerRef = useRef<HTMLDivElement>(null);
- useEffect(() => {
+ // Where the content is scrolled to, kept from its scroll events. Asking the element (scrollTop,
+ // scrollTo) makes the browser lay the arriving section out on the spot, on the tap.
+ const scrolledTo = useRef(0);
+ const scrollToStart = useCallback(() => {
+ if (scrolledTo.current === 0) return;
+ scrolledTo.current = 0;
+ // Instant: the scene transition carries the motion.
  scrollContainerRef.current?.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
- }, [currentView]);
- useEffect(() => {
- // Instant: the sub-section transition carries the motion.
- scrollContainerRef.current?.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
- }, [taskViewMode]);
+ }, []);
+ useEffect(scrollToStart, [currentView, taskViewMode, scrollToStart]);
 
  // Depth: the interface recedes while a modal or the expanded dock is in front.
  useDepthRecede(scrollContainerRef, !!activeModal);
@@ -1568,7 +1593,7 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  useEffect(() => {
  const el = scrollContainerRef.current;
  if (!el) return;
- const onScroll = () => setWorldScroll(el.scrollTop);
+ const onScroll = () => { scrolledTo.current = el.scrollTop; setWorldScroll(el.scrollTop); };
  el.addEventListener('scroll', onScroll, { passive: true });
  return () => el.removeEventListener('scroll', onScroll);
  }, []);
@@ -1658,7 +1683,6 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
      isFullScreenFocus,
      forceFocusOpen,
      isPomodoroActive,
-     viewHistory,
      currentView,
      setIsProgressOpen,
      setActiveModal,
@@ -1676,7 +1700,6 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
      setIsDockOpen,
      setIsFullScreenFocus,
      handleExitFocusSession,
-     setViewHistory,
      setCurrentView
    };
  });
@@ -1698,6 +1721,8 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
        return;
      }
      if (state.activeModal) {
+       // A creator goes back one block first; it only closes from its first one.
+       if (runModalBack()) return;
        state.setActiveModal(null);
        return;
      }
@@ -1775,17 +1800,16 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
      }
 
      // 4. Navigation (Smart History)
-     if (state.viewHistory.length > 1) {
+     if (viewHistory.current.length > 1) {
        // If we have history, pop the current view and go to the previous one
-       const newHistory = [...state.viewHistory];
+       const newHistory = [...viewHistory.current];
        newHistory.pop(); // Remove current view
        const previousView = newHistory[newHistory.length - 1];
 
        // Set flag so we don't re-add this back navigation to history
        isBackNavigating.current = true;
        
-       // Update History State immediately for sync
-       state.setViewHistory(newHistory);
+       viewHistory.current = newHistory;
        
        // Navigate (camera travels back)
        runSceneTransition(() => state.setCurrentView(previousView), -1, 'travel');
@@ -1820,7 +1844,7 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  }, []);
 
  return (
- <div className="fixed inset-0 w-full h-full text-slate-200 selection:bg-cyan-500/30 overflow-hidden">
+ <div className="fixed inset-0 w-full h-full text-slate-200 overflow-hidden">
  <GlobalStyles />
  
  <Suspense fallback={null}>
@@ -1943,8 +1967,8 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  />
 
   {/* PERSISTENT HUD - OUTSIDE MAIN TO PREVENT RE-LAYOUT JUMPS */}
-  {!isBackgroundHidden && !isFocusMode && !isFullScreenFocus && !isNotesStatsOpen && !isProjectDetailOpen && (
-  <>
+  {!isFocusMode && !isFullScreenFocus && !isNotesStatsOpen && !isProjectDetailOpen && (
+  <div className="contents" style={{ visibility: isBackgroundHidden ? 'hidden' : 'visible' }}>
  <div data-lux-hud className="lux-depth-layer relative z-[300] w-full bg-transparent pt-safe flex justify-center">
  <div className={`${APP_MAX_WIDTH} px-4 sm:px-6`}>
  <StatsHeader 
@@ -1983,7 +2007,9 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
 
 
  {/* 💎 STATUS HUD - THE MIRROR (GLOBAL POSITION) */}
- {showProfile && currentView === 'TASKS' && taskViewMode !== 'STRATEGY' && (
+ {/* Kept mounted like the sections: rebuilding the avatar and the radar cost a long task on every visit. */}
+ {showProfile && (
+ <ViewContainer isActive={currentView === 'TASKS' && taskViewMode !== 'STRATEGY'} variant="plain">
  <div className="w-full flex justify-center">
  <div className={cn(
  "lux-depth-layer px-4 sm:px-6 mt-1 mb-1 w-full",
@@ -1997,12 +2023,13 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  onAddSubTrait={addSubTrait}
  onUpdateSubTrait={updateSubTrait}
  onDeleteSubTrait={deleteSubTrait}
- onOpenProgress={() => setIsProgressOpen(true)}
+ onOpenProgress={openProgress}
  />
  </div>
  </div>
+ </ViewContainer>
  )}
- </>
+ </div>
  )}
 
  
@@ -2205,7 +2232,6 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  onAutoStartConsumed={handleAutoStartConsumed}
  openArchived={focusOpenArchived}
  onToggleFullScreen={setIsFullScreenFocus}
- isActive={currentView === 'FOCUS'}
  onExitSession={handleExitFocusSession}
  onSelectProject={handleFocusProject}
  onStartFocus={handleStartPomodoro}
@@ -2257,7 +2283,7 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
   <ViewContainer isActive={currentView === 'STORE'} id="STORE" className={cn("h-full pt-0 px-4 sm:px-6 mx-auto w-full", APP_MAX_WIDTH)}>
  <Suspense fallback={<SuspenseFallback />}>
  <StoreScreen
-  onNavigate={(view) => setCurrentView(view)}
+  onNavigate={setCurrentView}
   gold={player.gold}
   badHabits={badHabits}
   attributes={attributes}
@@ -2293,14 +2319,10 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  onEditQuest={handleEditQuest}
  onAddQuest={handleAddQuest}
  onAddHabit={handleAddHabit}
- onFocusProject={(projectId) => handleFocusProject(projectId)}
+ onFocusProject={handleFocusProject}
  onScheduleHabit={handleHabitConfirm}
  onScheduleQuest={handleQuestConfirm}
- onOpenJournal={(dateStr) => {
-  setCurrentView('NOTES');
-  setNoteViewMode('JOURNAL');
-  setTimeout(() => window.dispatchEvent(new CustomEvent('open_journal_date', { detail: { dateStr } })), 200);
- }}
+ onOpenJournal={openJournalAt}
  />
  </Suspense>
  </ViewContainer>
@@ -2414,6 +2436,7 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
     projects={projects} 
     smartProjects={smartProjects}
     onConfirm={handleQuestSave}
+    onConfirmBatch={handleQuestBatchSave}
     lockedAttributeId={smartTaskProps?.lockedAttributeId}
     lockedDate={smartTaskProps?.lockedDate}
     lockedSmartProjectId={smartTaskProps?.lockedSmartProjectId}
@@ -2666,7 +2689,7 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  {/* STREAK ROADMAP OVERLAY - Root Level */}
  <AnimatePresence>
  {currentView === 'STREAK' && (
- <Suspense fallback={<div className="fixed inset-0 z-[500] bg-black" />}>
+ <Suspense fallback={null}>
  <StreakRoadmapView
  habits={habits}
  onClose={() => setCurrentView('HABITS')}
@@ -2678,7 +2701,7 @@ export default function Dashboard({ isAppLoading = false }: { isAppLoading?: boo
  {/* POMODORO OVERLAY - Root Level */}
  <AnimatePresence>
  {isPomodoroActive && (
- <Suspense fallback={<div className="fixed inset-0 z-[500] bg-black" />}>
+ <Suspense fallback={null}>
  <PomodoroView 
  projects={projects}
  attributes={attributes}

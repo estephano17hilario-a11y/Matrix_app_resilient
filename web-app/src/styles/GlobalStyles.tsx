@@ -23,14 +23,15 @@ export const GlobalStyles = React.memo(() => (
     
     .accordion-grid { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.6s var(--spring-easing); will-change: grid-template-rows; contain: content; }
     .accordion-grid.open { grid-template-rows: 1fr; }
-    .accordion-inner { overflow: hidden; transform: translateZ(0); }
+    .accordion-inner { overflow: hidden; transform: translate(0); }
 
     .glass-panel {
       background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(0,0,0,0.25)), rgba(17, 17, 17, 0.7); 
       border: 1px solid rgba(255, 255, 255, 0.15);
       box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.15), 0 20px 50px -12px rgba(79, 70, 229, 0.15);
-      transform: translateZ(0);
-      will-change: transform;
+      /* translate(0), not translateZ(0) + will-change: the same stacking context without a GPU
+         layer per panel (dozens of them per section; weak GPUs answered with black areas). */
+      transform: translate(0);
       border-radius: 1rem;
     }
 
@@ -40,6 +41,7 @@ export const GlobalStyles = React.memo(() => (
         border: none;
         box-shadow: 0 0 20px rgba(255,255,255,0.1);
         transition: all 0.4s var(--spring-easing);
+        transition-property: var(--lux-all);
     }
     .apple-btn:active { transform: scale(0.96); opacity: 0.8; }
     
@@ -48,6 +50,7 @@ export const GlobalStyles = React.memo(() => (
         border: 1px solid rgba(255,255,255,0.08);
         border-radius: 18px;
         transition: all 0.3s ease;
+        transition-property: var(--lux-all);
     }
     .apple-input:focus-within {
         background: rgba(34, 34, 34, 0.8);
@@ -60,6 +63,7 @@ export const GlobalStyles = React.memo(() => (
         background: rgba(26, 26, 26, 0.7);
         border: 1px solid rgba(255,255,255,0.05);
         transition: all 0.4s var(--spring-easing);
+        transition-property: var(--lux-all);
     }
     .trait-card.selected {
         background: rgba(255,255,255,0.1);
@@ -82,9 +86,8 @@ export const GlobalStyles = React.memo(() => (
     
     .aura-container {
       position: relative; isolation: isolate; overflow: hidden;
-      will-change: transform, opacity;
       box-shadow: 0 12px 30px -10px rgba(0,0,0,0.45);
-      transform: translateZ(0);
+      transform: translate(0);
     }
     .aura-container::before {
       content: ''; position: absolute; inset: 0;
@@ -116,9 +119,10 @@ export const GlobalStyles = React.memo(() => (
       position: relative; overflow: hidden;
       background: #1a1a1a; z-index: 10;
       transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transition-property: var(--lux-all);
       box-shadow: 0 10px 30px -5px rgba(0,0,0,0.5);
       border: 1px solid rgba(255,255,255,0.1);
-      transform: translateZ(0);
+      transform: translate(0);
     }
     .btn-orb-active {
         background: rgba(0,0,0,0.2) !important;

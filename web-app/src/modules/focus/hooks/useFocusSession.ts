@@ -102,6 +102,10 @@ export const useFocusSession = (project: Project, onComplete?: (duration: number
         return [];
     }, []);
 
+    // Listeners registered once must see the routine as it is now, not as it was when the screen opened.
+    const projectRef = useRef(project);
+    projectRef.current = project;
+
     const [routineSteps, setRoutineSteps] = useState<any[]>(() => resolveActiveRoutineSteps(project));
     const [currentStepIdx, setCurrentStepIdx] = useState<number>(0);
 
@@ -425,7 +429,7 @@ export const useFocusSession = (project: Project, onComplete?: (duration: number
                                     setTimeLeft(remaining);
                                 } else {
                                     // Segment or routine expired in background
-                                    const steps = resolveActiveRoutineSteps(project);
+                                    const steps = resolveActiveRoutineSteps(projectRef.current);
                                     if (steps.length === 0) {
                                         setTimeLeft(0);
                                         setIsActive(false);
@@ -750,14 +754,16 @@ export const useFocusSession = (project: Project, onComplete?: (duration: number
 
     // Listen to custom window routine updates to refresh steps dynamically
     useEffect(() => {
-        const handleRoutineUpdate = () => {
-            console.log("🔄 Reloading routine steps dynamically...");
-            const steps = resolveActiveRoutineSteps(project);
+        const handleRoutineUpdate = (e: Event) => {
+            // The editor sends the project it just saved: this render's one is still the previous.
+            const latest: Project = (e as CustomEvent).detail?.project ?? projectRef.current;
+            const steps = resolveActiveRoutineSteps(latest);
             setRoutineSteps(steps);
+            setCurrentStepIdx(i => (isActive ? Math.min(i, Math.max(0, steps.length - 1)) : 0));
             
             // If session is NOT running, sync initial duration to the first step
             if (!isActive && !isPaused) {
-                const initial = steps.length > 0 ? steps[0].duration * 60 : project.pomoDuration * 60;
+                const initial = steps.length > 0 ? steps[0].duration * 60 : latest.pomoDuration * 60;
                 setTimeLeft(initial);
                 setTotalDuration(initial);
             }

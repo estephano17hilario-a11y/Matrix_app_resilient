@@ -27,20 +27,22 @@ const priceOf = (t: ThemeConfig) => (DEFAULT_UNLOCKED_THEMES.includes(t.id) ? 0 
 const ThemePreview = ({ theme, size = 'md' }: { theme: ThemeConfig; size?: 'md' | 'lg' }) => {
   const c = theme.colors;
   const lg = size === 'lg';
+  // Only the big preview is alive: a shelf of 27 small ones moving and blurring made the tab stutter.
+  const float = lg ? 'sk-float ' : '';
   return (
     <div className="relative h-full w-full overflow-hidden" style={{ background: theme.bgStyle || `rgb(${c.bgDepth})` }}>
       {!theme.isSolid && (
         <>
-          <div className="sk-float absolute -left-[15%] -top-[20%] h-[75%] w-[75%] rounded-full"
+          <div className={`${float}absolute -left-[15%] -top-[20%] h-[75%] w-[75%] rounded-full`}
             style={{ background: `radial-gradient(circle, rgb(${c.primaryGlow} / 0.75), transparent 65%)` }} />
-          <div className="sk-float absolute -right-[20%] bottom-[-25%] h-[80%] w-[80%] rounded-full"
+          <div className={`${float}absolute -right-[20%] bottom-[-25%] h-[80%] w-[80%] rounded-full`}
             style={{ animationDelay: '1.5s', background: `radial-gradient(circle, rgb(${c.secondaryGlow} / 0.6), transparent 65%)` }} />
         </>
       )}
       {theme.isSolid && <div className="absolute inset-0 opacity-60" style={{ background: theme.gradient }} />}
       {/* glass card mock */}
       <div className={`absolute inset-x-[10%] ${lg ? 'top-[16%] p-3.5' : 'top-[18%] p-2'} rounded-2xl border`}
-        style={{ background: `rgb(${c.glassTint} / 0.10)`, borderColor: `rgb(${c.glassTint} / 0.18)`, backdropFilter: 'blur(6px)' }}>
+        style={{ background: `rgb(${c.glassTint} / 0.10)`, borderColor: `rgb(${c.glassTint} / 0.18)`, backdropFilter: lg ? 'blur(6px)' : undefined }}>
         <div className="flex items-center gap-1.5">
           <span className={`${lg ? 'h-7 w-7' : 'h-4 w-4'} rounded-full`} style={{ background: theme.gradient }} />
           <span className={`${lg ? 'h-2' : 'h-1'} flex-1 rounded-full`} style={{ background: `rgb(${c.textPrimary} / 0.55)` }} />

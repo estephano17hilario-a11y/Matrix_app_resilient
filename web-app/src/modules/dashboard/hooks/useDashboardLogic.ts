@@ -5669,6 +5669,38 @@ export const useDashboardLogic = () => {
         setActiveModal(null);
     }, [user, quests]);
 
+    /** Saves a whole batch of new tasks at once: one state update, one local write, then each row. */
+    const handleQuestBatchConfirm = useCallback((list: Partial<Quest>[]) => {
+        if (!list.length) return;
+        // One id per task: they are all created within the same millisecond.
+        const base = Date.now();
+        const created = list.map((data, i) => ({
+            completed: false, subtasks: [], difficulty: 'C', xpReward: 10, gold: 5, title: '',
+            ...data,
+            id: `${base + i}`,
+        }) as unknown as Quest);
+
+        questsHydratedRef.current = true;
+        setQuests(prev => {
+            const next = [...prev, ...created];
+            if (user?.id) PersistenceService.saveCollection(user.id, 'quests', next);
+            return next;
+        });
+
+        for (const quest of created) {
+            try {
+                const due = quest.deadline ? getQuestDueDate(quest) : null;
+                if (due) notificationService.scheduleTaskReminder(quest.id, quest.title, due, quest.color || undefined);
+            } catch (e) {
+                console.warn('Failed to schedule a task reminder:', e);
+            }
+            if (user?.id) {
+                persistenceService.quests.save(user.id, quest).catch(err => console.error('Failed to save quest asynchronously:', err));
+            }
+        }
+        setActiveModal(null);
+    }, [user]);
+
     const handleDeleteQuest = useCallback(async (questId: string) => {
         if (!user) return;
 
@@ -7071,6 +7103,7 @@ export const useDashboardLogic = () => {
         handleHabitClick,
         validateHabitProgress,
         handleQuestConfirm,
+        handleQuestBatchConfirm,
         handleDeleteQuest,
         handleHabitConfirm,
         handleHabitUpdate,

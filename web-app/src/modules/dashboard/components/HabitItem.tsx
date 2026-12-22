@@ -208,8 +208,9 @@ export const HabitItem = React.memo(({ habit, attribute, onComplete, onClick, on
 
   const timeDisplay = React.useMemo(() => getTimeDisplay(), [habit.reminderTime, habit.nextInstanceTime, habit.isDivided, habit.type, currentDate]);
 
-  // Removed containIntrinsicSize to fix dynamic height issues
-  const wrapperStyle: React.CSSProperties = { contentVisibility: 'auto' };
+  // Rows far from the screen are skipped, flames included. 48px is the usual height of the content;
+  // the real one is remembered once shown, so the list never jumps.
+  const wrapperStyle: React.CSSProperties = { contentVisibility: 'auto', containIntrinsicSize: 'auto 48px' };
 
   const handleWrapperClick = () => {
     if (onClick) {

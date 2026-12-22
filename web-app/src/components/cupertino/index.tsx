@@ -1,3 +1,5 @@
+import { SlidePill } from '@/components/ui/SlidePill';
+import { useModalBack } from '../../hooks/useModalBack';
 import React, { useEffect, useId, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { AnimatePresence, motion, useDragControls, useReducedMotion } from 'framer-motion';
@@ -88,6 +90,11 @@ export const CupertinoSheet: React.FC<CupertinoSheetProps> = ({
     const isDesktop = useIsDesktop();
     const reduce = useReducedMotion();
     const controls = useDragControls();
+    useModalBack(isOpen, () => {
+        if (closeDisabled) return true;
+        if (subpanel) subpanel.onBack(); else onClose();
+        return true;
+    });
     const pointerStartedOnBackdrop = useRef(false);
     const titleId = useId();
     const { visible, closing } = useSheetPresence(isOpen);
@@ -205,6 +212,12 @@ export interface WizardStep {
     /** Short human reason shown above the button while the block is incomplete */
     missing?: string;
     content: React.ReactNode;
+    /** The block advances by itself (tap a card): no button underneath. */
+    noCta?: boolean;
+    /** Overrides the button text of this block. */
+    ctaLabel?: React.ReactNode;
+    /** Small text action under the button; like the button, it needs the block to be complete. */
+    secondary?: { label: string; onClick: () => void };
 }
 
 export interface WizardSheetProps {
@@ -229,6 +242,12 @@ export interface WizardSheetProps {
     doneLabel?: string;
     stepOf?: (i: number, n: number) => string;
     zIndex?: number;
+    /** Overrides "one block back" (default: the previous step, or close on the first). */
+    onBack?: () => void;
+    /** Progress bars, when they do not match the steps (a batch: one bar per task). */
+    bars?: { count: number; index: number };
+    /** Where we are in the whole flow: decides the slide direction. Defaults to the step index. */
+    position?: number;
     /** Which creator this is ('task' | 'habit' | 'project'): lets El Monitor follow the wizard step by step. */
     tourKind?: string;
 }
@@ -236,24 +255,50 @@ export interface WizardSheetProps {
 export const WizardSheet: React.FC<WizardSheetProps> = ({
     isOpen, onClose, accent, steps, index, onIndex, onFinish, finishLabel, finishing, glyph, name, lastExtra, subpanel, overlays,
     nextLabel = 'Siguiente', backLabel = 'Atrás', doneLabel = 'Listo', stepOf = (i, n) => `Paso ${i + 1} de ${n}`, zIndex = 99999, tourKind,
+    onBack, bars, position,
 }) => {
     const { visible, closing } = useSheetPresence(isOpen);
     useBodyLock(isOpen);
-    const prevIndex = useRef(index);
-    const dir = index >= prevIndex.current ? 'fwd' : 'back';
-    useEffect(() => { prevIndex.current = index; }, [index]);
+    const place = position ?? index;
+    const prevPlace = useRef(place);
+    const dir = place >= prevPlace.current ? 'fwd' : 'back';
+    useEffect(() => { prevPlace.current = place; }, [place]);
+    const bodyRef = useRef<HTMLDivElement>(null);
+    const goBack = onBack ?? (index > 0 ? () => onIndex(index - 1) : null);
+
+    // Android's back button walks the blocks backwards before it closes the creator.
+    const stepBack = () => {
+        if (finishing) return true;
+        if (subpanel) { subpanel.onBack(); return true; }
+        if (goBack) { goBack(); return true; }
+        return false;
+    };
+    useModalBack(isOpen, stepBack);
+    const backRef = useRef(stepBack);
+    backRef.current = stepBack;
+
+    /** The button was tapped with something still missing: point at it instead of ignoring the tap. */
+    const pointAtMissing = () => {
+        const need = bodyRef.current?.querySelector<HTMLElement>('[data-need="1"]') ?? bodyRef.current;
+        if (!need) return;
+        need.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        need.animate?.(
+            [0, -7, 6, -4, 3, 0].map(x => ({ transform: `translateX(${x}px)` })),
+            { duration: 360, easing: 'ease-out' },
+        );
+        need.querySelector<HTMLInputElement>('input:not([type="checkbox"])')?.focus({ preventScroll: true });
+    };
 
     useEffect(() => {
         if (!isOpen) return;
         const onKey = (e: KeyboardEvent) => {
             if (e.key !== 'Escape') return;
             if (subpanel) subpanel.onBack();
-            else if (index > 0) onIndex(index - 1);
-            else onClose();
+            else if (!backRef.current()) onClose();
         };
         window.addEventListener('keydown', onKey);
         return () => window.removeEventListener('keydown', onKey);
-    }, [isOpen, subpanel, index, onIndex, onClose]);
+    }, [isOpen, subpanel, onClose]);
 
     if (typeof document === 'undefined' || !document.body || !visible) return null;
 
@@ -278,45 +323,54 @@ export const WizardSheet: React.FC<WizardSheetProps> = ({
                 <button
                     type="button"
                     className="cu-icon-btn"
-                    onClick={() => (index > 0 ? onIndex(index - 1) : onClose())}
+                    onClick={() => (goBack ? goBack() : onClose())}
                     disabled={finishing}
-                    aria-label={index > 0 ? backLabel : 'Cerrar'}
+                    aria-label={goBack ? backLabel : 'Cerrar'}
                 >
-                    {index > 0 ? <ChevronLeft size={20} strokeWidth={2.4} /> : <X size={18} strokeWidth={2.4} />}
+                    {goBack ? <ChevronLeft size={20} strokeWidth={2.4} /> : <X size={18} strokeWidth={2.4} />}
                 </button>
-                <div className="cu-wiz-bars" role="progressbar" aria-valuemin={1} aria-valuemax={steps.length} aria-valuenow={index + 1}>
-                    {steps.map((s, i) => (
-                        <i key={s.key} className={cn(i < index && 'cu-done', i === index && 'cu-on')} />
+                <div className="cu-wiz-bars" role="progressbar" aria-valuemin={1} aria-valuemax={bars?.count ?? steps.length} aria-valuenow={(bars?.index ?? index) + 1}>
+                    {Array.from({ length: bars?.count ?? steps.length }, (_, i) => (
+                        <i key={i} className={cn(i < (bars?.index ?? index) && 'cu-done', i === (bars?.index ?? index) && 'cu-on')} />
                     ))}
                 </div>
-                <button type="button" className="cu-icon-btn" onClick={onClose} disabled={finishing} aria-label="Cerrar" style={{ visibility: index > 0 ? 'visible' : 'hidden' }}>
+                <button type="button" className="cu-icon-btn" onClick={onClose} disabled={finishing} aria-label="Cerrar" style={{ visibility: goBack ? 'visible' : 'hidden' }}>
                     <X size={18} strokeWidth={2.4} />
                 </button>
             </div>
 
-            <div className="cu-wiz-hero" key={`hero-${index}`} data-dir={dir} data-tour="wiz-hero">
+            <div className="cu-wiz-hero" key={`hero-${place}-${step.key}`} data-dir={dir} data-tour="wiz-hero">
                 <div className="cu-wiz-glyph">{glyph}</div>
-                {name && index > 0 ? <span className="cu-wiz-chip">{name}</span> : null}
-                <p className="cu-wiz-step">{stepOf(index, steps.length)}</p>
+                {name && place > 0 ? <span className="cu-wiz-chip">{name}</span> : null}
+                {stepOf(index, steps.length) ? <p className="cu-wiz-step">{stepOf(index, steps.length)}</p> : null}
                 <h2 className="cu-wiz-title">{step.title}</h2>
                 <p className="cu-wiz-hint">{step.hint}</p>
             </div>
 
             <div className={cn('cu-wiz-panel', subpanel && 'cu-has-sub')}>
-                <div className="cu-wiz-body" key={`body-${index}`} data-dir={dir} data-tour="wiz-body">{step.content}</div>
+                <div ref={bodyRef} className="cu-wiz-body" key={`body-${place}-${step.key}`} data-dir={dir} data-tour="wiz-body">{step.content}</div>
 
                 <div className="cu-wiz-foot">
                     {isLast && lastExtra ? lastExtra : null}
-                    {!step.valid && step.missing ? <p className="cu-hint" style={{ margin: 0 }}>{step.missing}</p> : null}
-                    <button
-                        type="button"
-                        className="cu-cta"
-                        data-tour="wiz-cta"
-                        disabled={!canAdvance}
-                        onClick={() => { if (isLast) onFinish(); else onIndex(index + 1); }}
-                    >
-                        {finishing ? <Loader2 size={20} className="animate-spin" /> : (isLast ? finishLabel : <>{nextLabel} <ChevronRight size={20} strokeWidth={2.6} /></>)}
-                    </button>
+                    {!step.valid && step.missing ? <p className="cu-hint cu-hint-need" role="status">{step.missing}</p> : null}
+                    {step.noCta ? null : (
+                        <button
+                            type="button"
+                            className="cu-cta"
+                            data-tour="wiz-cta"
+                            disabled={finishing}
+                            data-blocked={canAdvance ? undefined : ''}
+                            aria-disabled={!canAdvance}
+                            onClick={() => { if (!canAdvance) pointAtMissing(); else if (isLast) onFinish(); else onIndex(index + 1); }}
+                        >
+                            {finishing ? <Loader2 size={20} className="animate-spin" /> : (step.ctaLabel ?? (isLast ? finishLabel : <>{nextLabel} <ChevronRight size={20} strokeWidth={2.6} /></>))}
+                        </button>
+                    )}
+                    {step.secondary ? (
+                        <button type="button" className="cu-textbtn" disabled={finishing} onClick={() => { if (canAdvance) step.secondary?.onClick(); else pointAtMissing(); }}>
+                            {step.secondary.label}
+                        </button>
+                    ) : null}
                 </div>
 
                 {subpanel && (
@@ -336,6 +390,69 @@ export const WizardSheet: React.FC<WizardSheetProps> = ({
     );
 };
 
+/* ── Field: a labelled control that says whether it still needs an answer ── */
+
+/** `required` + `missing` lights the box up and tags it "Falta"; answered shows a tick; optional says so. */
+export const Field: React.FC<{
+    label: React.ReactNode; required?: boolean; missing?: boolean; optional?: boolean; children: React.ReactNode;
+    missingLabel?: string; optionalLabel?: string; 'data-tour'?: string;
+}> = ({ label, required, missing, optional, children, missingLabel = 'Falta', optionalLabel = 'Opcional', ...rest }) => (
+    <div className="cu-field-wrap" data-need={required && missing ? '1' : undefined} {...rest}>
+        <p className="cu-field-label cu-field-head">
+            <span>{label}</span>
+            {optional ? <em>{optionalLabel}</em> : null}
+            {required ? (missing
+                ? <em className="cu-need-tag">{missingLabel}</em>
+                : <em className="cu-ok-tag"><Check size={12} strokeWidth={3.2} /></em>) : null}
+        </p>
+        <div className="cu-need-box">{children}</div>
+    </div>
+);
+
+/** Lights up whatever it wraps while `when` is true (a required control still waiting for an answer). */
+export const Need: React.FC<{ when: boolean; children: React.ReactNode }> = ({ when, children }) => (
+    <div className="cu-field-wrap" data-need={when ? '1' : undefined}><div className="cu-need-box">{children}</div></div>
+);
+
+/** Big cards for a short set of answers: the chosen one is filled and ticked, impossible to miss. */
+export function ChoiceCards<T extends string>({ options, value, onChange, cols, 'data-tour': tour }: {
+    options: { value: T; label: React.ReactNode; sub?: React.ReactNode; icon?: React.ReactNode; color?: string }[];
+    value: T | null; onChange: (v: T) => void; cols?: number; 'data-tour'?: string;
+}) {
+    return (
+        <div className="cu-choices" role="radiogroup" data-tour={tour} style={{ ['--cols' as any]: cols ?? options.length }}>
+            {options.map((o) => (
+                <button
+                    key={o.value}
+                    type="button"
+                    role="radio"
+                    aria-checked={o.value === value}
+                    className={cn('cu-choice', o.value === value && 'cu-on')}
+                    style={o.color ? ({ ['--choice' as any]: o.color }) : undefined}
+                    onClick={() => onChange(o.value)}
+                >
+                    {o.icon ? <span className="cu-choice-ico">{o.icon}</span> : null}
+                    <span className="cu-choice-label">{o.label}</span>
+                    {o.sub ? <span className="cu-choice-sub">{o.sub}</span> : null}
+                    <span className="cu-choice-tick"><Check size={11} strokeWidth={3.6} /></span>
+                </button>
+            ))}
+        </div>
+    );
+}
+
+/** Small optional extra: a dashed pill while empty, filled with its value (and a ×) once set. */
+export const OptionalPill: React.FC<{ icon: React.ReactNode; label: string; value?: string; onClick: () => void; onClear: () => void; clearLabel?: string }> = ({
+    icon, label, value, onClick, onClear, clearLabel = 'Quitar',
+}) => (
+    <span className={cn('cu-opt', value && 'cu-on')}>
+        <button type="button" className="cu-opt-main" onClick={onClick} aria-label={value ? `${label}: ${value}` : label}>
+            {icon}<span>{value || label}</span>
+        </button>
+        {value ? <button type="button" className="cu-opt-x" onClick={onClear} aria-label={clearLabel}><X size={13} strokeWidth={2.8} /></button> : null}
+    </span>
+);
+
 /* ── Tiles (compact one-page layout) ─────────────────────────────────────── */
 
 export const Tiles: React.FC<{ cols?: 1 | 2 | 3 | 4; children: React.ReactNode }> = ({ cols = 3, children }) => (
@@ -345,7 +462,9 @@ export const Tiles: React.FC<{ cols?: 1 | 2 | 3 | 4; children: React.ReactNode }
 export const Tile: React.FC<{
     icon: React.ReactNode; color?: string; label: React.ReactNode; value?: React.ReactNode; onClick?: () => void;
     span?: 2 | 3; active?: boolean; children?: React.ReactNode; disabled?: boolean; 'data-tour'?: string;
-}> = ({ icon, color, label, value, onClick, span, active, children, disabled, ...rest }) => {
+    /** Required and still empty: the tile lights up. */
+    missing?: boolean;
+}> = ({ icon, color, label, value, onClick, span, active, children, disabled, missing, ...rest }) => {
     const inner = (
         <>
             <span className="cu-tile-top">
@@ -356,9 +475,10 @@ export const Tile: React.FC<{
         </>
     );
     const cls = cn('cu-tile', span === 2 && 'cu-span-2', span === 3 && 'cu-span-3', active && 'cu-active');
+    const need = missing ? '1' : undefined;
     return onClick
-        ? <button type="button" className={cls} onClick={onClick} disabled={disabled} {...rest}>{inner}</button>
-        : <div className={cls} {...rest}>{inner}</div>;
+        ? <button type="button" className={cls} onClick={onClick} disabled={disabled} data-need={need} {...rest}>{inner}</button>
+        : <div className={cls} data-need={need} {...rest}>{inner}</div>;
 };
 
 /** Level bars used as a tile body (tap the tile to cycle) */
@@ -540,7 +660,7 @@ export function Segmented<T extends string | number>({ options, value, onChange,
                         className={cn('cu-seg-btn', on && 'cu-on')}
                         onClick={() => onChange(o.value)}
                     >
-                        {on && <motion.span layoutId={`cu-seg-${id}`} className="cu-seg-thumb" transition={{ type: 'spring', stiffness: 520, damping: 40 }} />}
+                        {on && <SlidePill group={`cu-seg-${id}`} className="cu-seg-thumb" />}
                         {o.icon}
                         <span>{o.label}</span>
                     </button>
@@ -711,8 +831,10 @@ export const traitLabelOf = (attr: any, t: TFn): string => {
 export const TraitGrid: React.FC<{
     attributes: any[]; value: string; onPick: (id: string) => void; registry?: Record<string, any> | null;
     fallbackIcon: React.ElementType; t: TFn;
-}> = ({ attributes, value, onPick, registry, fallbackIcon, t }) => (
-    <div className="cu-trait-grid">
+    /** Icon beside the name, for a grid that shares the screen with other fields. */
+    compact?: boolean;
+}> = ({ attributes, value, onPick, registry, fallbackIcon, t, compact }) => (
+    <div className={cn('cu-trait-grid', compact && 'cu-compact')}>
         {(Array.isArray(attributes) ? attributes : []).filter(Boolean).map((attr) => {
             const Icon = resolveTraitIcon(attr, registry, fallbackIcon);
             const on = value === attr.id;
@@ -725,7 +847,7 @@ export const TraitGrid: React.FC<{
                     onClick={() => onPick(attr.id)}
                     aria-pressed={on}
                 >
-                    <span className="cu-trait-ico"><Icon size={20} style={{ color: attr.color }} /></span>
+                    <span className="cu-trait-ico"><Icon size={compact ? 16 : 20} style={{ color: attr.color }} /></span>
                     <span className="cu-trait-name">{traitLabelOf(attr, t)}</span>
                 </button>
             );

@@ -4,6 +4,7 @@
 // Animations stay on transform/opacity and honour prefers-reduced-motion.
 // ─────────────────────────────────────────────────────────────────────────────
 
+import { SlidePill } from '@/components/ui/SlidePill';
 import React, { memo, useEffect, useId, useState } from 'react';
 import { motion, useDragControls, useIsPresent, useReducedMotion } from 'framer-motion';
 import { ArrowLeft, X } from 'lucide-react';
@@ -54,7 +55,6 @@ export interface DockTab<T extends string> { id: T; label: string; icon: React.R
 
 /** Floating, thumb-reachable icon dock with a sliding highlight. */
 export function ArenaDock<T extends string>({ tabs, value, onChange, layoutId }: { tabs: DockTab<T>[]; value: T; onChange: (t: T) => void; layoutId: string }) {
-  const reduce = useReducedMotion();
   return (
     <nav className="absolute inset-x-0 bottom-0 z-20 px-3 pb-[calc(env(safe-area-inset-bottom)+10px)] pt-6" style={{ background: 'linear-gradient(to top, rgb(var(--p-bg)) 45%, rgb(var(--p-bg) / 0))' }}>
       <div className="arena-dock mx-auto max-w-[560px] flex gap-1" role="tablist">
@@ -67,11 +67,9 @@ export function ArenaDock<T extends string>({ tabs, value, onChange, layoutId }:
               style={{ color: on ? 'rgb(var(--p-text))' : 'rgb(var(--p-text-3))' }}
             >
               {on && (
-                <motion.span
-                  layoutId={layoutId} className="absolute inset-0 rounded-[20px]"
-                  style={{ background: 'linear-gradient(180deg, rgb(var(--rank) / 0.26), rgb(var(--rank) / 0.08))', boxShadow: 'inset 0 0 0 1px rgb(var(--rank) / 0.35)' }}
-                  transition={reduce ? { duration: 0 } : MOTION.pop}
-                />
+                <SlidePill
+                  group={layoutId} className="absolute inset-0 rounded-[20px]"
+                  style={{ background: 'linear-gradient(180deg, rgb(var(--rank) / 0.26), rgb(var(--rank) / 0.08))', boxShadow: 'inset 0 0 0 1px rgb(var(--rank) / 0.35)' }} />
               )}
               <span className="relative" style={{ color: on ? 'rgb(var(--rank))' : undefined }}>{x.icon}</span>
               <span className="relative text-[10.5px] font-bold leading-none">{x.label}</span>

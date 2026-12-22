@@ -63,9 +63,13 @@ export const TourLightbulb: React.FC<TourLightbulbProps> = ({ tourId, className 
       {!seen && (
         <>
           <style>{BULB_CSS}</style>
-          <span aria-hidden className="bulb-halo absolute inset-0 rounded-full border-2 border-amber-300/80" style={{ pointerEvents: 'none' }} />
-          <span aria-hidden className="bulb-halo absolute inset-0 rounded-full border border-amber-200/60" style={{ pointerEvents: 'none', animationDelay: '0.55s' }} />
-          <span aria-hidden className="bulb-core absolute inset-[3px] rounded-full bg-amber-300/40" style={{ pointerEvents: 'none' }} />
+          {/* Clipped to the reach of the halo (2.1x). Without a clip the browser can't tell how far an
+              animated element travels, so it gives every element painted after it a GPU layer of its own. */}
+          <span aria-hidden className="lux-fx-clip absolute -inset-5" style={{ pointerEvents: 'none' }}>
+            <span className="bulb-halo absolute inset-5 rounded-full border-2 border-amber-300/80" />
+            <span className="bulb-halo absolute inset-5 rounded-full border border-amber-200/60" style={{ animationDelay: '0.55s' }} />
+            <span className="bulb-core absolute inset-[23px] rounded-full bg-amber-300/40" />
+          </span>
         </>
       )}
       {seen ? (

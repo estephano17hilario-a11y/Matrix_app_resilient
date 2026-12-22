@@ -77,12 +77,12 @@ export const StreakFlame = React.memo(({ streak, size = 20, lit = true, animate 
   const height = Math.round((size * 72) / 64);
   const gid = (s: string) => `${uid}${s}`;
 
-  return (
+  const svg = (
     <svg
       viewBox="0 -4 64 76"
       width={size}
       height={height}
-      className={[className, moving && lite ? 'sf-root-flick' : ''].filter(Boolean).join(' ') || undefined}
+      className={moving && lite ? 'sf-root-flick lux-row-loop' : className}
       aria-label={`Racha ${tier.name}`}
       role="img"
       style={{
@@ -173,6 +173,14 @@ export const StreakFlame = React.memo(({ streak, size = 20, lit = true, animate 
         })}
       </g>
     </svg>
+  );
+  if (!(moving && lite)) return svg;
+  // The breathing is clipped to the reach of its glow (same box as before: padding = -margin). Without a
+  // clip, whatever is painted after an animated element in the row gets a GPU layer of its own.
+  return (
+    <span className={className} style={{ display: 'inline-flex', flexShrink: 0, padding: 8, margin: -8, overflow: 'hidden', pointerEvents: 'none' }}>
+      {svg}
+    </span>
   );
 });
 StreakFlame.displayName = 'StreakFlame';

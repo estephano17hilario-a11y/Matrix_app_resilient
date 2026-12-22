@@ -64,6 +64,14 @@
   inset: 0;
 }
 
+/* The floor light changes with every section. Without a layer of its own the one fading in had nothing
+   painted when it started, so Chrome ran the whole 1.2s on the main thread. It only covers what it lights:
+   the layer is a third of the screen. */
+.lux-light--floor {
+  top: 70%;
+  will-change: opacity;
+}
+
 /* Urgency: an ember glow breathing slowly from below. Half-screen tall so
    the always-animating layer stays small. */
 .lux-ember {

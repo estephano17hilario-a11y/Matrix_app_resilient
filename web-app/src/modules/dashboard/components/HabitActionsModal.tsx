@@ -36,7 +36,7 @@ export const HabitActionsModal: React.FC<HabitActionsModalProps> = ({
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 onClick={onClose}
-                className="absolute inset-0 bg-black/30"
+                className="absolute inset-0 bg-black/65"
             />
 
             <motion.div

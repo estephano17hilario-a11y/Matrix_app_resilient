@@ -636,3 +636,99 @@ button.cu-tile:active { transform: scale(0.96); background: var(--cu-fill-2); }
 .cu-bigfield .cu-input { font-size: 19px; font-weight: 600; }
 .cu-wiz-body .cu-tiles { --cols: 2; }
 .cu-wiz-body .cu-tile { min-height: 78px; }
+
+/* ── Required / optional guidance (creators) ─────────────────────────────── */
+.cu-root { --cu-need: #ffb340; }
+.cu-cta[data-blocked] { background: var(--cu-fill-2); color: var(--cu-label-2); box-shadow: none; }
+.cu-hint-need { margin: 0; color: var(--cu-need); font-weight: 600; }
+.cu-textbtn { align-self: center; min-height: 40px; padding: 0 14px; border: 0; background: transparent; color: var(--cu-label-2); font-size: 14.5px; font-weight: 600; text-decoration: underline; text-decoration-color: var(--cu-label-3); text-underline-offset: 4px; }
+.cu-textbtn:active { color: var(--cu-label); }
+
+.cu-field-head { display: flex; align-items: center; gap: 8px; min-height: 18px; }
+.cu-field-head em { font-style: normal; font-size: 11.5px; font-weight: 600; line-height: 16px; color: var(--cu-label-3); }
+.cu-field-head .cu-need-tag { padding: 0 8px; border-radius: 99px; color: #1b1200; background: var(--cu-need); }
+.cu-field-head .cu-ok-tag { width: 16px; height: 16px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; color: #06240f; background: var(--cu-green); animation: cu-tick 0.3s var(--cu-ease) both; }
+@keyframes cu-tick { from { transform: scale(0.3); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* The ring is a fixed layer and only its opacity breathes, so it never repaints the form. */
+.cu-need-box { position: relative; border-radius: 20px; }
+button.cu-tile[data-need] .cu-tile-value { color: var(--cu-need); }
+.cu-tile[data-need]::after { content: ""; position: absolute; inset: -1.5px; border-radius: 19px; pointer-events: none; border: 1.5px solid var(--cu-need); box-shadow: 0 0 16px -4px var(--cu-need); animation: cu-need-breathe 1.5s ease-in-out infinite alternate; }
+.cu-field-wrap[data-need] > .cu-need-box::after {
+  content: ""; position: absolute; inset: -5px; border-radius: 22px; pointer-events: none;
+  border: 1.5px solid var(--cu-need); box-shadow: 0 0 18px -4px var(--cu-need), inset 0 0 18px -10px var(--cu-need);
+  animation: cu-need-breathe 1.5s ease-in-out infinite alternate;
+}
+@keyframes cu-need-breathe { from { opacity: 0.4; } to { opacity: 1; } }
+
+/* Answer cards */
+.cu-choices { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 8px; }
+.cu-choice {
+  --choice: var(--cu-accent);
+  position: relative; min-height: 62px; padding: 9px 6px; border-radius: 18px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  text-align: center; min-width: 0; color: var(--cu-label-2); background: var(--cu-fill); border: 1.5px solid transparent;
+  transition: transform 0.2s var(--cu-ease), background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.cu-choice:active { transform: scale(0.95); }
+.cu-choice-ico { display: flex; color: var(--choice); }
+.cu-choice-label { max-width: 100%; font-size: 14.5px; line-height: 18px; font-weight: 600; letter-spacing: -0.01em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cu-choice-sub { max-width: 100%; font-size: 12px; line-height: 15px; color: var(--cu-label-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cu-choice.cu-on { color: var(--cu-label); background: color-mix(in srgb, var(--choice) 30%, #1d1d23); border-color: color-mix(in srgb, var(--choice) 85%, #fff); }
+.cu-choice.cu-on .cu-choice-sub { color: rgba(255, 255, 255, 0.82); }
+.cu-choice.cu-on .cu-choice-ico { color: #fff; }
+.cu-choice-tick { position: absolute; top: -6px; right: -4px; width: 19px; height: 19px; border-radius: 99px; display: flex; align-items: center; justify-content: center; color: #101014; background: #fff; opacity: 0; transform: scale(0.4); transition: transform 0.25s var(--cu-ease), opacity 0.15s; }
+.cu-choice.cu-on .cu-choice-tick { opacity: 1; transform: none; }
+
+/* Trait names beside their icon */
+.cu-trait-grid.cu-compact { padding: 0; gap: 8px; }
+.cu-trait-grid.cu-compact .cu-trait { flex-direction: row; justify-content: flex-start; gap: 7px; min-height: 46px; padding: 6px 8px; border-width: 1.5px; }
+.cu-trait-grid.cu-compact .cu-trait-ico { flex: none; width: 28px; height: 28px; border-radius: 9px; }
+.cu-trait-grid.cu-compact .cu-trait-name { flex: 1; min-width: 0; text-align: left; font-size: 12.5px; padding: 0; }
+.cu-trait-grid.cu-compact .cu-trait.cu-on { background: color-mix(in srgb, var(--cu-trait) 32%, #1d1d23); }
+
+/* Optional extras */
+.cu-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.cu-opt { display: inline-flex; align-items: center; min-height: 36px; border-radius: 99px; border: 1px dashed var(--cu-hairline); color: var(--cu-label-2); }
+.cu-opt.cu-on { border-style: solid; border-color: color-mix(in srgb, var(--cu-accent) 80%, #fff); background: color-mix(in srgb, var(--cu-accent) 26%, transparent); color: var(--cu-label); }
+.cu-opt button { border: 0; background: transparent; color: inherit; display: inline-flex; align-items: center; min-height: 36px; }
+.cu-opt-main { gap: 6px; padding: 0 13px; font-size: 13.5px; font-weight: 600; }
+.cu-opt.cu-on .cu-opt-main { padding-right: 4px; }
+.cu-opt-x { width: 34px; justify-content: center; }
+
+/* One task or many */
+.cu-start { display: grid; gap: 10px; padding-bottom: 6px; }
+.cu-start-card {
+  position: relative; display: flex; align-items: center; gap: 14px; width: 100%; min-height: 84px; padding: 14px 16px; border-radius: 22px; text-align: left; color: inherit;
+  background: var(--cu-fill); border: 1px solid var(--cu-hairline); transition: transform 0.2s var(--cu-ease), background-color 0.2s;
+  animation: cu-start-in 0.42s var(--cu-ease) both;
+}
+.cu-start-card:nth-child(2) { animation-delay: 0.06s; }
+.cu-start-card:active { transform: scale(0.97); background: var(--cu-fill-2); }
+@keyframes cu-start-in { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.cu-start-art { flex: none; width: 52px; height: 52px; position: relative; }
+.cu-start-art i { position: absolute; inset: 6px; border-radius: 13px; display: flex; align-items: center; justify-content: center; color: #fff; background: var(--art); border: 1px solid rgba(255, 255, 255, 0.28); }
+.cu-start-art.cu-many i:nth-child(1) { transform: translate(-7px, -5px) rotate(-9deg); opacity: 0.45; }
+.cu-start-art.cu-many i:nth-child(2) { transform: translate(6px, -3px) rotate(8deg); opacity: 0.7; }
+.cu-start-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.cu-start-text b { font-size: 17px; line-height: 22px; font-weight: 700; letter-spacing: -0.02em; }
+.cu-start-text span { font-size: 13.5px; line-height: 18px; color: var(--cu-label-2); }
+
+/* Batch: the list being written */
+.cu-batch-list { display: flex; flex-direction: column; gap: 6px; max-height: 32dvh; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.cu-batch-list::-webkit-scrollbar { display: none; }
+.cu-batch-item { flex: none; display: flex; align-items: center; gap: 4px; border-radius: 15px; background: var(--cu-fill); animation: cu-batch-in 0.28s var(--cu-ease) both; }
+@keyframes cu-batch-in { from { opacity: 0; transform: translateY(10px) scale(0.98); } to { opacity: 1; transform: none; } }
+.cu-batch-item.cu-on { background: color-mix(in srgb, var(--cu-accent) 26%, transparent); }
+.cu-batch-main { flex: 1; min-width: 0; min-height: 46px; display: flex; align-items: center; gap: 10px; padding: 6px 0 6px 10px; border: 0; background: transparent; color: inherit; text-align: left; }
+.cu-batch-main > b { flex: none; min-width: 24px; height: 24px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 12.5px; font-variant-numeric: tabular-nums; background: var(--cu-fill-2); color: var(--cu-label-2); }
+.cu-batch-main > span { min-width: 0; display: flex; flex-direction: column; }
+.cu-batch-main strong { font-size: 15px; line-height: 19px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cu-batch-main small { font-size: 12.5px; line-height: 16px; color: var(--cu-label-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cu-batch-x { flex: none; width: 44px; height: 44px; border: 0; background: transparent; color: var(--cu-label-3); display: flex; align-items: center; justify-content: center; }
+.cu-addbtn { flex: none; width: 40px; height: 40px; margin-right: -8px; border: 0; border-radius: 13px; display: flex; align-items: center; justify-content: center; color: #fff; background: var(--cu-accent); transition: transform 0.2s var(--cu-ease), opacity 0.2s; }
+.cu-addbtn:disabled { opacity: 0.35; }
+.cu-addbtn:active:not(:disabled) { transform: scale(0.9); }
+
+@media (prefers-reduced-motion: reduce) {
+  .cu-field-wrap[data-need] > .cu-need-box::after, .cu-tile[data-need]::after, .cu-start-card, .cu-batch-item, .cu-field-head .cu-ok-tag { animation: none; }
+}
